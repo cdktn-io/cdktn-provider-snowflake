@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime
+// https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,41 +15,41 @@ export interface OpenflowRuntimeConfig extends cdktn.TerraformMetaArguments {
   /**
   * Specifies a comment for the Openflow runtime.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#comment OpenflowRuntime#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#comment OpenflowRuntime#comment}
   */
   readonly comment?: string;
   /**
   * The database in which to create the Openflow runtime. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#database OpenflowRuntime#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#database OpenflowRuntime#database}
   */
   readonly database: string;
   /**
   * Specifies the Openflow deployment the runtime runs in. Snowflake has no ALTER for it, so changing it recreates the runtime. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#deployment OpenflowRuntime#deployment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#deployment OpenflowRuntime#deployment}
   */
   readonly deployment: string;
   /**
   * A free-text alias for the runtime. Shown in the Openflow UI in place of the runtime's identifier when set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#display_name OpenflowRuntime#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#display_name OpenflowRuntime#display_name}
   */
   readonly displayName?: string;
   /**
   * Specifies the role the runtime executes as. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#execute_as_role OpenflowRuntime#execute_as_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#execute_as_role OpenflowRuntime#execute_as_role}
   */
   readonly executeAsRole: string;
   /**
   * Specifies the names of the external access integrations that allow the runtime egress to external data sources. Supported for Snowflake-managed deployments only.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#external_access_integrations OpenflowRuntime#external_access_integrations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#external_access_integrations OpenflowRuntime#external_access_integrations}
   */
   readonly externalAccessIntegrations?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#id OpenflowRuntime#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#id OpenflowRuntime#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -58,37 +58,43 @@ export interface OpenflowRuntimeConfig extends cdktn.TerraformMetaArguments {
   /**
   * Specifies the maximum number of nodes the runtime scales up to. For more information, check [CREATE OPENFLOW RUNTIME documentation](https://docs.snowflake.com/en/sql-reference/sql/create-openflow-runtime).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#max_nodes OpenflowRuntime#max_nodes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#max_nodes OpenflowRuntime#max_nodes}
   */
   readonly maxNodes: number;
   /**
   * Specifies the minimum number of nodes the runtime scales down to. For more information, check [CREATE OPENFLOW RUNTIME documentation](https://docs.snowflake.com/en/sql-reference/sql/create-openflow-runtime).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#min_nodes OpenflowRuntime#min_nodes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#min_nodes OpenflowRuntime#min_nodes}
   */
   readonly minNodes: number;
   /**
   * Specifies the identifier for the Openflow runtime; must be unique for the schema in which the runtime is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#name OpenflowRuntime#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#name OpenflowRuntime#name}
   */
   readonly name: string;
   /**
   * Specifies the size of the runtime's nodes. Snowflake has no ALTER for it, so changing it recreates the runtime. Valid values are (case-insensitive): `SMALL` | `MEDIUM` | `LARGE`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#node_type OpenflowRuntime#node_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#node_type OpenflowRuntime#node_type}
   */
   readonly nodeType: string;
   /**
+  * Specifies the instance tier within `node_type`. Valid values are (case-insensitive): `S1` | `S2` | `S3` | `M4` | `M6` | `L8`. The tier has to belong to `node_type`: `S1`, `S2`, and `S3` require `SMALL`; `M4` and `M6` require `MEDIUM`; `L8` requires `LARGE`. A mismatch is reported during plan. When omitted, Snowflake picks the default tier of the `node_type`. The tier Snowflake reports is available in `describe_output`. Changes made outside of Terraform are detected and reverted to the configured tier, or to the default tier when the field is omitted. Changing it updates the runtime in place with `ALTER OPENFLOW RUNTIME ... SET NODE_TYPE_TIER`, but only within the current `node_type`. Changing `node_type` recreates the runtime, so update this field in the same change or remove it. Snowflake has no `UNSET` for the tier, so removing the field from the configuration sets the default tier of the `node_type`. The tier is read on import. When the configuration omits the field, the first plan after import sets the default tier of the `node_type`, which changes nothing if the runtime already uses it.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#node_type_tier OpenflowRuntime#node_type_tier}
+  */
+  readonly nodeTypeTier?: string;
+  /**
   * The schema in which to create the Openflow runtime. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#schema OpenflowRuntime#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#schema OpenflowRuntime#schema}
   */
   readonly schema: string;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#timeouts OpenflowRuntime#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#timeouts OpenflowRuntime#timeouts}
   */
   readonly timeouts?: OpenflowRuntimeTimeouts;
 }
@@ -394,19 +400,19 @@ export class OpenflowRuntimeShowOutputList extends cdktn.ComplexList {
 }
 export interface OpenflowRuntimeTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#create OpenflowRuntime#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#create OpenflowRuntime#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#delete OpenflowRuntime#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#delete OpenflowRuntime#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#read OpenflowRuntime#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#read OpenflowRuntime#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#update OpenflowRuntime#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#update OpenflowRuntime#update}
   */
   readonly update?: string;
 }
@@ -587,7 +593,7 @@ export class OpenflowRuntimeTimeoutsOutputReference extends cdktn.ComplexObject 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime snowflake_openflow_runtime}
+* Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime snowflake_openflow_runtime}
 */
 export class OpenflowRuntime extends cdktn.TerraformResource {
 
@@ -603,7 +609,7 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OpenflowRuntime resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OpenflowRuntime to import
-  * @param importFromId The id of the existing OpenflowRuntime that should be imported. Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OpenflowRuntime that should be imported. Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OpenflowRuntime to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -615,7 +621,7 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/openflow_runtime snowflake_openflow_runtime} Resource
+  * Create a new {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/openflow_runtime snowflake_openflow_runtime} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -626,7 +632,7 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
       terraformResourceType: 'snowflake_openflow_runtime',
       terraformGeneratorMetadata: {
         providerName: 'snowflake',
-        providerVersion: '2.24.0',
+        providerVersion: '2.25.0',
         providerVersionConstraint: ' ~> 2.0'
       },
       provider: config.provider,
@@ -648,6 +654,7 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
     this._minNodes = config.minNodes;
     this._name = config.name;
     this._nodeType = config.nodeType;
+    this._nodeTypeTier = config.nodeTypeTier;
     this._schema = config.schema;
     this._timeouts.internalValue = config.timeouts;
   }
@@ -822,6 +829,22 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
     return this._nodeType;
   }
 
+  // node_type_tier - computed: false, optional: true, required: false
+  private _nodeTypeTier?: string; 
+  public get nodeTypeTier() {
+    return this.getStringAttribute('node_type_tier');
+  }
+  public set nodeTypeTier(value: string) {
+    this._nodeTypeTier = value;
+  }
+  public resetNodeTypeTier() {
+    this._nodeTypeTier = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nodeTypeTierInput() {
+    return this._nodeTypeTier;
+  }
+
   // schema - computed: false, optional: false, required: true
   private _schema?: string; 
   public get schema() {
@@ -874,6 +897,7 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
       min_nodes: cdktn.numberToTerraform(this._minNodes),
       name: cdktn.stringToTerraform(this._name),
       node_type: cdktn.stringToTerraform(this._nodeType),
+      node_type_tier: cdktn.stringToTerraform(this._nodeTypeTier),
       schema: cdktn.stringToTerraform(this._schema),
       timeouts: openflowRuntimeTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -943,6 +967,12 @@ export class OpenflowRuntime extends cdktn.TerraformResource {
       },
       node_type: {
         value: cdktn.stringToHclTerraform(this._nodeType),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      node_type_tier: {
+        value: cdktn.stringToHclTerraform(this._nodeTypeTier),
         isBlock: false,
         type: "simple",
         storageClassType: "string",

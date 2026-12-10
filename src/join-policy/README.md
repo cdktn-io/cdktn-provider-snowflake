@@ -1,0 +1,3 @@
+# `snowflake_join_policy`
+
+Refer to the Terraform Registry for docs: [`snowflake_join_policy`](https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/join_policy).
