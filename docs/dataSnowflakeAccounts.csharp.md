@@ -4,7 +4,7 @@
 
 ### DataSnowflakeAccounts <a name="DataSnowflakeAccounts" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts snowflake_accounts}.
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts snowflake_accounts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts.Initializer"></a>
 
@@ -415,7 +415,7 @@ The construct id used in the generated config for the DataSnowflakeAccounts to i
 
 The id of the existing DataSnowflakeAccounts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2169,6 +2169,19 @@ new DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSize {
 ```
 
 
+### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Snowflake;
+
+new DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs {
+
+};
+```
+
+
 ### DataSnowflakeAccountsAccountsParametersShareRestrictions <a name="DataSnowflakeAccountsAccountsParametersShareRestrictions" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictions"></a>
 
 #### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictions.Initializer"></a>
@@ -2631,7 +2644,7 @@ new DataSnowflakeAccountsConfig {
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.like">Like</a></code> | <code>string</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withHistory">WithHistory</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Includes dropped accounts that have not yet been deleted. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withParameters">WithParameters</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | (Default: `true`) Runs SHOW PARAMETERS IN ACCOUNT once, for the connected account, and saves the output on that account's row only. |
@@ -2716,7 +2729,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2733,7 +2746,7 @@ public string Like { get; set; }
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#like DataSnowflakeAccounts#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#like DataSnowflakeAccounts#like}
 
 ---
 
@@ -2747,7 +2760,7 @@ public bool|IResolvable WithHistory { get; set; }
 
 Includes dropped accounts that have not yet been deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#with_history DataSnowflakeAccounts#with_history}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_history DataSnowflakeAccounts#with_history}
 
 ---
 
@@ -2763,7 +2776,7 @@ public bool|IResolvable WithParameters { get; set; }
 
 Other listed accounts stay empty because Snowflake cannot show parameters for another organization account; the call is not repeated or skipped per row. By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/data-sources/accounts#with_parameters DataSnowflakeAccounts#with_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_parameters DataSnowflakeAccounts#with_parameters}
 
 ---
 
@@ -47499,6 +47512,7 @@ Returns a reversible string representation.
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.searchPath">SearchPath</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathList">DataSnowflakeAccountsAccountsParametersSearchPathList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.serverlessTaskMaxStatementSize">ServerlessTaskMaxStatementSize</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList">DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.serverlessTaskMinStatementSize">ServerlessTaskMinStatementSize</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList">DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.serviceCallerTokenValiditySecs">ServiceCallerTokenValiditySecs</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList">DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.shareRestrictions">ShareRestrictions</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsList">DataSnowflakeAccountsAccountsParametersShareRestrictionsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.simulatedDataSharingConsumer">SimulatedDataSharingConsumer</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList">DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.sqlTraceQueryText">SqlTraceQueryText</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList">DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList</a></code> | *No description.* |
@@ -48676,6 +48690,16 @@ public DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList
 ```
 
 - *Type:* <a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList">DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList</a>
+
+---
+
+##### `ServiceCallerTokenValiditySecs`<sup>Required</sup> <a name="ServiceCallerTokenValiditySecs" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.property.serviceCallerTokenValiditySecs"></a>
+
+```csharp
+public DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList ServiceCallerTokenValiditySecs { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList">DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList</a>
 
 ---
 
@@ -57955,6 +57979,477 @@ public DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSize Int
 ```
 
 - *Type:* <a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSize">DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSize</a>
+
+---
+
+
+### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Snowflake;
+
+new DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.get">Get</a></code> | *No description.* |
+
+---
+
+##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.allWithMapKey"></a>
+
+```csharp
+private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* string
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `Get` <a name="Get" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.get"></a>
+
+```csharp
+private DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference Get(double Index)
+```
+
+###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.get.parameter.index"></a>
+
+- *Type:* double
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+
+### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Snowflake;
+
+new DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* double
+
+the index of this item in the list.
+
+---
+
+##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getAnyMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanAttribute"></a>
+
+```csharp
+private IResolvable GetBooleanAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getListAttribute"></a>
+
+```csharp
+private string[] GetListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberAttribute"></a>
+
+```csharp
+private double GetNumberAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberListAttribute"></a>
+
+```csharp
+private double[] GetNumberListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringAttribute"></a>
+
+```csharp
+private string GetStringAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.interpolationForAttribute"></a>
+
+```csharp
+private IResolvable InterpolationForAttribute(string Property)
+```
+
+###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.default">Default</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.description">Description</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.key">Key</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.level">Level</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.value">Value</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs">DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs</a></code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Default`<sup>Required</sup> <a name="Default" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.default"></a>
+
+```csharp
+public string Default { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Description`<sup>Required</sup> <a name="Description" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.description"></a>
+
+```csharp
+public string Description { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.key"></a>
+
+```csharp
+public string Key { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Level`<sup>Required</sup> <a name="Level" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.level"></a>
+
+```csharp
+public string Level { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.value"></a>
+
+```csharp
+public string Value { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.property.internalValue"></a>
+
+```csharp
+public DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs InternalValue { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs">DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs</a>
 
 ---
 

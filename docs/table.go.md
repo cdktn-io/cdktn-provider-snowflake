@@ -4,7 +4,7 @@
 
 ### Table <a name="Table" id="@cdktn/provider-snowflake.table.Table"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table snowflake_table}.
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table snowflake_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.Table.Initializer"></a>
 
@@ -76,10 +76,12 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-snowflake.table.Table.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.putAggregationPolicy">PutAggregationPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.putColumn">PutColumn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.putForeignKeyConstraint">PutForeignKeyConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.putJoinPolicy">PutJoinPolicy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.Table.putPrimaryKey">PutPrimaryKey</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.putPrimaryKeyConstraint">PutPrimaryKeyConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.putRowAccessPolicy">PutRowAccessPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.putTimeouts">PutTimeouts</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.putUniqueConstraint">PutUniqueConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetAggregationPolicy">ResetAggregationPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetChangeTracking">ResetChangeTracking</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetClusterBy">ResetClusterBy</a></code> | *No description.* |
@@ -88,14 +90,16 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetDefaultDdlCollation">ResetDefaultDdlCollation</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetEnableSchemaEvolution">ResetEnableSchemaEvolution</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetErrorLogging">ResetErrorLogging</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.resetForeignKeyConstraint">ResetForeignKeyConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetId">ResetId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetIsTransient">ResetIsTransient</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetJoinPolicy">ResetJoinPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetMaxDataExtensionTimeInDays">ResetMaxDataExtensionTimeInDays</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.Table.resetPrimaryKey">ResetPrimaryKey</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.resetPrimaryKeyConstraint">ResetPrimaryKeyConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetRowAccessPolicy">ResetRowAccessPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetRowTimestamp">ResetRowTimestamp</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.resetTimeouts">ResetTimeouts</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.resetUniqueConstraint">ResetUniqueConstraint</a></code> | *No description.* |
 
 ---
 
@@ -432,6 +436,18 @@ func PutColumn(value interface{})
 
 ---
 
+##### `PutForeignKeyConstraint` <a name="PutForeignKeyConstraint" id="@cdktn/provider-snowflake.table.Table.putForeignKeyConstraint"></a>
+
+```go
+func PutForeignKeyConstraint(value interface{})
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-snowflake.table.Table.putForeignKeyConstraint.parameter.value"></a>
+
+- *Type:* interface{}
+
+---
+
 ##### `PutJoinPolicy` <a name="PutJoinPolicy" id="@cdktn/provider-snowflake.table.Table.putJoinPolicy"></a>
 
 ```go
@@ -444,15 +460,15 @@ func PutJoinPolicy(value TableJoinPolicy)
 
 ---
 
-##### `PutPrimaryKey` <a name="PutPrimaryKey" id="@cdktn/provider-snowflake.table.Table.putPrimaryKey"></a>
+##### `PutPrimaryKeyConstraint` <a name="PutPrimaryKeyConstraint" id="@cdktn/provider-snowflake.table.Table.putPrimaryKeyConstraint"></a>
 
 ```go
-func PutPrimaryKey(value TablePrimaryKey)
+func PutPrimaryKeyConstraint(value TablePrimaryKeyConstraint)
 ```
 
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-snowflake.table.Table.putPrimaryKey.parameter.value"></a>
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-snowflake.table.Table.putPrimaryKeyConstraint.parameter.value"></a>
 
-- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a>
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a>
 
 ---
 
@@ -477,6 +493,18 @@ func PutTimeouts(value TableTimeouts)
 ###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-snowflake.table.Table.putTimeouts.parameter.value"></a>
 
 - *Type:* <a href="#@cdktn/provider-snowflake.table.TableTimeouts">TableTimeouts</a>
+
+---
+
+##### `PutUniqueConstraint` <a name="PutUniqueConstraint" id="@cdktn/provider-snowflake.table.Table.putUniqueConstraint"></a>
+
+```go
+func PutUniqueConstraint(value interface{})
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-snowflake.table.Table.putUniqueConstraint.parameter.value"></a>
+
+- *Type:* interface{}
 
 ---
 
@@ -528,6 +556,12 @@ func ResetEnableSchemaEvolution()
 func ResetErrorLogging()
 ```
 
+##### `ResetForeignKeyConstraint` <a name="ResetForeignKeyConstraint" id="@cdktn/provider-snowflake.table.Table.resetForeignKeyConstraint"></a>
+
+```go
+func ResetForeignKeyConstraint()
+```
+
 ##### `ResetId` <a name="ResetId" id="@cdktn/provider-snowflake.table.Table.resetId"></a>
 
 ```go
@@ -552,10 +586,10 @@ func ResetJoinPolicy()
 func ResetMaxDataExtensionTimeInDays()
 ```
 
-##### `ResetPrimaryKey` <a name="ResetPrimaryKey" id="@cdktn/provider-snowflake.table.Table.resetPrimaryKey"></a>
+##### `ResetPrimaryKeyConstraint` <a name="ResetPrimaryKeyConstraint" id="@cdktn/provider-snowflake.table.Table.resetPrimaryKeyConstraint"></a>
 
 ```go
-func ResetPrimaryKey()
+func ResetPrimaryKeyConstraint()
 ```
 
 ##### `ResetRowAccessPolicy` <a name="ResetRowAccessPolicy" id="@cdktn/provider-snowflake.table.Table.resetRowAccessPolicy"></a>
@@ -574,6 +608,12 @@ func ResetRowTimestamp()
 
 ```go
 func ResetTimeouts()
+```
+
+##### `ResetUniqueConstraint` <a name="ResetUniqueConstraint" id="@cdktn/provider-snowflake.table.Table.resetUniqueConstraint"></a>
+
+```go
+func ResetUniqueConstraint()
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -679,7 +719,7 @@ The construct id used in the generated config for the Table to import.
 
 The id of the existing Table that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -712,13 +752,15 @@ Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflak
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.aggregationPolicy">AggregationPolicy</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableAggregationPolicyOutputReference">TableAggregationPolicyOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.column">Column</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableColumnList">TableColumnList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.describeOutput">DescribeOutput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableDescribeOutputList">TableDescribeOutputList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.foreignKeyConstraint">ForeignKeyConstraint</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList">TableForeignKeyConstraintList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.fullyQualifiedName">FullyQualifiedName</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.joinPolicy">JoinPolicy</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableJoinPolicyOutputReference">TableJoinPolicyOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.parameters">Parameters</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableParametersList">TableParametersList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.Table.property.primaryKey">PrimaryKey</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference">TablePrimaryKeyOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.primaryKeyConstraint">PrimaryKeyConstraint</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference">TablePrimaryKeyConstraintOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.rowAccessPolicy">RowAccessPolicy</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableRowAccessPolicyOutputReference">TableRowAccessPolicyOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.showOutput">ShowOutput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableShowOutputList">TableShowOutputList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableTimeoutsOutputReference">TableTimeoutsOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.uniqueConstraint">UniqueConstraint</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList">TableUniqueConstraintList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.aggregationPolicyInput">AggregationPolicyInput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableAggregationPolicy">TableAggregationPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.changeTrackingInput">ChangeTrackingInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.clusterByInput">ClusterByInput</a></code> | <code>*[]*string</code> | *No description.* |
@@ -729,16 +771,18 @@ Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflak
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.defaultDdlCollationInput">DefaultDdlCollationInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.enableSchemaEvolutionInput">EnableSchemaEvolutionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.errorLoggingInput">ErrorLoggingInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.foreignKeyConstraintInput">ForeignKeyConstraintInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.idInput">IdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.isTransientInput">IsTransientInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.joinPolicyInput">JoinPolicyInput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableJoinPolicy">TableJoinPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.maxDataExtensionTimeInDaysInput">MaxDataExtensionTimeInDaysInput</a></code> | <code>*f64</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.Table.property.primaryKeyInput">PrimaryKeyInput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.primaryKeyConstraintInput">PrimaryKeyConstraintInput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.rowAccessPolicyInput">RowAccessPolicyInput</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableRowAccessPolicy">TableRowAccessPolicy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.rowTimestampInput">RowTimestampInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.schemaInput">SchemaInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.timeoutsInput">TimeoutsInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.Table.property.uniqueConstraintInput">UniqueConstraintInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.changeTracking">ChangeTracking</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.clusterBy">ClusterBy</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.table.Table.property.comment">Comment</a></code> | <code>*string</code> | *No description.* |
@@ -928,6 +972,16 @@ func DescribeOutput() TableDescribeOutputList
 
 ---
 
+##### `ForeignKeyConstraint`<sup>Required</sup> <a name="ForeignKeyConstraint" id="@cdktn/provider-snowflake.table.Table.property.foreignKeyConstraint"></a>
+
+```go
+func ForeignKeyConstraint() TableForeignKeyConstraintList
+```
+
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList">TableForeignKeyConstraintList</a>
+
+---
+
 ##### `FullyQualifiedName`<sup>Required</sup> <a name="FullyQualifiedName" id="@cdktn/provider-snowflake.table.Table.property.fullyQualifiedName"></a>
 
 ```go
@@ -958,13 +1012,13 @@ func Parameters() TableParametersList
 
 ---
 
-##### `PrimaryKey`<sup>Required</sup> <a name="PrimaryKey" id="@cdktn/provider-snowflake.table.Table.property.primaryKey"></a>
+##### `PrimaryKeyConstraint`<sup>Required</sup> <a name="PrimaryKeyConstraint" id="@cdktn/provider-snowflake.table.Table.property.primaryKeyConstraint"></a>
 
 ```go
-func PrimaryKey() TablePrimaryKeyOutputReference
+func PrimaryKeyConstraint() TablePrimaryKeyConstraintOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference">TablePrimaryKeyOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference">TablePrimaryKeyConstraintOutputReference</a>
 
 ---
 
@@ -995,6 +1049,16 @@ func Timeouts() TableTimeoutsOutputReference
 ```
 
 - *Type:* <a href="#@cdktn/provider-snowflake.table.TableTimeoutsOutputReference">TableTimeoutsOutputReference</a>
+
+---
+
+##### `UniqueConstraint`<sup>Required</sup> <a name="UniqueConstraint" id="@cdktn/provider-snowflake.table.Table.property.uniqueConstraint"></a>
+
+```go
+func UniqueConstraint() TableUniqueConstraintList
+```
+
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList">TableUniqueConstraintList</a>
 
 ---
 
@@ -1098,6 +1162,16 @@ func ErrorLoggingInput() *string
 
 ---
 
+##### `ForeignKeyConstraintInput`<sup>Optional</sup> <a name="ForeignKeyConstraintInput" id="@cdktn/provider-snowflake.table.Table.property.foreignKeyConstraintInput"></a>
+
+```go
+func ForeignKeyConstraintInput() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
 ##### `IdInput`<sup>Optional</sup> <a name="IdInput" id="@cdktn/provider-snowflake.table.Table.property.idInput"></a>
 
 ```go
@@ -1148,13 +1222,13 @@ func NameInput() *string
 
 ---
 
-##### `PrimaryKeyInput`<sup>Optional</sup> <a name="PrimaryKeyInput" id="@cdktn/provider-snowflake.table.Table.property.primaryKeyInput"></a>
+##### `PrimaryKeyConstraintInput`<sup>Optional</sup> <a name="PrimaryKeyConstraintInput" id="@cdktn/provider-snowflake.table.Table.property.primaryKeyConstraintInput"></a>
 
 ```go
-func PrimaryKeyInput() TablePrimaryKey
+func PrimaryKeyConstraintInput() TablePrimaryKeyConstraint
 ```
 
-- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a>
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a>
 
 ---
 
@@ -1192,6 +1266,16 @@ func SchemaInput() *string
 
 ```go
 func TimeoutsInput() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `UniqueConstraintInput`<sup>Optional</sup> <a name="UniqueConstraintInput" id="@cdktn/provider-snowflake.table.Table.property.uniqueConstraintInput"></a>
+
+```go
+func UniqueConstraintInput() interface{}
 ```
 
 - *Type:* interface{}
@@ -1390,7 +1474,7 @@ PolicyName *string
 
 Aggregation policy name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
 
 ---
 
@@ -1404,7 +1488,7 @@ EntityKey *[]*string
 
 Defines which columns uniquely identify an entity within the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#entity_key Table#entity_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#entity_key Table#entity_key}
 
 ---
 
@@ -1458,7 +1542,7 @@ Column name.
 
 The provider always double-quotes it, so the name is case-sensitive: `id` and `ID` are different columns. Use uppercase to get the same column as an unquoted identifier in SQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
 
 ---
 
@@ -1472,7 +1556,7 @@ Type *string
 
 Column type, e.g. VARIANT. For a full list of column types, see [Summary of Data Types](https://docs.snowflake.com/en/sql-reference/intro-summary-data-types).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#type Table#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#type Table#type}
 
 ---
 
@@ -1486,7 +1570,7 @@ As *string
 
 Makes the column a [virtual column](https://docs.snowflake.com/en/sql-reference/virtual-columns) computed from this SQL expression, sent as `AS (<expression>)`. The expression can use literals, operators, deterministic system-defined functions, and virtual columns defined earlier in the table. The column `type` must be compatible with the type of the expression. A virtual column cannot have `default` or `identity`. Differences in letter case, whitespace, double quotes, and outer parentheses do not plan a change, because Snowflake reports the expression in a normalized form. Changing the expression drops the column and adds it again at the end of the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#as Table#as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#as Table#as}
 
 ---
 
@@ -1500,7 +1584,7 @@ Collate *string
 
 (Default: ``) Column collation, e.g. utf8.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#collate Table#collate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#collate Table#collate}
 
 ---
 
@@ -1514,7 +1598,7 @@ Comment *string
 
 (Default: ``) Column comment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#comment Table#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
 
 ---
 
@@ -1528,7 +1612,7 @@ Default TableColumnDefault
 
 default block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#default Table#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#default Table#default}
 
 ---
 
@@ -1542,7 +1626,7 @@ Identity TableColumnIdentity
 
 identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#identity Table#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#identity Table#identity}
 
 ---
 
@@ -1556,7 +1640,7 @@ MaskingPolicy TableColumnMaskingPolicy
 
 masking_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#masking_policy Table#masking_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#masking_policy Table#masking_policy}
 
 ---
 
@@ -1572,7 +1656,7 @@ Whether to restrict the column to NOT NULL values.
 
 When it is not set or `false`, the column allows null values, and an external change of the NOT NULL constraint is planned as a change. **Note**: A column used in a primary key constraint is NOT NULL in Snowflake, so set it to `true` for such a column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#not_null Table#not_null}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#not_null Table#not_null}
 
 ---
 
@@ -1586,7 +1670,7 @@ ProjectionPolicy TableColumnProjectionPolicy
 
 projection_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#projection_policy Table#projection_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#projection_policy Table#projection_policy}
 
 ---
 
@@ -1622,7 +1706,7 @@ The default value as a SQL expression, sent unchanged as `DEFAULT <expression>`.
 
 Quote string literals, for example `'pending'`. An empty string (`""`) is an empty string default: it is sent as `''`, and Snowflake returns it as `''`, so `""` and `"''"` show no difference. Use `<sequence>.NEXTVAL` for a sequence, for example `"${snowflake_sequence.example.fully_qualified_name}.NEXTVAL"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#expression Table#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#expression Table#expression}
 
 ---
 
@@ -1662,7 +1746,7 @@ Order *string
 
 When not set, Snowflake applies the [NOORDER_SEQUENCE_AS_DEFAULT](https://docs.snowflake.com/en/sql-reference/parameters#noorder-sequence-as-default) parameter. Changing it on an existing column is not applied, the same as `start_num` and `step_num`. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#order Table#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#order Table#order}
 
 ---
 
@@ -1676,7 +1760,7 @@ StartNum *f64
 
 (Default: `1`) The number to start incrementing at.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#start_num Table#start_num}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#start_num Table#start_num}
 
 ---
 
@@ -1690,7 +1774,7 @@ StepNum *f64
 
 (Default: `1`) Step size to increment by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#step_num Table#step_num}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#step_num Table#step_num}
 
 ---
 
@@ -1726,7 +1810,7 @@ PolicyName *string
 
 Masking policy name. For more information about this resource, see [docs](./masking_policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
 
 ---
 
@@ -1742,7 +1826,7 @@ Specifies the arguments to pass into the conditional masking policy SQL expressi
 
 The first column in the list specifies the column for the policy conditions to mask or tokenize the data and must match the column to which the masking policy is set. The additional columns specify the columns to evaluate to determine whether to mask or tokenize the data in each row of the query result when a query is made on the first column. If the USING clause is omitted, Snowflake treats the conditional masking policy as a normal masking policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#using Table#using}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#using Table#using}
 
 ---
 
@@ -1776,7 +1860,7 @@ PolicyName *string
 
 Projection policy name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
 
 ---
 
@@ -1807,14 +1891,16 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 	DefaultDdlCollation: *string,
 	EnableSchemaEvolution: *string,
 	ErrorLogging: *string,
+	ForeignKeyConstraint: interface{},
 	Id: *string,
 	IsTransient: *string,
 	JoinPolicy: github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19.table.TableJoinPolicy,
 	MaxDataExtensionTimeInDays: *f64,
-	PrimaryKey: github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19.table.TablePrimaryKey,
+	PrimaryKeyConstraint: github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19.table.TablePrimaryKeyConstraint,
 	RowAccessPolicy: github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19.table.TableRowAccessPolicy,
 	RowTimestamp: *string,
 	Timeouts: github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19.table.TableTimeouts,
+	UniqueConstraint: interface{},
 }
 ```
 
@@ -1841,14 +1927,16 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.defaultDdlCollation">DefaultDdlCollation</a></code> | <code>*string</code> | Specifies a default collation specification for all schemas and tables added to the database. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.enableSchemaEvolution">EnableSchemaEvolution</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to enable automatic table schema changes from data loaded into the table from source files, including semi-structured files. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.errorLogging">ErrorLogging</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to turn on DML error logging for the table. |
-| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#id Table#id}. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.foreignKeyConstraint">ForeignKeyConstraint</a></code> | <code>interface{}</code> | foreign_key_constraint block. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#id Table#id}. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.isTransient">IsTransient</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies a transient table. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.joinPolicy">JoinPolicy</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableJoinPolicy">TableJoinPolicy</a></code> | join_policy block. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.maxDataExtensionTimeInDays">MaxDataExtensionTimeInDays</a></code> | <code>*f64</code> | Object parameter that specifies the maximum number of days for which Snowflake can extend the data retention period for tables in the database to prevent streams on the tables from becoming stale. |
-| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.primaryKey">PrimaryKey</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a></code> | primary_key block. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.primaryKeyConstraint">PrimaryKeyConstraint</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a></code> | primary_key_constraint block. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.rowAccessPolicy">RowAccessPolicy</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableRowAccessPolicy">TableRowAccessPolicy</a></code> | row_access_policy block. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.rowTimestamp">RowTimestamp</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to enable row timestamps on the table. |
 | <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts">TableTimeouts</a></code> | timeouts block. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableConfig.property.uniqueConstraint">UniqueConstraint</a></code> | <code>interface{}</code> | unique_constraint block. |
 
 ---
 
@@ -1932,7 +2020,7 @@ Column interface{}
 
 column block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#column Table#column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#column Table#column}
 
 ---
 
@@ -1948,7 +2036,7 @@ The database in which to create the table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#database Table#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#database Table#database}
 
 ---
 
@@ -1964,7 +2052,7 @@ Specifies the identifier for the table;
 
 must be unique for the schema in which the table is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
 
 ---
 
@@ -1980,7 +2068,7 @@ The schema in which to create the table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#schema Table#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#schema Table#schema}
 
 ---
 
@@ -1994,7 +2082,7 @@ AggregationPolicy TableAggregationPolicy
 
 aggregation_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#aggregation_policy Table#aggregation_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#aggregation_policy Table#aggregation_policy}
 
 ---
 
@@ -2008,7 +2096,7 @@ ChangeTracking interface{}
 
 Specifies whether to enable change tracking on the table. Default false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#change_tracking Table#change_tracking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#change_tracking Table#change_tracking}
 
 ---
 
@@ -2022,7 +2110,7 @@ ClusterBy *[]*string
 
 A list of one or more table columns/expressions to be used as clustering key(s) for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#cluster_by Table#cluster_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#cluster_by Table#cluster_by}
 
 ---
 
@@ -2036,7 +2124,7 @@ Comment *string
 
 Specifies a comment for the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#comment Table#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
 
 ---
 
@@ -2052,7 +2140,7 @@ Specifies the number of days for which Time Travel actions (CLONE and UNDROP) ca
 
 For more details, see [Understanding & Using Time Travel](https://docs.snowflake.com/en/user-guide/data-time-travel). For more information, check [DATA_RETENTION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#data-retention-time-in-days).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#data_retention_time_in_days Table#data_retention_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#data_retention_time_in_days Table#data_retention_time_in_days}
 
 ---
 
@@ -2068,7 +2156,7 @@ Specifies a default collation specification for all schemas and tables added to 
 
 It can be overridden on schema or table level. For more information, see [collation specification](https://docs.snowflake.com/en/sql-reference/collation#label-collation-specification). For more information, check [DEFAULT_DDL_COLLATION docs](https://docs.snowflake.com/en/sql-reference/parameters#default-ddl-collation).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#default_ddl_collation Table#default_ddl_collation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#default_ddl_collation Table#default_ddl_collation}
 
 ---
 
@@ -2084,7 +2172,7 @@ EnableSchemaEvolution *string
 
 For more information, see [Table schema evolution](https://docs.snowflake.com/en/user-guide/data-load-schema-evolution). Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#enable_schema_evolution Table#enable_schema_evolution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#enable_schema_evolution Table#enable_schema_evolution}
 
 ---
 
@@ -2100,7 +2188,21 @@ ErrorLogging *string
 
 If the `ERROR_LOGGING` session parameter is set to `TRUE`, DML error logging is not turned on, regardless of whether it is turned on for specific tables. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#error_logging Table#error_logging}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#error_logging Table#error_logging}
+
+---
+
+##### `ForeignKeyConstraint`<sup>Optional</sup> <a name="ForeignKeyConstraint" id="@cdktn/provider-snowflake.table.TableConfig.property.foreignKeyConstraint"></a>
+
+```go
+ForeignKeyConstraint interface{}
+```
+
+- *Type:* interface{}
+
+foreign_key_constraint block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#foreign_key_constraint Table#foreign_key_constraint}
 
 ---
 
@@ -2112,7 +2214,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#id Table#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#id Table#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2131,7 +2233,7 @@ IsTransient *string
 
 Transient tables participate in time travel to a limited degree, but they do not have a Fail-safe period, so they do not incur additional storage costs once they leave Time Travel. Changing this value recreates the table. Temporary and volatile tables are not supported by the resource. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#is_transient Table#is_transient}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#is_transient Table#is_transient}
 
 ---
 
@@ -2145,7 +2247,7 @@ JoinPolicy TableJoinPolicy
 
 join_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#join_policy Table#join_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#join_policy Table#join_policy}
 
 ---
 
@@ -2161,21 +2263,21 @@ Object parameter that specifies the maximum number of days for which Snowflake c
 
 For more information, check [MAX_DATA_EXTENSION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#max-data-extension-time-in-days).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#max_data_extension_time_in_days Table#max_data_extension_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#max_data_extension_time_in_days Table#max_data_extension_time_in_days}
 
 ---
 
-##### `PrimaryKey`<sup>Optional</sup> <a name="PrimaryKey" id="@cdktn/provider-snowflake.table.TableConfig.property.primaryKey"></a>
+##### `PrimaryKeyConstraint`<sup>Optional</sup> <a name="PrimaryKeyConstraint" id="@cdktn/provider-snowflake.table.TableConfig.property.primaryKeyConstraint"></a>
 
 ```go
-PrimaryKey TablePrimaryKey
+PrimaryKeyConstraint TablePrimaryKeyConstraint
 ```
 
-- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a>
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a>
 
-primary_key block.
+primary_key_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#primary_key Table#primary_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#primary_key_constraint Table#primary_key_constraint}
 
 ---
 
@@ -2189,7 +2291,7 @@ RowAccessPolicy TableRowAccessPolicy
 
 row_access_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#row_access_policy Table#row_access_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#row_access_policy Table#row_access_policy}
 
 ---
 
@@ -2205,7 +2307,7 @@ RowTimestamp *string
 
 You must use a role with the OWNERSHIP privilege on the table. **Note:** setting it to `false` permanently deletes all stored `METADATA$ROW_LAST_COMMIT_TIME` values. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#row_timestamp Table#row_timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#row_timestamp Table#row_timestamp}
 
 ---
 
@@ -2219,7 +2321,21 @@ Timeouts TableTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#timeouts Table#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#timeouts Table#timeouts}
+
+---
+
+##### `UniqueConstraint`<sup>Optional</sup> <a name="UniqueConstraint" id="@cdktn/provider-snowflake.table.TableConfig.property.uniqueConstraint"></a>
+
+```go
+UniqueConstraint interface{}
+```
+
+- *Type:* interface{}
+
+unique_constraint block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#unique_constraint Table#unique_constraint}
 
 ---
 
@@ -2235,6 +2351,122 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 }
 ```
 
+
+### TableForeignKeyConstraint <a name="TableForeignKeyConstraint" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+&table.TableForeignKeyConstraint {
+	Columns: *[]*string,
+	RefColumns: *[]*string,
+	TableName: *string,
+	Comment: *string,
+	Name: *string,
+	Rely: *string,
+}
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.columns">Columns</a></code> | <code>*[]*string</code> | The local column(s) the foreign key is defined on. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.refColumns">RefColumns</a></code> | <code>*[]*string</code> | The column(s) in the referenced table that the foreign key references. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.tableName">TableName</a></code> | <code>*string</code> | The table that the foreign key references. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.comment">Comment</a></code> | <code>*string</code> | Constraint comment. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.name">Name</a></code> | <code>*string</code> | Name of the constraint. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.rely">Rely</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. |
+
+---
+
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.columns"></a>
+
+```go
+Columns *[]*string
+```
+
+- *Type:* *[]*string
+
+The local column(s) the foreign key is defined on.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
+
+---
+
+##### `RefColumns`<sup>Required</sup> <a name="RefColumns" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.refColumns"></a>
+
+```go
+RefColumns *[]*string
+```
+
+- *Type:* *[]*string
+
+The column(s) in the referenced table that the foreign key references.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#ref_columns Table#ref_columns}
+
+---
+
+##### `TableName`<sup>Required</sup> <a name="TableName" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.tableName"></a>
+
+```go
+TableName *string
+```
+
+- *Type:* *string
+
+The table that the foreign key references.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#table_name Table#table_name}
+
+---
+
+##### `Comment`<sup>Optional</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.comment"></a>
+
+```go
+Comment *string
+```
+
+- *Type:* *string
+
+Constraint comment.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+
+---
+
+##### `Name`<sup>Optional</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.name"></a>
+
+```go
+Name *string
+```
+
+- *Type:* *string
+
+Name of the constraint.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
+
+---
+
+##### `Rely`<sup>Optional</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraint.property.rely"></a>
+
+```go
+Rely *string
+```
+
+- *Type:* *string
+
+(Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite.
+
+Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
+
+---
 
 ### TableJoinPolicy <a name="TableJoinPolicy" id="@cdktn/provider-snowflake.table.TableJoinPolicy"></a>
 
@@ -2268,7 +2500,7 @@ PolicyName *string
 
 Join policy name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
 
 ---
 
@@ -2282,7 +2514,7 @@ AllowedJoinKeys *[]*string
 
 Defines which columns can be used as join keys on the table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#allowed_join_keys Table#allowed_join_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#allowed_join_keys Table#allowed_join_keys}
 
 ---
 
@@ -2442,16 +2674,18 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 ```
 
 
-### TablePrimaryKey <a name="TablePrimaryKey" id="@cdktn/provider-snowflake.table.TablePrimaryKey"></a>
+### TablePrimaryKeyConstraint <a name="TablePrimaryKeyConstraint" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint"></a>
 
-#### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.table.TablePrimaryKey.Initializer"></a>
+#### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.Initializer"></a>
 
 ```go
 import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 
-&table.TablePrimaryKey {
-	Keys: *[]*string,
+&table.TablePrimaryKeyConstraint {
+	Columns: *[]*string,
+	Comment: *string,
 	Name: *string,
+	Rely: *string,
 }
 ```
 
@@ -2459,26 +2693,42 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKey.property.keys">Keys</a></code> | <code>*[]*string</code> | Columns to use in primary key. |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKey.property.name">Name</a></code> | <code>*string</code> | Name of constraint. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.columns">Columns</a></code> | <code>*[]*string</code> | The column(s) the constraint applies to. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.comment">Comment</a></code> | <code>*string</code> | Constraint comment. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.name">Name</a></code> | <code>*string</code> | Name of the constraint. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.rely">Rely</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. |
 
 ---
 
-##### `Keys`<sup>Required</sup> <a name="Keys" id="@cdktn/provider-snowflake.table.TablePrimaryKey.property.keys"></a>
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.columns"></a>
 
 ```go
-Keys *[]*string
+Columns *[]*string
 ```
 
 - *Type:* *[]*string
 
-Columns to use in primary key.
+The column(s) the constraint applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#keys Table#keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
 
 ---
 
-##### `Name`<sup>Optional</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TablePrimaryKey.property.name"></a>
+##### `Comment`<sup>Optional</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.comment"></a>
+
+```go
+Comment *string
+```
+
+- *Type:* *string
+
+Constraint comment.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+
+---
+
+##### `Name`<sup>Optional</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.name"></a>
 
 ```go
 Name *string
@@ -2486,9 +2736,25 @@ Name *string
 
 - *Type:* *string
 
-Name of constraint.
+Name of the constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
+
+---
+
+##### `Rely`<sup>Optional</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint.property.rely"></a>
+
+```go
+Rely *string
+```
+
+- *Type:* *string
+
+(Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite.
+
+Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
 
 ---
 
@@ -2524,7 +2790,7 @@ On *[]*string
 
 Defines which columns are affected by the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#on Table#on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#on Table#on}
 
 ---
 
@@ -2538,7 +2804,7 @@ PolicyName *string
 
 Row access policy name. For more information about this resource, see [docs](./row_access_policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
 
 ---
 
@@ -2574,10 +2840,10 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#create Table#create}. |
-| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#delete Table#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#read Table#read}. |
-| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#update Table#update}. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#create Table#create}. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#delete Table#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#read Table#read}. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#update Table#update}. |
 
 ---
 
@@ -2589,7 +2855,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#create Table#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#create Table#create}.
 
 ---
 
@@ -2601,7 +2867,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#delete Table#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#delete Table#delete}.
 
 ---
 
@@ -2613,7 +2879,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#read Table#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#read Table#read}.
 
 ---
 
@@ -2625,7 +2891,91 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#update Table#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#update Table#update}.
+
+---
+
+### TableUniqueConstraint <a name="TableUniqueConstraint" id="@cdktn/provider-snowflake.table.TableUniqueConstraint"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-snowflake.table.TableUniqueConstraint.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+&table.TableUniqueConstraint {
+	Columns: *[]*string,
+	Comment: *string,
+	Name: *string,
+	Rely: *string,
+}
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraint.property.columns">Columns</a></code> | <code>*[]*string</code> | The column(s) the constraint applies to. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraint.property.comment">Comment</a></code> | <code>*string</code> | Constraint comment. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraint.property.name">Name</a></code> | <code>*string</code> | Name of the constraint. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraint.property.rely">Rely</a></code> | <code>*string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. |
+
+---
+
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TableUniqueConstraint.property.columns"></a>
+
+```go
+Columns *[]*string
+```
+
+- *Type:* *[]*string
+
+The column(s) the constraint applies to.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
+
+---
+
+##### `Comment`<sup>Optional</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TableUniqueConstraint.property.comment"></a>
+
+```go
+Comment *string
+```
+
+- *Type:* *string
+
+Constraint comment.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+
+---
+
+##### `Name`<sup>Optional</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TableUniqueConstraint.property.name"></a>
+
+```go
+Name *string
+```
+
+- *Type:* *string
+
+Name of the constraint.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
+
+---
+
+##### `Rely`<sup>Optional</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TableUniqueConstraint.property.rely"></a>
+
+```go
+Rely *string
+```
+
+- *Type:* *string
+
+(Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite.
+
+Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
 
 ---
 
@@ -5419,6 +5769,586 @@ func InternalValue() TableDescribeOutput
 ```
 
 - *Type:* <a href="#@cdktn/provider-snowflake.table.TableDescribeOutput">TableDescribeOutput</a>
+
+---
+
+
+### TableForeignKeyConstraintList <a name="TableForeignKeyConstraintList" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+table.NewTableForeignKeyConstraintList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TableForeignKeyConstraintList
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* *bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.get">Get</a></code> | *No description.* |
+
+---
+
+##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.allWithMapKey"></a>
+
+```go
+func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* *string
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.computeFqn"></a>
+
+```go
+func ComputeFqn() *string
+```
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.resolve"></a>
+
+```go
+func Resolve(_context IResolveContext) interface{}
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.resolve.parameter._context"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.toString"></a>
+
+```go
+func ToString() *string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `Get` <a name="Get" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.get"></a>
+
+```go
+func Get(index *f64) TableForeignKeyConstraintOutputReference
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.get.parameter.index"></a>
+
+- *Type:* *f64
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.creationStack"></a>
+
+```go
+func CreationStack() *[]*string
+```
+
+- *Type:* *[]*string
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.fqn"></a>
+
+```go
+func Fqn() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintList.property.internalValue"></a>
+
+```go
+func InternalValue() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+
+### TableForeignKeyConstraintOutputReference <a name="TableForeignKeyConstraintOutputReference" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+table.NewTableForeignKeyConstraintOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TableForeignKeyConstraintOutputReference
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* *f64
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* *bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetComment">ResetComment</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetName">ResetName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetRely">ResetRely</a></code> | *No description.* |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.computeFqn"></a>
+
+```go
+func ComputeFqn() *string
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getAnyMapAttribute"></a>
+
+```go
+func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanAttribute"></a>
+
+```go
+func GetBooleanAttribute(terraformAttribute *string) IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanMapAttribute"></a>
+
+```go
+func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getListAttribute"></a>
+
+```go
+func GetListAttribute(terraformAttribute *string) *[]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberAttribute"></a>
+
+```go
+func GetNumberAttribute(terraformAttribute *string) *f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberListAttribute"></a>
+
+```go
+func GetNumberListAttribute(terraformAttribute *string) *[]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberMapAttribute"></a>
+
+```go
+func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringAttribute"></a>
+
+```go
+func GetStringAttribute(terraformAttribute *string) *string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringMapAttribute"></a>
+
+```go
+func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.interpolationForAttribute"></a>
+
+```go
+func InterpolationForAttribute(property *string) IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* *string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resolve"></a>
+
+```go
+func Resolve(_context IResolveContext) interface{}
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resolve.parameter._context"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.toString"></a>
+
+```go
+func ToString() *string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `ResetComment` <a name="ResetComment" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetComment"></a>
+
+```go
+func ResetComment()
+```
+
+##### `ResetName` <a name="ResetName" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetName"></a>
+
+```go
+func ResetName()
+```
+
+##### `ResetRely` <a name="ResetRely" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.resetRely"></a>
+
+```go
+func ResetRely()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.columnsInput">ColumnsInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.commentInput">CommentInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.refColumnsInput">RefColumnsInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.relyInput">RelyInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.tableNameInput">TableNameInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.columns">Columns</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.comment">Comment</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.refColumns">RefColumns</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.rely">Rely</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.tableName">TableName</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.creationStack"></a>
+
+```go
+func CreationStack() *[]*string
+```
+
+- *Type:* *[]*string
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.fqn"></a>
+
+```go
+func Fqn() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `ColumnsInput`<sup>Optional</sup> <a name="ColumnsInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.columnsInput"></a>
+
+```go
+func ColumnsInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `CommentInput`<sup>Optional</sup> <a name="CommentInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.commentInput"></a>
+
+```go
+func CommentInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.nameInput"></a>
+
+```go
+func NameInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `RefColumnsInput`<sup>Optional</sup> <a name="RefColumnsInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.refColumnsInput"></a>
+
+```go
+func RefColumnsInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `RelyInput`<sup>Optional</sup> <a name="RelyInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.relyInput"></a>
+
+```go
+func RelyInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `TableNameInput`<sup>Optional</sup> <a name="TableNameInput" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.tableNameInput"></a>
+
+```go
+func TableNameInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.columns"></a>
+
+```go
+func Columns() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `Comment`<sup>Required</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.comment"></a>
+
+```go
+func Comment() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.name"></a>
+
+```go
+func Name() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `RefColumns`<sup>Required</sup> <a name="RefColumns" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.refColumns"></a>
+
+```go
+func RefColumns() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `Rely`<sup>Required</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.rely"></a>
+
+```go
+func Rely() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `TableName`<sup>Required</sup> <a name="TableName" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.tableName"></a>
+
+```go
+func TableName() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TableForeignKeyConstraintOutputReference.property.internalValue"></a>
+
+```go
+func InternalValue() interface{}
+```
+
+- *Type:* interface{}
 
 ---
 
@@ -11441,24 +12371,24 @@ func InternalValue() TableParametersStorageSerializationPolicy
 ---
 
 
-### TablePrimaryKeyOutputReference <a name="TablePrimaryKeyOutputReference" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference"></a>
+### TablePrimaryKeyConstraintOutputReference <a name="TablePrimaryKeyConstraintOutputReference" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference"></a>
 
-#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.Initializer"></a>
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.Initializer"></a>
 
 ```go
 import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
 
-table.NewTablePrimaryKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TablePrimaryKeyOutputReference
+table.NewTablePrimaryKeyConstraintOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TablePrimaryKeyConstraintOutputReference
 ```
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
 
 ---
 
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.Initializer.parameter.terraformResource"></a>
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.Initializer.parameter.terraformResource"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
 
@@ -11466,7 +12396,7 @@ The parent resource.
 
 ---
 
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.Initializer.parameter.terraformAttribute"></a>
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.Initializer.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
@@ -11478,150 +12408,152 @@ The attribute on the parent resource this class is referencing.
 
 | **Name** | **Description** |
 | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.resetName">ResetName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetComment">ResetComment</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetName">ResetName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetRely">ResetRely</a></code> | *No description.* |
 
 ---
 
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.computeFqn"></a>
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.computeFqn"></a>
 
 ```go
 func ComputeFqn() *string
 ```
 
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getAnyMapAttribute"></a>
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getAnyMapAttribute"></a>
 
 ```go
 func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanAttribute"></a>
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanAttribute"></a>
 
 ```go
 func GetBooleanAttribute(terraformAttribute *string) IResolvable
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanMapAttribute"></a>
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanMapAttribute"></a>
 
 ```go
 func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getListAttribute"></a>
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getListAttribute"></a>
 
 ```go
 func GetListAttribute(terraformAttribute *string) *[]*string
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getListAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberAttribute"></a>
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberAttribute"></a>
 
 ```go
 func GetNumberAttribute(terraformAttribute *string) *f64
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberListAttribute"></a>
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberListAttribute"></a>
 
 ```go
 func GetNumberListAttribute(terraformAttribute *string) *[]*f64
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberMapAttribute"></a>
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberMapAttribute"></a>
 
 ```go
 func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringAttribute"></a>
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringAttribute"></a>
 
 ```go
 func GetStringAttribute(terraformAttribute *string) *string
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringMapAttribute"></a>
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringMapAttribute"></a>
 
 ```go
 func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 ```
 
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
 
 ---
 
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.interpolationForAttribute"></a>
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.interpolationForAttribute"></a>
 
 ```go
 func InterpolationForAttribute(property *string) IResolvable
 ```
 
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.interpolationForAttribute.parameter.property"></a>
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.interpolationForAttribute.parameter.property"></a>
 
 - *Type:* *string
 
 ---
 
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.resolve"></a>
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resolve"></a>
 
 ```go
 func Resolve(_context IResolveContext) interface{}
@@ -11629,13 +12561,13 @@ func Resolve(_context IResolveContext) interface{}
 
 Produce the Token's value at resolution time.
 
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.resolve.parameter._context"></a>
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resolve.parameter._context"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
 
 ---
 
-##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.toString"></a>
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.toString"></a>
 
 ```go
 func ToString() *string
@@ -11645,10 +12577,22 @@ Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
 
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.resetName"></a>
+##### `ResetComment` <a name="ResetComment" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetComment"></a>
+
+```go
+func ResetComment()
+```
+
+##### `ResetName` <a name="ResetName" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetName"></a>
 
 ```go
 func ResetName()
+```
+
+##### `ResetRely` <a name="ResetRely" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.resetRely"></a>
+
+```go
+func ResetRely()
 ```
 
 
@@ -11656,17 +12600,21 @@ func ResetName()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.keysInput">KeysInput</a></code> | <code>*[]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.keys">Keys</a></code> | <code>*[]*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.columnsInput">ColumnsInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.commentInput">CommentInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.relyInput">RelyInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.columns">Columns</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.comment">Comment</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.rely">Rely</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a></code> | *No description.* |
 
 ---
 
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.creationStack"></a>
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.creationStack"></a>
 
 ```go
 func CreationStack() *[]*string
@@ -11680,7 +12628,7 @@ If this returns an empty array the stack will not be attached.
 
 ---
 
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.fqn"></a>
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.fqn"></a>
 
 ```go
 func Fqn() *string
@@ -11690,17 +12638,27 @@ func Fqn() *string
 
 ---
 
-##### `KeysInput`<sup>Optional</sup> <a name="KeysInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.keysInput"></a>
+##### `ColumnsInput`<sup>Optional</sup> <a name="ColumnsInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.columnsInput"></a>
 
 ```go
-func KeysInput() *[]*string
+func ColumnsInput() *[]*string
 ```
 
 - *Type:* *[]*string
 
 ---
 
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.nameInput"></a>
+##### `CommentInput`<sup>Optional</sup> <a name="CommentInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.commentInput"></a>
+
+```go
+func CommentInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.nameInput"></a>
 
 ```go
 func NameInput() *string
@@ -11710,17 +12668,37 @@ func NameInput() *string
 
 ---
 
-##### `Keys`<sup>Required</sup> <a name="Keys" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.keys"></a>
+##### `RelyInput`<sup>Optional</sup> <a name="RelyInput" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.relyInput"></a>
 
 ```go
-func Keys() *[]*string
+func RelyInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.columns"></a>
+
+```go
+func Columns() *[]*string
 ```
 
 - *Type:* *[]*string
 
 ---
 
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.name"></a>
+##### `Comment`<sup>Required</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.comment"></a>
+
+```go
+func Comment() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.name"></a>
 
 ```go
 func Name() *string
@@ -11730,13 +12708,23 @@ func Name() *string
 
 ---
 
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TablePrimaryKeyOutputReference.property.internalValue"></a>
+##### `Rely`<sup>Required</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.rely"></a>
 
 ```go
-func InternalValue() TablePrimaryKey
+func Rely() *string
 ```
 
-- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKey">TablePrimaryKey</a>
+- *Type:* *string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TablePrimaryKeyConstraintOutputReference.property.internalValue"></a>
+
+```go
+func InternalValue() TablePrimaryKeyConstraint
+```
+
+- *Type:* <a href="#@cdktn/provider-snowflake.table.TablePrimaryKeyConstraint">TablePrimaryKeyConstraint</a>
 
 ---
 
@@ -13124,6 +14112,542 @@ func Update() *string
 ---
 
 ##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TableTimeoutsOutputReference.property.internalValue"></a>
+
+```go
+func InternalValue() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+
+### TableUniqueConstraintList <a name="TableUniqueConstraintList" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+table.NewTableUniqueConstraintList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) TableUniqueConstraintList
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* *bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.get">Get</a></code> | *No description.* |
+
+---
+
+##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.allWithMapKey"></a>
+
+```go
+func AllWithMapKey(mapKeyAttributeName *string) DynamicListTerraformIterator
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* *string
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.computeFqn"></a>
+
+```go
+func ComputeFqn() *string
+```
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.resolve"></a>
+
+```go
+func Resolve(_context IResolveContext) interface{}
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.resolve.parameter._context"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.toString"></a>
+
+```go
+func ToString() *string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `Get` <a name="Get" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.get"></a>
+
+```go
+func Get(index *f64) TableUniqueConstraintOutputReference
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.get.parameter.index"></a>
+
+- *Type:* *f64
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.creationStack"></a>
+
+```go
+func CreationStack() *[]*string
+```
+
+- *Type:* *[]*string
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.fqn"></a>
+
+```go
+func Fqn() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TableUniqueConstraintList.property.internalValue"></a>
+
+```go
+func InternalValue() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+
+### TableUniqueConstraintOutputReference <a name="TableUniqueConstraintOutputReference" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/table"
+
+table.NewTableUniqueConstraintOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) TableUniqueConstraintOutputReference
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>*f64</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>*bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* *f64
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* *bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetComment">ResetComment</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetName">ResetName</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetRely">ResetRely</a></code> | *No description.* |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.computeFqn"></a>
+
+```go
+func ComputeFqn() *string
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getAnyMapAttribute"></a>
+
+```go
+func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanAttribute"></a>
+
+```go
+func GetBooleanAttribute(terraformAttribute *string) IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanMapAttribute"></a>
+
+```go
+func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getListAttribute"></a>
+
+```go
+func GetListAttribute(terraformAttribute *string) *[]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberAttribute"></a>
+
+```go
+func GetNumberAttribute(terraformAttribute *string) *f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberListAttribute"></a>
+
+```go
+func GetNumberListAttribute(terraformAttribute *string) *[]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberMapAttribute"></a>
+
+```go
+func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringAttribute"></a>
+
+```go
+func GetStringAttribute(terraformAttribute *string) *string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringMapAttribute"></a>
+
+```go
+func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.interpolationForAttribute"></a>
+
+```go
+func InterpolationForAttribute(property *string) IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* *string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resolve"></a>
+
+```go
+func Resolve(_context IResolveContext) interface{}
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resolve.parameter._context"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.toString"></a>
+
+```go
+func ToString() *string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `ResetComment` <a name="ResetComment" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetComment"></a>
+
+```go
+func ResetComment()
+```
+
+##### `ResetName` <a name="ResetName" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetName"></a>
+
+```go
+func ResetName()
+```
+
+##### `ResetRely` <a name="ResetRely" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.resetRely"></a>
+
+```go
+func ResetRely()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.columnsInput">ColumnsInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.commentInput">CommentInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.relyInput">RelyInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.columns">Columns</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.comment">Comment</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.name">Name</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.rely">Rely</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.creationStack"></a>
+
+```go
+func CreationStack() *[]*string
+```
+
+- *Type:* *[]*string
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.fqn"></a>
+
+```go
+func Fqn() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `ColumnsInput`<sup>Optional</sup> <a name="ColumnsInput" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.columnsInput"></a>
+
+```go
+func ColumnsInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `CommentInput`<sup>Optional</sup> <a name="CommentInput" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.commentInput"></a>
+
+```go
+func CommentInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.nameInput"></a>
+
+```go
+func NameInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `RelyInput`<sup>Optional</sup> <a name="RelyInput" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.relyInput"></a>
+
+```go
+func RelyInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.columns"></a>
+
+```go
+func Columns() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `Comment`<sup>Required</sup> <a name="Comment" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.comment"></a>
+
+```go
+func Comment() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.name"></a>
+
+```go
+func Name() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Rely`<sup>Required</sup> <a name="Rely" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.rely"></a>
+
+```go
+func Rely() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-snowflake.table.TableUniqueConstraintOutputReference.property.internalValue"></a>
 
 ```go
 func InternalValue() interface{}
