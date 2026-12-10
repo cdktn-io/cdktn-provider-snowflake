@@ -1244,6 +1244,101 @@ export class DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSi
     return new DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs {
+}
+
+export function dataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsToTerraform(struct?: DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsToHclTerraform(struct?: DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecs | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // default - computed: true, optional: false, required: false
+  public get default() {
+    return this.getStringAttribute('default');
+  }
+
+  // description - computed: true, optional: false, required: false
+  public get description() {
+    return this.getStringAttribute('description');
+  }
+
+  // key - computed: true, optional: false, required: false
+  public get key() {
+    return this.getStringAttribute('key');
+  }
+
+  // level - computed: true, optional: false, required: false
+  public get level() {
+    return this.getStringAttribute('level');
+  }
+
+  // value - computed: true, optional: false, required: false
+  public get value() {
+    return this.getStringAttribute('value');
+  }
+}
+
+export class DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference {
+    return new DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface DataSnowflakeAccountsAccountsParametersShareRestrictions {
 }
 
@@ -5005,6 +5100,12 @@ export class DataSnowflakeAccountsAccountsParametersOutputReference extends cdkt
   private _serverlessTaskMinStatementSize = new DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList(this, "serverless_task_min_statement_size", false);
   public get serverlessTaskMinStatementSize() {
     return this._serverlessTaskMinStatementSize;
+  }
+
+  // service_caller_token_validity_secs - computed: true, optional: false, required: false
+  private _serviceCallerTokenValiditySecs = new DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList(this, "service_caller_token_validity_secs", false);
+  public get serviceCallerTokenValiditySecs() {
+    return this._serviceCallerTokenValiditySecs;
   }
 
   // share_restrictions - computed: true, optional: false, required: false

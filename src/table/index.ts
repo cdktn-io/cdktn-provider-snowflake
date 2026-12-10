@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table
+// https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,53 +15,53 @@ export interface TableConfig extends cdktn.TerraformMetaArguments {
   /**
   * Specifies whether to enable change tracking on the table. Default false.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#change_tracking Table#change_tracking}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#change_tracking Table#change_tracking}
   */
   readonly changeTracking?: boolean | cdktn.IResolvable;
   /**
   * A list of one or more table columns/expressions to be used as clustering key(s) for the table
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#cluster_by Table#cluster_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#cluster_by Table#cluster_by}
   */
   readonly clusterBy?: string[];
   /**
   * Specifies a comment for the table.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#comment Table#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
   */
   readonly comment?: string;
   /**
   * Specifies the number of days for which Time Travel actions (CLONE and UNDROP) can be performed on the database, as well as specifying the default Time Travel retention time for all schemas created in the database. For more details, see [Understanding & Using Time Travel](https://docs.snowflake.com/en/user-guide/data-time-travel). For more information, check [DATA_RETENTION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#data-retention-time-in-days).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#data_retention_time_in_days Table#data_retention_time_in_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#data_retention_time_in_days Table#data_retention_time_in_days}
   */
   readonly dataRetentionTimeInDays?: number;
   /**
   * The database in which to create the table. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#database Table#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#database Table#database}
   */
   readonly database: string;
   /**
   * Specifies a default collation specification for all schemas and tables added to the database. It can be overridden on schema or table level. For more information, see [collation specification](https://docs.snowflake.com/en/sql-reference/collation#label-collation-specification). For more information, check [DEFAULT_DDL_COLLATION docs](https://docs.snowflake.com/en/sql-reference/parameters#default-ddl-collation).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#default_ddl_collation Table#default_ddl_collation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#default_ddl_collation Table#default_ddl_collation}
   */
   readonly defaultDdlCollation?: string;
   /**
   * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to enable automatic table schema changes from data loaded into the table from source files, including semi-structured files. For more information, see [Table schema evolution](https://docs.snowflake.com/en/user-guide/data-load-schema-evolution). Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#enable_schema_evolution Table#enable_schema_evolution}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#enable_schema_evolution Table#enable_schema_evolution}
   */
   readonly enableSchemaEvolution?: string;
   /**
   * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to turn on DML error logging for the table. If the `ERROR_LOGGING` session parameter is set to `TRUE`, DML error logging is not turned on, regardless of whether it is turned on for specific tables. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#error_logging Table#error_logging}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#error_logging Table#error_logging}
   */
   readonly errorLogging?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#id Table#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#id Table#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -70,69 +70,81 @@ export interface TableConfig extends cdktn.TerraformMetaArguments {
   /**
   * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies a transient table. Transient tables participate in time travel to a limited degree, but they do not have a Fail-safe period, so they do not incur additional storage costs once they leave Time Travel. Changing this value recreates the table. Temporary and volatile tables are not supported by the resource. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#is_transient Table#is_transient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#is_transient Table#is_transient}
   */
   readonly isTransient?: string;
   /**
   * Object parameter that specifies the maximum number of days for which Snowflake can extend the data retention period for tables in the database to prevent streams on the tables from becoming stale. For more information, check [MAX_DATA_EXTENSION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#max-data-extension-time-in-days).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#max_data_extension_time_in_days Table#max_data_extension_time_in_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#max_data_extension_time_in_days Table#max_data_extension_time_in_days}
   */
   readonly maxDataExtensionTimeInDays?: number;
   /**
   * Specifies the identifier for the table; must be unique for the schema in which the table is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
   */
   readonly name: string;
   /**
   * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to enable row timestamps on the table. You must use a role with the OWNERSHIP privilege on the table. **Note:** setting it to `false` permanently deletes all stored `METADATA$ROW_LAST_COMMIT_TIME` values. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#row_timestamp Table#row_timestamp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#row_timestamp Table#row_timestamp}
   */
   readonly rowTimestamp?: string;
   /**
   * The schema in which to create the table. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#schema Table#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#schema Table#schema}
   */
   readonly schema: string;
   /**
   * aggregation_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#aggregation_policy Table#aggregation_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#aggregation_policy Table#aggregation_policy}
   */
   readonly aggregationPolicy?: TableAggregationPolicy;
   /**
   * column block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#column Table#column}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#column Table#column}
   */
   readonly column: TableColumn[] | cdktn.IResolvable;
   /**
+  * foreign_key_constraint block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#foreign_key_constraint Table#foreign_key_constraint}
+  */
+  readonly foreignKeyConstraint?: TableForeignKeyConstraint[] | cdktn.IResolvable;
+  /**
   * join_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#join_policy Table#join_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#join_policy Table#join_policy}
   */
   readonly joinPolicy?: TableJoinPolicy;
   /**
-  * primary_key block
+  * primary_key_constraint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#primary_key Table#primary_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#primary_key_constraint Table#primary_key_constraint}
   */
-  readonly primaryKey?: TablePrimaryKey;
+  readonly primaryKeyConstraint?: TablePrimaryKeyConstraint;
   /**
   * row_access_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#row_access_policy Table#row_access_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#row_access_policy Table#row_access_policy}
   */
   readonly rowAccessPolicy?: TableRowAccessPolicy;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#timeouts Table#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#timeouts Table#timeouts}
   */
   readonly timeouts?: TableTimeouts;
+  /**
+  * unique_constraint block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#unique_constraint Table#unique_constraint}
+  */
+  readonly uniqueConstraint?: TableUniqueConstraint[] | cdktn.IResolvable;
 }
 export interface TableDescribeOutput {
 }
@@ -1669,13 +1681,13 @@ export interface TableAggregationPolicy {
   /**
   * Defines which columns uniquely identify an entity within the table.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#entity_key Table#entity_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#entity_key Table#entity_key}
   */
   readonly entityKey?: string[];
   /**
   * Aggregation policy name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
   */
   readonly policyName: string;
 }
@@ -1787,7 +1799,7 @@ export interface TableColumnDefault {
   /**
   * The default value as a SQL expression, sent unchanged as `DEFAULT <expression>`. Quote string literals, for example `'pending'`. An empty string (`""`) is an empty string default: it is sent as `''`, and Snowflake returns it as `''`, so `""` and `"''"` show no difference. Use `<sequence>.NEXTVAL` for a sequence, for example `"${snowflake_sequence.example.fully_qualified_name}.NEXTVAL"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#expression Table#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#expression Table#expression}
   */
   readonly expression: string;
 }
@@ -1870,19 +1882,19 @@ export interface TableColumnIdentity {
   /**
   * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether the identity values are generated in increasing order (`ORDER`) or with no order guarantee (`NOORDER`). When not set, Snowflake applies the [NOORDER_SEQUENCE_AS_DEFAULT](https://docs.snowflake.com/en/sql-reference/parameters#noorder-sequence-as-default) parameter. Changing it on an existing column is not applied, the same as `start_num` and `step_num`. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#order Table#order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#order Table#order}
   */
   readonly order?: string;
   /**
   * (Default: `1`) The number to start incrementing at.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#start_num Table#start_num}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#start_num Table#start_num}
   */
   readonly startNum?: number;
   /**
   * (Default: `1`) Step size to increment by.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#step_num Table#step_num}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#step_num Table#step_num}
   */
   readonly stepNum?: number;
 }
@@ -2026,13 +2038,13 @@ export interface TableColumnMaskingPolicy {
   /**
   * Masking policy name. For more information about this resource, see [docs](./masking_policy).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
   */
   readonly policyName: string;
   /**
   * Specifies the arguments to pass into the conditional masking policy SQL expression, in order. The first column in the list specifies the column for the policy conditions to mask or tokenize the data and must match the column to which the masking policy is set. The additional columns specify the columns to evaluate to determine whether to mask or tokenize the data in each row of the query result when a query is made on the first column. If the USING clause is omitted, Snowflake treats the conditional masking policy as a normal masking policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#using Table#using}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#using Table#using}
   */
   readonly using?: string[];
 }
@@ -2144,7 +2156,7 @@ export interface TableColumnProjectionPolicy {
   /**
   * Projection policy name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
   */
   readonly policyName: string;
 }
@@ -2227,61 +2239,61 @@ export interface TableColumn {
   /**
   * Makes the column a [virtual column](https://docs.snowflake.com/en/sql-reference/virtual-columns) computed from this SQL expression, sent as `AS (<expression>)`. The expression can use literals, operators, deterministic system-defined functions, and virtual columns defined earlier in the table. The column `type` must be compatible with the type of the expression. A virtual column cannot have `default` or `identity`. Differences in letter case, whitespace, double quotes, and outer parentheses do not plan a change, because Snowflake reports the expression in a normalized form. Changing the expression drops the column and adds it again at the end of the table.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#as Table#as}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#as Table#as}
   */
   readonly as?: string;
   /**
   * (Default: ``) Column collation, e.g. utf8
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#collate Table#collate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#collate Table#collate}
   */
   readonly collate?: string;
   /**
   * (Default: ``) Column comment
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#comment Table#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
   */
   readonly comment?: string;
   /**
   * Column name. The provider always double-quotes it, so the name is case-sensitive: `id` and `ID` are different columns. Use uppercase to get the same column as an unquoted identifier in SQL.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
   */
   readonly name: string;
   /**
   * Whether to restrict the column to NOT NULL values. When it is not set or `false`, the column allows null values, and an external change of the NOT NULL constraint is planned as a change. **Note**: A column used in a primary key constraint is NOT NULL in Snowflake, so set it to `true` for such a column.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#not_null Table#not_null}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#not_null Table#not_null}
   */
   readonly notNull?: boolean | cdktn.IResolvable;
   /**
   * Column type, e.g. VARIANT. For a full list of column types, see [Summary of Data Types](https://docs.snowflake.com/en/sql-reference/intro-summary-data-types).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#type Table#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#type Table#type}
   */
   readonly type: string;
   /**
   * default block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#default Table#default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#default Table#default}
   */
   readonly default?: TableColumnDefault;
   /**
   * identity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#identity Table#identity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#identity Table#identity}
   */
   readonly identity?: TableColumnIdentity;
   /**
   * masking_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#masking_policy Table#masking_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#masking_policy Table#masking_policy}
   */
   readonly maskingPolicy?: TableColumnMaskingPolicy;
   /**
   * projection_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#projection_policy Table#projection_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#projection_policy Table#projection_policy}
   */
   readonly projectionPolicy?: TableColumnProjectionPolicy;
 }
@@ -2650,17 +2662,301 @@ export class TableColumnList extends cdktn.ComplexList {
     return new TableColumnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface TableForeignKeyConstraint {
+  /**
+  * The local column(s) the foreign key is defined on.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
+  */
+  readonly columns: string[];
+  /**
+  * Constraint comment.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+  */
+  readonly comment?: string;
+  /**
+  * Name of the constraint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
+  */
+  readonly name?: string;
+  /**
+  * The column(s) in the referenced table that the foreign key references.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#ref_columns Table#ref_columns}
+  */
+  readonly refColumns: string[];
+  /**
+  * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
+  */
+  readonly rely?: string;
+  /**
+  * The table that the foreign key references.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#table_name Table#table_name}
+  */
+  readonly tableName: string;
+}
+
+export function tableForeignKeyConstraintToTerraform(struct?: TableForeignKeyConstraint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.columns),
+    comment: cdktn.stringToTerraform(struct!.comment),
+    name: cdktn.stringToTerraform(struct!.name),
+    ref_columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.refColumns),
+    rely: cdktn.stringToTerraform(struct!.rely),
+    table_name: cdktn.stringToTerraform(struct!.tableName),
+  }
+}
+
+
+export function tableForeignKeyConstraintToHclTerraform(struct?: TableForeignKeyConstraint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    columns: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.columns),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    comment: {
+      value: cdktn.stringToHclTerraform(struct!.comment),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    ref_columns: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.refColumns),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    rely: {
+      value: cdktn.stringToHclTerraform(struct!.rely),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    table_name: {
+      value: cdktn.stringToHclTerraform(struct!.tableName),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class TableForeignKeyConstraintOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): TableForeignKeyConstraint | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._columns !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.columns = this._columns;
+    }
+    if (this._comment !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.comment = this._comment;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._refColumns !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.refColumns = this._refColumns;
+    }
+    if (this._rely !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.rely = this._rely;
+    }
+    if (this._tableName !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.tableName = this._tableName;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: TableForeignKeyConstraint | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._columns = undefined;
+      this._comment = undefined;
+      this._name = undefined;
+      this._refColumns = undefined;
+      this._rely = undefined;
+      this._tableName = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._columns = value.columns;
+      this._comment = value.comment;
+      this._name = value.name;
+      this._refColumns = value.refColumns;
+      this._rely = value.rely;
+      this._tableName = value.tableName;
+    }
+  }
+
+  // columns - computed: false, optional: false, required: true
+  private _columns?: string[]; 
+  public get columns() {
+    return this.getListAttribute('columns');
+  }
+  public set columns(value: string[]) {
+    this._columns = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnsInput() {
+    return this._columns;
+  }
+
+  // comment - computed: false, optional: true, required: false
+  private _comment?: string; 
+  public get comment() {
+    return this.getStringAttribute('comment');
+  }
+  public set comment(value: string) {
+    this._comment = value;
+  }
+  public resetComment() {
+    this._comment = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get commentInput() {
+    return this._comment;
+  }
+
+  // name - computed: false, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // ref_columns - computed: false, optional: false, required: true
+  private _refColumns?: string[]; 
+  public get refColumns() {
+    return this.getListAttribute('ref_columns');
+  }
+  public set refColumns(value: string[]) {
+    this._refColumns = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get refColumnsInput() {
+    return this._refColumns;
+  }
+
+  // rely - computed: false, optional: true, required: false
+  private _rely?: string; 
+  public get rely() {
+    return this.getStringAttribute('rely');
+  }
+  public set rely(value: string) {
+    this._rely = value;
+  }
+  public resetRely() {
+    this._rely = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get relyInput() {
+    return this._rely;
+  }
+
+  // table_name - computed: false, optional: false, required: true
+  private _tableName?: string; 
+  public get tableName() {
+    return this.getStringAttribute('table_name');
+  }
+  public set tableName(value: string) {
+    this._tableName = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get tableNameInput() {
+    return this._tableName;
+  }
+}
+
+export class TableForeignKeyConstraintList extends cdktn.ComplexList {
+  public internalValue? : TableForeignKeyConstraint[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): TableForeignKeyConstraintOutputReference {
+    return new TableForeignKeyConstraintOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface TableJoinPolicy {
   /**
   * Defines which columns can be used as join keys on the table.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#allowed_join_keys Table#allowed_join_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#allowed_join_keys Table#allowed_join_keys}
   */
   readonly allowedJoinKeys?: string[];
   /**
   * Join policy name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
   */
   readonly policyName: string;
 }
@@ -2768,47 +3064,73 @@ export class TableJoinPolicyOutputReference extends cdktn.ComplexObject {
     return this._policyName;
   }
 }
-export interface TablePrimaryKey {
+export interface TablePrimaryKeyConstraint {
   /**
-  * Columns to use in primary key
+  * The column(s) the constraint applies to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#keys Table#keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
   */
-  readonly keys: string[];
+  readonly columns: string[];
   /**
-  * Name of constraint
+  * Constraint comment.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#name Table#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+  */
+  readonly comment?: string;
+  /**
+  * Name of the constraint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
   */
   readonly name?: string;
+  /**
+  * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
+  */
+  readonly rely?: string;
 }
 
-export function tablePrimaryKeyToTerraform(struct?: TablePrimaryKeyOutputReference | TablePrimaryKey): any {
+export function tablePrimaryKeyConstraintToTerraform(struct?: TablePrimaryKeyConstraintOutputReference | TablePrimaryKeyConstraint): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.keys),
+    columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.columns),
+    comment: cdktn.stringToTerraform(struct!.comment),
     name: cdktn.stringToTerraform(struct!.name),
+    rely: cdktn.stringToTerraform(struct!.rely),
   }
 }
 
 
-export function tablePrimaryKeyToHclTerraform(struct?: TablePrimaryKeyOutputReference | TablePrimaryKey): any {
+export function tablePrimaryKeyConstraintToHclTerraform(struct?: TablePrimaryKeyConstraintOutputReference | TablePrimaryKeyConstraint): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
-    keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.keys),
+    columns: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.columns),
       isBlock: false,
       type: "list",
       storageClassType: "stringList",
     },
+    comment: {
+      value: cdktn.stringToHclTerraform(struct!.comment),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    rely: {
+      value: cdktn.stringToHclTerraform(struct!.rely),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -2819,7 +3141,7 @@ export function tablePrimaryKeyToHclTerraform(struct?: TablePrimaryKeyOutputRefe
   return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
 }
 
-export class TablePrimaryKeyOutputReference extends cdktn.ComplexObject {
+export class TablePrimaryKeyConstraintOutputReference extends cdktn.ComplexObject {
   private isEmptyObject = false;
 
   /**
@@ -2830,44 +3152,72 @@ export class TablePrimaryKeyOutputReference extends cdktn.ComplexObject {
     super(terraformResource, terraformAttribute, false, 0);
   }
 
-  public get internalValue(): TablePrimaryKey | undefined {
+  public get internalValue(): TablePrimaryKeyConstraint | undefined {
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
-    if (this._keys !== undefined) {
+    if (this._columns !== undefined) {
       hasAnyValues = true;
-      internalValueResult.keys = this._keys;
+      internalValueResult.columns = this._columns;
+    }
+    if (this._comment !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.comment = this._comment;
     }
     if (this._name !== undefined) {
       hasAnyValues = true;
       internalValueResult.name = this._name;
     }
+    if (this._rely !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.rely = this._rely;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
-  public set internalValue(value: TablePrimaryKey | undefined) {
+  public set internalValue(value: TablePrimaryKeyConstraint | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
-      this._keys = undefined;
+      this._columns = undefined;
+      this._comment = undefined;
       this._name = undefined;
+      this._rely = undefined;
     }
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
-      this._keys = value.keys;
+      this._columns = value.columns;
+      this._comment = value.comment;
       this._name = value.name;
+      this._rely = value.rely;
     }
   }
 
-  // keys - computed: false, optional: false, required: true
-  private _keys?: string[]; 
-  public get keys() {
-    return this.getListAttribute('keys');
+  // columns - computed: false, optional: false, required: true
+  private _columns?: string[]; 
+  public get columns() {
+    return this.getListAttribute('columns');
   }
-  public set keys(value: string[]) {
-    this._keys = value;
+  public set columns(value: string[]) {
+    this._columns = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get keysInput() {
-    return this._keys;
+  public get columnsInput() {
+    return this._columns;
+  }
+
+  // comment - computed: false, optional: true, required: false
+  private _comment?: string; 
+  public get comment() {
+    return this.getStringAttribute('comment');
+  }
+  public set comment(value: string) {
+    this._comment = value;
+  }
+  public resetComment() {
+    this._comment = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get commentInput() {
+    return this._comment;
   }
 
   // name - computed: false, optional: true, required: false
@@ -2885,18 +3235,34 @@ export class TablePrimaryKeyOutputReference extends cdktn.ComplexObject {
   public get nameInput() {
     return this._name;
   }
+
+  // rely - computed: false, optional: true, required: false
+  private _rely?: string; 
+  public get rely() {
+    return this.getStringAttribute('rely');
+  }
+  public set rely(value: string) {
+    this._rely = value;
+  }
+  public resetRely() {
+    this._rely = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get relyInput() {
+    return this._rely;
+  }
 }
 export interface TableRowAccessPolicy {
   /**
   * Defines which columns are affected by the policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#on Table#on}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#on Table#on}
   */
   readonly on: string[];
   /**
   * Row access policy name. For more information about this resource, see [docs](./row_access_policy).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#policy_name Table#policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#policy_name Table#policy_name}
   */
   readonly policyName: string;
 }
@@ -3003,19 +3369,19 @@ export class TableRowAccessPolicyOutputReference extends cdktn.ComplexObject {
 }
 export interface TableTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#create Table#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#create Table#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#delete Table#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#delete Table#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#read Table#read}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#read Table#read}
   */
   readonly read?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#update Table#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#update Table#update}
   */
   readonly update?: string;
 }
@@ -3194,9 +3560,229 @@ export class TableTimeoutsOutputReference extends cdktn.ComplexObject {
     return this._update;
   }
 }
+export interface TableUniqueConstraint {
+  /**
+  * The column(s) the constraint applies to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#columns Table#columns}
+  */
+  readonly columns: string[];
+  /**
+  * Constraint comment.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#comment Table#comment}
+  */
+  readonly comment?: string;
+  /**
+  * Name of the constraint.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#name Table#name}
+  */
+  readonly name?: string;
+  /**
+  * (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Whether the optimizer relies on the constraint (`RELY`) or not (`NORELY`) during query rewrite. Set it to `true` only if the data complies with the constraint. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#rely Table#rely}
+  */
+  readonly rely?: string;
+}
+
+export function tableUniqueConstraintToTerraform(struct?: TableUniqueConstraint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.columns),
+    comment: cdktn.stringToTerraform(struct!.comment),
+    name: cdktn.stringToTerraform(struct!.name),
+    rely: cdktn.stringToTerraform(struct!.rely),
+  }
+}
+
+
+export function tableUniqueConstraintToHclTerraform(struct?: TableUniqueConstraint | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    columns: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.columns),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+    comment: {
+      value: cdktn.stringToHclTerraform(struct!.comment),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    name: {
+      value: cdktn.stringToHclTerraform(struct!.name),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    rely: {
+      value: cdktn.stringToHclTerraform(struct!.rely),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class TableUniqueConstraintOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): TableUniqueConstraint | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._columns !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.columns = this._columns;
+    }
+    if (this._comment !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.comment = this._comment;
+    }
+    if (this._name !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.name = this._name;
+    }
+    if (this._rely !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.rely = this._rely;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: TableUniqueConstraint | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._columns = undefined;
+      this._comment = undefined;
+      this._name = undefined;
+      this._rely = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._columns = value.columns;
+      this._comment = value.comment;
+      this._name = value.name;
+      this._rely = value.rely;
+    }
+  }
+
+  // columns - computed: false, optional: false, required: true
+  private _columns?: string[]; 
+  public get columns() {
+    return this.getListAttribute('columns');
+  }
+  public set columns(value: string[]) {
+    this._columns = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get columnsInput() {
+    return this._columns;
+  }
+
+  // comment - computed: false, optional: true, required: false
+  private _comment?: string; 
+  public get comment() {
+    return this.getStringAttribute('comment');
+  }
+  public set comment(value: string) {
+    this._comment = value;
+  }
+  public resetComment() {
+    this._comment = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get commentInput() {
+    return this._comment;
+  }
+
+  // name - computed: false, optional: true, required: false
+  private _name?: string; 
+  public get name() {
+    return this.getStringAttribute('name');
+  }
+  public set name(value: string) {
+    this._name = value;
+  }
+  public resetName() {
+    this._name = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get nameInput() {
+    return this._name;
+  }
+
+  // rely - computed: false, optional: true, required: false
+  private _rely?: string; 
+  public get rely() {
+    return this.getStringAttribute('rely');
+  }
+  public set rely(value: string) {
+    this._rely = value;
+  }
+  public resetRely() {
+    this._rely = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get relyInput() {
+    return this._rely;
+  }
+}
+
+export class TableUniqueConstraintList extends cdktn.ComplexList {
+  public internalValue? : TableUniqueConstraint[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): TableUniqueConstraintOutputReference {
+    return new TableUniqueConstraintOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table snowflake_table}
+* Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table snowflake_table}
 */
 export class Table extends cdktn.TerraformResource {
 
@@ -3212,7 +3798,7 @@ export class Table extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Table resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Table to import
-  * @param importFromId The id of the existing Table that should be imported. Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Table that should be imported. Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Table to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3224,7 +3810,7 @@ export class Table extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.24.0/docs/resources/table snowflake_table} Resource
+  * Create a new {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table snowflake_table} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3235,7 +3821,7 @@ export class Table extends cdktn.TerraformResource {
       terraformResourceType: 'snowflake_table',
       terraformGeneratorMetadata: {
         providerName: 'snowflake',
-        providerVersion: '2.24.0',
+        providerVersion: '2.25.0',
         providerVersionConstraint: ' ~> 2.0'
       },
       provider: config.provider,
@@ -3262,10 +3848,12 @@ export class Table extends cdktn.TerraformResource {
     this._schema = config.schema;
     this._aggregationPolicy.internalValue = config.aggregationPolicy;
     this._column.internalValue = config.column;
+    this._foreignKeyConstraint.internalValue = config.foreignKeyConstraint;
     this._joinPolicy.internalValue = config.joinPolicy;
-    this._primaryKey.internalValue = config.primaryKey;
+    this._primaryKeyConstraint.internalValue = config.primaryKeyConstraint;
     this._rowAccessPolicy.internalValue = config.rowAccessPolicy;
     this._timeouts.internalValue = config.timeouts;
+    this._uniqueConstraint.internalValue = config.uniqueConstraint;
   }
 
   // ==========
@@ -3539,6 +4127,22 @@ export class Table extends cdktn.TerraformResource {
     return this._column.internalValue;
   }
 
+  // foreign_key_constraint - computed: false, optional: true, required: false
+  private _foreignKeyConstraint = new TableForeignKeyConstraintList(this, "foreign_key_constraint", false);
+  public get foreignKeyConstraint() {
+    return this._foreignKeyConstraint;
+  }
+  public putForeignKeyConstraint(value: TableForeignKeyConstraint[] | cdktn.IResolvable) {
+    this._foreignKeyConstraint.internalValue = value;
+  }
+  public resetForeignKeyConstraint() {
+    this._foreignKeyConstraint.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get foreignKeyConstraintInput() {
+    return this._foreignKeyConstraint.internalValue;
+  }
+
   // join_policy - computed: false, optional: true, required: false
   private _joinPolicy = new TableJoinPolicyOutputReference(this, "join_policy");
   public get joinPolicy() {
@@ -3555,20 +4159,20 @@ export class Table extends cdktn.TerraformResource {
     return this._joinPolicy.internalValue;
   }
 
-  // primary_key - computed: false, optional: true, required: false
-  private _primaryKey = new TablePrimaryKeyOutputReference(this, "primary_key");
-  public get primaryKey() {
-    return this._primaryKey;
+  // primary_key_constraint - computed: false, optional: true, required: false
+  private _primaryKeyConstraint = new TablePrimaryKeyConstraintOutputReference(this, "primary_key_constraint");
+  public get primaryKeyConstraint() {
+    return this._primaryKeyConstraint;
   }
-  public putPrimaryKey(value: TablePrimaryKey) {
-    this._primaryKey.internalValue = value;
+  public putPrimaryKeyConstraint(value: TablePrimaryKeyConstraint) {
+    this._primaryKeyConstraint.internalValue = value;
   }
-  public resetPrimaryKey() {
-    this._primaryKey.internalValue = undefined;
+  public resetPrimaryKeyConstraint() {
+    this._primaryKeyConstraint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get primaryKeyInput() {
-    return this._primaryKey.internalValue;
+  public get primaryKeyConstraintInput() {
+    return this._primaryKeyConstraint.internalValue;
   }
 
   // row_access_policy - computed: false, optional: true, required: false
@@ -3603,6 +4207,22 @@ export class Table extends cdktn.TerraformResource {
     return this._timeouts.internalValue;
   }
 
+  // unique_constraint - computed: false, optional: true, required: false
+  private _uniqueConstraint = new TableUniqueConstraintList(this, "unique_constraint", false);
+  public get uniqueConstraint() {
+    return this._uniqueConstraint;
+  }
+  public putUniqueConstraint(value: TableUniqueConstraint[] | cdktn.IResolvable) {
+    this._uniqueConstraint.internalValue = value;
+  }
+  public resetUniqueConstraint() {
+    this._uniqueConstraint.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get uniqueConstraintInput() {
+    return this._uniqueConstraint.internalValue;
+  }
+
   // =========
   // SYNTHESIS
   // =========
@@ -3625,10 +4245,12 @@ export class Table extends cdktn.TerraformResource {
       schema: cdktn.stringToTerraform(this._schema),
       aggregation_policy: tableAggregationPolicyToTerraform(this._aggregationPolicy.internalValue),
       column: cdktn.listMapper(tableColumnToTerraform, true)(this._column.internalValue),
+      foreign_key_constraint: cdktn.listMapper(tableForeignKeyConstraintToTerraform, true)(this._foreignKeyConstraint.internalValue),
       join_policy: tableJoinPolicyToTerraform(this._joinPolicy.internalValue),
-      primary_key: tablePrimaryKeyToTerraform(this._primaryKey.internalValue),
+      primary_key_constraint: tablePrimaryKeyConstraintToTerraform(this._primaryKeyConstraint.internalValue),
       row_access_policy: tableRowAccessPolicyToTerraform(this._rowAccessPolicy.internalValue),
       timeouts: tableTimeoutsToTerraform(this._timeouts.internalValue),
+      unique_constraint: cdktn.listMapper(tableUniqueConstraintToTerraform, true)(this._uniqueConstraint.internalValue),
     };
   }
 
@@ -3730,17 +4352,23 @@ export class Table extends cdktn.TerraformResource {
         type: "list",
         storageClassType: "TableColumnList",
       },
+      foreign_key_constraint: {
+        value: cdktn.listMapperHcl(tableForeignKeyConstraintToHclTerraform, true)(this._foreignKeyConstraint.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "TableForeignKeyConstraintList",
+      },
       join_policy: {
         value: tableJoinPolicyToHclTerraform(this._joinPolicy.internalValue),
         isBlock: true,
         type: "list",
         storageClassType: "TableJoinPolicyList",
       },
-      primary_key: {
-        value: tablePrimaryKeyToHclTerraform(this._primaryKey.internalValue),
+      primary_key_constraint: {
+        value: tablePrimaryKeyConstraintToHclTerraform(this._primaryKeyConstraint.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "TablePrimaryKeyList",
+        storageClassType: "TablePrimaryKeyConstraintList",
       },
       row_access_policy: {
         value: tableRowAccessPolicyToHclTerraform(this._rowAccessPolicy.internalValue),
@@ -3753,6 +4381,12 @@ export class Table extends cdktn.TerraformResource {
         isBlock: true,
         type: "struct",
         storageClassType: "TableTimeouts",
+      },
+      unique_constraint: {
+        value: cdktn.listMapperHcl(tableUniqueConstraintToHclTerraform, true)(this._uniqueConstraint.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "TableUniqueConstraintList",
       },
     };
 
