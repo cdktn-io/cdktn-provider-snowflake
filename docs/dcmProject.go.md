@@ -4,7 +4,9 @@
 
 ### DcmProject <a name="DcmProject" id="@cdktn/provider-snowflake.dcmProject.DcmProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project snowflake_dcm_project}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project | snowflake_dcm_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProject.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the DcmProject to import.
 
 The id of the existing DcmProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -998,7 +1000,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/dcmproject
 | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.name">Name</a></code> | <code>*string</code> | Specifies the identifier for the dcm project; |
 | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.schema">Schema</a></code> | <code>*string</code> | The schema in which to create the dcm project. |
 | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.comment">Comment</a></code> | <code>*string</code> | Specifies a comment for the DCM project. |
-| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#id DcmProject#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#id \| DcmProject#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.logLevel">LogLevel</a></code> | <code>*string</code> | Specifies the severity level of messages that should be ingested and made available in the active event table. |
 | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts">DcmProjectTimeouts</a></code> | timeouts block. |
 
@@ -1086,7 +1088,7 @@ The database in which to create the dcm project.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#database DcmProject#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#database | DcmProject#database}
 
 ---
 
@@ -1102,7 +1104,7 @@ Specifies the identifier for the dcm project;
 
 must be unique for the schema in which the dcm project is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#name DcmProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#name | DcmProject#name}
 
 ---
 
@@ -1118,7 +1120,7 @@ The schema in which to create the dcm project.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#schema DcmProject#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#schema | DcmProject#schema}
 
 ---
 
@@ -1132,7 +1134,7 @@ Comment *string
 
 Specifies a comment for the DCM project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#comment DcmProject#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#comment | DcmProject#comment}
 
 ---
 
@@ -1144,7 +1146,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#id DcmProject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#id | DcmProject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1163,7 +1165,7 @@ Specifies the severity level of messages that should be ingested and made availa
 
 Messages at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#log_level DcmProject#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#log_level | DcmProject#log_level}
 
 ---
 
@@ -1177,7 +1179,7 @@ Timeouts DcmProjectTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#timeouts DcmProject#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#timeouts | DcmProject#timeouts}
 
 ---
 
@@ -1252,10 +1254,10 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/dcmproject
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#create DcmProject#create}. |
-| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#delete DcmProject#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#read DcmProject#read}. |
-| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#update DcmProject#update}. |
+| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#create \| DcmProject#create}. |
+| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#delete \| DcmProject#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#read \| DcmProject#read}. |
+| <code><a href="#@cdktn/provider-snowflake.dcmProject.DcmProjectTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#update \| DcmProject#update}. |
 
 ---
 
@@ -1267,7 +1269,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#create DcmProject#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#create | DcmProject#create}.
 
 ---
 
@@ -1279,7 +1281,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#delete DcmProject#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#delete | DcmProject#delete}.
 
 ---
 
@@ -1291,7 +1293,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#read DcmProject#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#read | DcmProject#read}.
 
 ---
 
@@ -1303,13 +1305,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#update DcmProject#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/dcm_project#update | DcmProject#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DcmProjectDescribeOutputList <a name="DcmProjectDescribeOutputList" id="@cdktn/provider-snowflake.dcmProject.DcmProjectDescribeOutputList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectDescribeOutputList.Initializer"></a>
 
@@ -1459,6 +1463,8 @@ func Fqn() *string
 
 
 ### DcmProjectDescribeOutputOutputReference <a name="DcmProjectDescribeOutputOutputReference" id="@cdktn/provider-snowflake.dcmProject.DcmProjectDescribeOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectDescribeOutputOutputReference.Initializer"></a>
 
@@ -1826,6 +1832,8 @@ func InternalValue() DcmProjectDescribeOutput
 
 ### DcmProjectParametersList <a name="DcmProjectParametersList" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersList.Initializer"></a>
 
 ```go
@@ -1975,6 +1983,8 @@ func Fqn() *string
 
 ### DcmProjectParametersLogLevelList <a name="DcmProjectParametersLogLevelList" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersLogLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersLogLevelList.Initializer"></a>
 
 ```go
@@ -2123,6 +2133,8 @@ func Fqn() *string
 
 
 ### DcmProjectParametersLogLevelOutputReference <a name="DcmProjectParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersLogLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersLogLevelOutputReference.Initializer"></a>
 
@@ -2446,6 +2458,8 @@ func InternalValue() DcmProjectParametersLogLevel
 
 ### DcmProjectParametersOutputReference <a name="DcmProjectParametersOutputReference" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectParametersOutputReference.Initializer"></a>
 
 ```go
@@ -2724,6 +2738,8 @@ func InternalValue() DcmProjectParameters
 
 ### DcmProjectShowOutputList <a name="DcmProjectShowOutputList" id="@cdktn/provider-snowflake.dcmProject.DcmProjectShowOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectShowOutputList.Initializer"></a>
 
 ```go
@@ -2872,6 +2888,8 @@ func Fqn() *string
 
 
 ### DcmProjectShowOutputOutputReference <a name="DcmProjectShowOutputOutputReference" id="@cdktn/provider-snowflake.dcmProject.DcmProjectShowOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectShowOutputOutputReference.Initializer"></a>
 
@@ -3227,6 +3245,8 @@ func InternalValue() DcmProjectShowOutput
 
 
 ### DcmProjectTimeoutsOutputReference <a name="DcmProjectTimeoutsOutputReference" id="@cdktn/provider-snowflake.dcmProject.DcmProjectTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dcmProject.DcmProjectTimeoutsOutputReference.Initializer"></a>
 

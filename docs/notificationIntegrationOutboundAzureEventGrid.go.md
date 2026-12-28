@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationOutboundAzureEventGrid <a name="NotificationIntegrationOutboundAzureEventGrid" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGrid"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid snowflake_notification_integration_outbound_azure_event_grid}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid | snowflake_notification_integration_outbound_azure_event_grid}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGrid.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the NotificationIntegrationOut
 
 The id of the existing NotificationIntegrationOutboundAzureEventGrid that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1003,7 +1005,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/notificati
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Specifies whether the notification integration is enabled. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.name">Name</a></code> | <code>*string</code> | Specifies the identifier for the notification integration outbound azure event grid; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.comment">Comment</a></code> | <code>*string</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#id NotificationIntegrationOutboundAzureEventGrid#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#id \| NotificationIntegrationOutboundAzureEventGrid#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts">NotificationIntegrationOutboundAzureEventGridTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1088,7 +1090,7 @@ AzureEventGridTopicEndpoint *string
 
 Specifies the endpoint of the Event Grid topic that Snowflake sends the notifications to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#azure_event_grid_topic_endpoint NotificationIntegrationOutboundAzureEventGrid#azure_event_grid_topic_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#azure_event_grid_topic_endpoint | NotificationIntegrationOutboundAzureEventGrid#azure_event_grid_topic_endpoint}
 
 ---
 
@@ -1102,7 +1104,7 @@ AzureTenantId *string
 
 Specifies the ID of the Azure Active Directory tenant that Snowflake uses to generate the consent URL for the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#azure_tenant_id NotificationIntegrationOutboundAzureEventGrid#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#azure_tenant_id | NotificationIntegrationOutboundAzureEventGrid#azure_tenant_id}
 
 ---
 
@@ -1118,7 +1120,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#enabled NotificationIntegrationOutboundAzureEventGrid#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#enabled | NotificationIntegrationOutboundAzureEventGrid#enabled}
 
 ---
 
@@ -1134,7 +1136,7 @@ Specifies the identifier for the notification integration outbound azure event g
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#name NotificationIntegrationOutboundAzureEventGrid#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#name | NotificationIntegrationOutboundAzureEventGrid#name}
 
 ---
 
@@ -1148,7 +1150,7 @@ Comment *string
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#comment NotificationIntegrationOutboundAzureEventGrid#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#comment | NotificationIntegrationOutboundAzureEventGrid#comment}
 
 ---
 
@@ -1160,7 +1162,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#id NotificationIntegrationOutboundAzureEventGrid#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#id | NotificationIntegrationOutboundAzureEventGrid#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1177,7 +1179,7 @@ Timeouts NotificationIntegrationOutboundAzureEventGridTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#timeouts NotificationIntegrationOutboundAzureEventGrid#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#timeouts | NotificationIntegrationOutboundAzureEventGrid#timeouts}
 
 ---
 
@@ -1226,10 +1228,10 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/notificati
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#create NotificationIntegrationOutboundAzureEventGrid#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#delete NotificationIntegrationOutboundAzureEventGrid#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#read NotificationIntegrationOutboundAzureEventGrid#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#update NotificationIntegrationOutboundAzureEventGrid#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#create \| NotificationIntegrationOutboundAzureEventGrid#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#delete \| NotificationIntegrationOutboundAzureEventGrid#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#read \| NotificationIntegrationOutboundAzureEventGrid#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#update \| NotificationIntegrationOutboundAzureEventGrid#update}. |
 
 ---
 
@@ -1241,7 +1243,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#create NotificationIntegrationOutboundAzureEventGrid#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#create | NotificationIntegrationOutboundAzureEventGrid#create}.
 
 ---
 
@@ -1253,7 +1255,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#delete NotificationIntegrationOutboundAzureEventGrid#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#delete | NotificationIntegrationOutboundAzureEventGrid#delete}.
 
 ---
 
@@ -1265,7 +1267,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#read NotificationIntegrationOutboundAzureEventGrid#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#read | NotificationIntegrationOutboundAzureEventGrid#read}.
 
 ---
 
@@ -1277,13 +1279,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#update NotificationIntegrationOutboundAzureEventGrid#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_azure_event_grid#update | NotificationIntegrationOutboundAzureEventGrid#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationOutboundAzureEventGridDescribeOutputList <a name="NotificationIntegrationOutboundAzureEventGridDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridDescribeOutputList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridDescribeOutputList.Initializer"></a>
 
@@ -1433,6 +1437,8 @@ func Fqn() *string
 
 
 ### NotificationIntegrationOutboundAzureEventGridDescribeOutputOutputReference <a name="NotificationIntegrationOutboundAzureEventGridDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridDescribeOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridDescribeOutputOutputReference.Initializer"></a>
 
@@ -1789,6 +1795,8 @@ func InternalValue() NotificationIntegrationOutboundAzureEventGridDescribeOutput
 
 ### NotificationIntegrationOutboundAzureEventGridShowOutputList <a name="NotificationIntegrationOutboundAzureEventGridShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridShowOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridShowOutputList.Initializer"></a>
 
 ```go
@@ -1937,6 +1945,8 @@ func Fqn() *string
 
 
 ### NotificationIntegrationOutboundAzureEventGridShowOutputOutputReference <a name="NotificationIntegrationOutboundAzureEventGridShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridShowOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridShowOutputOutputReference.Initializer"></a>
 
@@ -2281,6 +2291,8 @@ func InternalValue() NotificationIntegrationOutboundAzureEventGridShowOutput
 
 
 ### NotificationIntegrationOutboundAzureEventGridTimeoutsOutputReference <a name="NotificationIntegrationOutboundAzureEventGridTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAzureEventGrid.NotificationIntegrationOutboundAzureEventGridTimeoutsOutputReference.Initializer"></a>
 

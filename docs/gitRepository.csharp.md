@@ -4,7 +4,9 @@
 
 ### GitRepository <a name="GitRepository" id="@cdktn/provider-snowflake.gitRepository.GitRepository"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository snowflake_git_repository}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository | snowflake_git_repository}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepository.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the GitRepository to import.
 
 The id of the existing GitRepository that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1036,7 +1038,7 @@ new GitRepositoryConfig {
 | <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.schema">Schema</a></code> | <code>string</code> | The schema in which to create the git repository. |
 | <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the git repository. |
 | <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.gitCredentials">GitCredentials</a></code> | <code>string</code> | Specifies the Snowflake secret fully qualified name (e.g `"\"<db_name>\".\"<schema_name>\".\"<secret_name>\""`) containing the credentials to use for authenticating with the remote Git repository. Omit this parameter to use the default secret specified by the API integration or if this integration does not require authentication. |
-| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#id GitRepository#id}. |
+| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#id \| GitRepository#id}. |
 | <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts">GitRepositoryTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1121,7 +1123,7 @@ public string ApiIntegration { get; set; }
 
 Identifier of API INTEGRATION containing information about the remote Git repository such as allowed credentials and prefixes for target URLs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#api_integration GitRepository#api_integration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#api_integration | GitRepository#api_integration}
 
 ---
 
@@ -1137,7 +1139,7 @@ The database in which to create the git repository.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#database GitRepository#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#database | GitRepository#database}
 
 ---
 
@@ -1153,7 +1155,7 @@ Specifies the identifier for the git repository;
 
 must be unique for the schema in which the git repository is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#name GitRepository#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#name | GitRepository#name}
 
 ---
 
@@ -1169,7 +1171,7 @@ Specifies the origin URL of the remote Git repository that this Git repository c
 
 The URL must use HTTPS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#origin GitRepository#origin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#origin | GitRepository#origin}
 
 ---
 
@@ -1185,7 +1187,7 @@ The schema in which to create the git repository.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#schema GitRepository#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#schema | GitRepository#schema}
 
 ---
 
@@ -1199,7 +1201,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the git repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#comment GitRepository#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#comment | GitRepository#comment}
 
 ---
 
@@ -1213,7 +1215,7 @@ public string GitCredentials { get; set; }
 
 Specifies the Snowflake secret fully qualified name (e.g `"\"<db_name>\".\"<schema_name>\".\"<secret_name>\""`) containing the credentials to use for authenticating with the remote Git repository. Omit this parameter to use the default secret specified by the API integration or if this integration does not require authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#git_credentials GitRepository#git_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#git_credentials | GitRepository#git_credentials}
 
 ---
 
@@ -1225,7 +1227,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#id GitRepository#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#id | GitRepository#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1242,7 +1244,7 @@ public GitRepositoryTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#timeouts GitRepository#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#timeouts | GitRepository#timeouts}
 
 ---
 
@@ -1291,10 +1293,10 @@ new GitRepositoryTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#create GitRepository#create}. |
-| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#delete GitRepository#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#read GitRepository#read}. |
-| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#update GitRepository#update}. |
+| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#create \| GitRepository#create}. |
+| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#delete \| GitRepository#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#read \| GitRepository#read}. |
+| <code><a href="#@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#update \| GitRepository#update}. |
 
 ---
 
@@ -1306,7 +1308,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#create GitRepository#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#create | GitRepository#create}.
 
 ---
 
@@ -1318,7 +1320,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#delete GitRepository#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#delete | GitRepository#delete}.
 
 ---
 
@@ -1330,7 +1332,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#read GitRepository#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#read | GitRepository#read}.
 
 ---
 
@@ -1342,13 +1344,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#update GitRepository#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/git_repository#update | GitRepository#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GitRepositoryDescribeOutputList <a name="GitRepositoryDescribeOutputList" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryDescribeOutputList.Initializer"></a>
 
@@ -1498,6 +1502,8 @@ public string Fqn { get; }
 
 
 ### GitRepositoryDescribeOutputOutputReference <a name="GitRepositoryDescribeOutputOutputReference" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryDescribeOutputOutputReference.Initializer"></a>
 
@@ -1887,6 +1893,8 @@ public GitRepositoryDescribeOutput InternalValue { get; }
 
 ### GitRepositoryShowOutputList <a name="GitRepositoryShowOutputList" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryShowOutputList.Initializer"></a>
 
 ```csharp
@@ -2035,6 +2043,8 @@ public string Fqn { get; }
 
 
 ### GitRepositoryShowOutputOutputReference <a name="GitRepositoryShowOutputOutputReference" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryShowOutputOutputReference.Initializer"></a>
 
@@ -2423,6 +2433,8 @@ public GitRepositoryShowOutput InternalValue { get; }
 
 
 ### GitRepositoryTimeoutsOutputReference <a name="GitRepositoryTimeoutsOutputReference" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.gitRepository.GitRepositoryTimeoutsOutputReference.Initializer"></a>
 

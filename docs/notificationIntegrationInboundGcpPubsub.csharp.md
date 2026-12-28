@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationInboundGcpPubsub <a name="NotificationIntegrationInboundGcpPubsub" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsub"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub snowflake_notification_integration_inbound_gcp_pubsub}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub | snowflake_notification_integration_inbound_gcp_pubsub}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsub.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the NotificationIntegrationInb
 
 The id of the existing NotificationIntegrationInboundGcpPubsub that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -979,7 +981,7 @@ new NotificationIntegrationInboundGcpPubsubConfig {
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.gcpPubsubSubscriptionName">GcpPubsubSubscriptionName</a></code> | <code>string</code> | Specifies the ID of the Pub/Sub topic subscription that Snowflake reads the event messages from. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.name">Name</a></code> | <code>string</code> | Specifies the identifier for the notification integration inbound gcp pubsub; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#id NotificationIntegrationInboundGcpPubsub#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#id \| NotificationIntegrationInboundGcpPubsub#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts">NotificationIntegrationInboundGcpPubsubTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1066,7 +1068,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#enabled NotificationIntegrationInboundGcpPubsub#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#enabled | NotificationIntegrationInboundGcpPubsub#enabled}
 
 ---
 
@@ -1082,7 +1084,7 @@ Specifies the ID of the Pub/Sub topic subscription that Snowflake reads the even
 
 One integration supports one subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#gcp_pubsub_subscription_name NotificationIntegrationInboundGcpPubsub#gcp_pubsub_subscription_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#gcp_pubsub_subscription_name | NotificationIntegrationInboundGcpPubsub#gcp_pubsub_subscription_name}
 
 ---
 
@@ -1098,7 +1100,7 @@ Specifies the identifier for the notification integration inbound gcp pubsub;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#name NotificationIntegrationInboundGcpPubsub#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#name | NotificationIntegrationInboundGcpPubsub#name}
 
 ---
 
@@ -1112,7 +1114,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#comment NotificationIntegrationInboundGcpPubsub#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#comment | NotificationIntegrationInboundGcpPubsub#comment}
 
 ---
 
@@ -1124,7 +1126,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#id NotificationIntegrationInboundGcpPubsub#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#id | NotificationIntegrationInboundGcpPubsub#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1141,7 +1143,7 @@ public NotificationIntegrationInboundGcpPubsubTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#timeouts NotificationIntegrationInboundGcpPubsub#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#timeouts | NotificationIntegrationInboundGcpPubsub#timeouts}
 
 ---
 
@@ -1190,10 +1192,10 @@ new NotificationIntegrationInboundGcpPubsubTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#create NotificationIntegrationInboundGcpPubsub#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#delete NotificationIntegrationInboundGcpPubsub#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#read NotificationIntegrationInboundGcpPubsub#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#update NotificationIntegrationInboundGcpPubsub#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#create \| NotificationIntegrationInboundGcpPubsub#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#delete \| NotificationIntegrationInboundGcpPubsub#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#read \| NotificationIntegrationInboundGcpPubsub#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#update \| NotificationIntegrationInboundGcpPubsub#update}. |
 
 ---
 
@@ -1205,7 +1207,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#create NotificationIntegrationInboundGcpPubsub#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#create | NotificationIntegrationInboundGcpPubsub#create}.
 
 ---
 
@@ -1217,7 +1219,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#delete NotificationIntegrationInboundGcpPubsub#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#delete | NotificationIntegrationInboundGcpPubsub#delete}.
 
 ---
 
@@ -1229,7 +1231,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#read NotificationIntegrationInboundGcpPubsub#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#read | NotificationIntegrationInboundGcpPubsub#read}.
 
 ---
 
@@ -1241,13 +1243,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#update NotificationIntegrationInboundGcpPubsub#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_gcp_pubsub#update | NotificationIntegrationInboundGcpPubsub#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationInboundGcpPubsubDescribeOutputList <a name="NotificationIntegrationInboundGcpPubsubDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubDescribeOutputList.Initializer"></a>
 
@@ -1397,6 +1401,8 @@ public string Fqn { get; }
 
 
 ### NotificationIntegrationInboundGcpPubsubDescribeOutputOutputReference <a name="NotificationIntegrationInboundGcpPubsubDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubDescribeOutputOutputReference.Initializer"></a>
 
@@ -1742,6 +1748,8 @@ public NotificationIntegrationInboundGcpPubsubDescribeOutput InternalValue { get
 
 ### NotificationIntegrationInboundGcpPubsubShowOutputList <a name="NotificationIntegrationInboundGcpPubsubShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubShowOutputList.Initializer"></a>
 
 ```csharp
@@ -1890,6 +1898,8 @@ public string Fqn { get; }
 
 
 ### NotificationIntegrationInboundGcpPubsubShowOutputOutputReference <a name="NotificationIntegrationInboundGcpPubsubShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubShowOutputOutputReference.Initializer"></a>
 
@@ -2234,6 +2244,8 @@ public NotificationIntegrationInboundGcpPubsubShowOutput InternalValue { get; }
 
 
 ### NotificationIntegrationInboundGcpPubsubTimeoutsOutputReference <a name="NotificationIntegrationInboundGcpPubsubTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundGcpPubsub.NotificationIntegrationInboundGcpPubsubTimeoutsOutputReference.Initializer"></a>
 

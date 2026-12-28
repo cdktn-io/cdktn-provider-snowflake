@@ -4,7 +4,9 @@
 
 ### DataSnowflakeViews <a name="DataSnowflakeViews" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViews"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views snowflake_views}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views | snowflake_views}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViews.Initializer"></a>
 
@@ -490,7 +492,7 @@ The construct id used in the generated config for the DataSnowflakeViews to impo
 
 The id of the existing DataSnowflakeViews that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -841,7 +843,7 @@ new DataSnowflakeViewsConfig {
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#id DataSnowflakeViews#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#id \| DataSnowflakeViews#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.in">In</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsIn">DataSnowflakeViewsIn</a></code> | in block. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.like">Like</a></code> | <code>string</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsConfig.property.limit">Limit</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsLimit">DataSnowflakeViewsLimit</a></code> | limit block. |
@@ -928,7 +930,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#id DataSnowflakeViews#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#id | DataSnowflakeViews#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -945,7 +947,7 @@ public DataSnowflakeViewsIn In { get; set; }
 
 in block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#in DataSnowflakeViews#in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#in | DataSnowflakeViews#in}
 
 ---
 
@@ -959,7 +961,7 @@ public string Like { get; set; }
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#like DataSnowflakeViews#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#like | DataSnowflakeViews#like}
 
 ---
 
@@ -973,7 +975,7 @@ public DataSnowflakeViewsLimit Limit { get; set; }
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#limit DataSnowflakeViews#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#limit | DataSnowflakeViews#limit}
 
 ---
 
@@ -987,7 +989,7 @@ public string StartsWith { get; set; }
 
 Filters the output with **case-sensitive** characters indicating the beginning of the object name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#starts_with DataSnowflakeViews#starts_with}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#starts_with | DataSnowflakeViews#starts_with}
 
 ---
 
@@ -1003,7 +1005,7 @@ public bool|IResolvable WithDescribe { get; set; }
 
 The output of describe is saved to the description field. By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#with_describe DataSnowflakeViews#with_describe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#with_describe | DataSnowflakeViews#with_describe}
 
 ---
 
@@ -1041,7 +1043,7 @@ public bool|IResolvable Account { get; set; }
 
 Returns records for the entire account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#account DataSnowflakeViews#account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#account | DataSnowflakeViews#account}
 
 ---
 
@@ -1055,7 +1057,7 @@ public string Database { get; set; }
 
 Returns records for the current database in use or for a specified database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#database DataSnowflakeViews#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#database | DataSnowflakeViews#database}
 
 ---
 
@@ -1069,7 +1071,7 @@ public string Schema { get; set; }
 
 Returns records for the current schema in use or a specified schema. Use fully qualified name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#schema DataSnowflakeViews#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#schema | DataSnowflakeViews#schema}
 
 ---
 
@@ -1105,7 +1107,7 @@ public double Rows { get; set; }
 
 The maximum number of rows to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#rows DataSnowflakeViews#rows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#rows | DataSnowflakeViews#rows}
 
 ---
 
@@ -1121,7 +1123,7 @@ Specifies a **case-sensitive** pattern that is used to match object name.
 
 After the first match, the limit on the number of rows will be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#from DataSnowflakeViews#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/views#from | DataSnowflakeViews#from}
 
 ---
 
@@ -1167,6 +1169,8 @@ new DataSnowflakeViewsViewsShowOutput {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataSnowflakeViewsInOutputReference <a name="DataSnowflakeViewsInOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsInOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsInOutputReference.Initializer"></a>
 
@@ -1504,6 +1508,8 @@ public DataSnowflakeViewsIn InternalValue { get; }
 
 ### DataSnowflakeViewsLimitOutputReference <a name="DataSnowflakeViewsLimitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsLimitOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsLimitOutputReference.Initializer"></a>
 
 ```csharp
@@ -1804,6 +1810,8 @@ public DataSnowflakeViewsLimit InternalValue { get; }
 
 ### DataSnowflakeViewsViewsDescribeOutputList <a name="DataSnowflakeViewsViewsDescribeOutputList" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsDescribeOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsDescribeOutputList.Initializer"></a>
 
 ```csharp
@@ -1952,6 +1960,8 @@ public string Fqn { get; }
 
 
 ### DataSnowflakeViewsViewsDescribeOutputOutputReference <a name="DataSnowflakeViewsViewsDescribeOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsDescribeOutputOutputReference.Initializer"></a>
 
@@ -2352,6 +2362,8 @@ public DataSnowflakeViewsViewsDescribeOutput InternalValue { get; }
 
 ### DataSnowflakeViewsViewsList <a name="DataSnowflakeViewsViewsList" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsList.Initializer"></a>
 
 ```csharp
@@ -2500,6 +2512,8 @@ public string Fqn { get; }
 
 
 ### DataSnowflakeViewsViewsOutputReference <a name="DataSnowflakeViewsViewsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsOutputReference.Initializer"></a>
 
@@ -2790,6 +2804,8 @@ public DataSnowflakeViewsViews InternalValue { get; }
 
 ### DataSnowflakeViewsViewsShowOutputList <a name="DataSnowflakeViewsViewsShowOutputList" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsShowOutputList.Initializer"></a>
 
 ```csharp
@@ -2938,6 +2954,8 @@ public string Fqn { get; }
 
 
 ### DataSnowflakeViewsViewsShowOutputOutputReference <a name="DataSnowflakeViewsViewsShowOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeViews.DataSnowflakeViewsViewsShowOutputOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### StorageIntegrationAws <a name="StorageIntegrationAws" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAws"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws snowflake_storage_integration_aws}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws | snowflake_storage_integration_aws}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAws.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the StorageIntegrationAws to i
 
 The id of the existing StorageIntegrationAws that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1125,7 +1127,7 @@ new StorageIntegrationAwsConfig {
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.storageAwsRoleArn">StorageAwsRoleArn</a></code> | <code>string</code> | Specifies the Amazon Resource Name (ARN) of the AWS identity and access management (IAM) role that grants privileges on the S3 bucket containing your data files. |
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.storageProvider">StorageProvider</a></code> | <code>string</code> | Specifies the storage provider for the integration. Valid options are: `S3` \| `S3GOV` \| `S3CHINA` \| `GCS` \| `AZURE`. |
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the storage integration. |
-| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#id StorageIntegrationAws#id}. |
+| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#id \| StorageIntegrationAws#id}. |
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.storageAwsExternalId">StorageAwsExternalId</a></code> | <code>string</code> | Optionally specifies an external ID that Snowflake uses to establish a trust relationship with AWS. |
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.storageAwsObjectAcl">StorageAwsObjectAcl</a></code> | <code>string</code> | Enables support for AWS access control lists (ACLs) to grant the bucket owner full control. |
 | <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsConfig.property.storageBlockedLocations">StorageBlockedLocations</a></code> | <code>string[]</code> | Explicitly prohibits external stages that use the integration from referencing one or more storage locations. |
@@ -1216,7 +1218,7 @@ Specifies whether this storage integration is available for usage in stages.
 
 `TRUE` allows users to create new stages that reference this integration. Existing stages that reference this integration function normally. `FALSE` prevents users from creating new stages that reference this integration. Existing stages that reference this integration cannot access the storage location in the stage definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#enabled StorageIntegrationAws#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#enabled | StorageIntegrationAws#enabled}
 
 ---
 
@@ -1230,7 +1232,7 @@ public string Name { get; set; }
 
 String that specifies the identifier (i.e. name) for the integration; must be unique in your account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#name StorageIntegrationAws#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#name | StorageIntegrationAws#name}
 
 ---
 
@@ -1244,7 +1246,7 @@ public string[] StorageAllowedLocations { get; set; }
 
 Explicitly limits external stages that use the integration to reference one or more storage locations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_allowed_locations StorageIntegrationAws#storage_allowed_locations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_allowed_locations | StorageIntegrationAws#storage_allowed_locations}
 
 ---
 
@@ -1258,7 +1260,7 @@ public string StorageAwsRoleArn { get; set; }
 
 Specifies the Amazon Resource Name (ARN) of the AWS identity and access management (IAM) role that grants privileges on the S3 bucket containing your data files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_role_arn StorageIntegrationAws#storage_aws_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_role_arn | StorageIntegrationAws#storage_aws_role_arn}
 
 ---
 
@@ -1272,7 +1274,7 @@ public string StorageProvider { get; set; }
 
 Specifies the storage provider for the integration. Valid options are: `S3` | `S3GOV` | `S3CHINA` | `GCS` | `AZURE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_provider StorageIntegrationAws#storage_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_provider | StorageIntegrationAws#storage_provider}
 
 ---
 
@@ -1286,7 +1288,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the storage integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#comment StorageIntegrationAws#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#comment | StorageIntegrationAws#comment}
 
 ---
 
@@ -1298,7 +1300,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#id StorageIntegrationAws#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#id | StorageIntegrationAws#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1315,7 +1317,7 @@ public string StorageAwsExternalId { get; set; }
 
 Optionally specifies an external ID that Snowflake uses to establish a trust relationship with AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_external_id StorageIntegrationAws#storage_aws_external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_external_id | StorageIntegrationAws#storage_aws_external_id}
 
 ---
 
@@ -1331,7 +1333,7 @@ Enables support for AWS access control lists (ACLs) to grant the bucket owner fu
 
 `bucket-owner-full-control` is the only currently supported value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_object_acl StorageIntegrationAws#storage_aws_object_acl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_aws_object_acl | StorageIntegrationAws#storage_aws_object_acl}
 
 ---
 
@@ -1345,7 +1347,7 @@ public string[] StorageBlockedLocations { get; set; }
 
 Explicitly prohibits external stages that use the integration from referencing one or more storage locations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_blocked_locations StorageIntegrationAws#storage_blocked_locations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#storage_blocked_locations | StorageIntegrationAws#storage_blocked_locations}
 
 ---
 
@@ -1359,7 +1361,7 @@ public StorageIntegrationAwsTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#timeouts StorageIntegrationAws#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#timeouts | StorageIntegrationAws#timeouts}
 
 ---
 
@@ -1375,7 +1377,7 @@ public string UsePrivatelinkEndpoint { get; set; }
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#use_privatelink_endpoint StorageIntegrationAws#use_privatelink_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#use_privatelink_endpoint | StorageIntegrationAws#use_privatelink_endpoint}
 
 ---
 
@@ -1424,10 +1426,10 @@ new StorageIntegrationAwsTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#create StorageIntegrationAws#create}. |
-| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#delete StorageIntegrationAws#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#read StorageIntegrationAws#read}. |
-| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#update StorageIntegrationAws#update}. |
+| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#create \| StorageIntegrationAws#create}. |
+| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#delete \| StorageIntegrationAws#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#read \| StorageIntegrationAws#read}. |
+| <code><a href="#@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#update \| StorageIntegrationAws#update}. |
 
 ---
 
@@ -1439,7 +1441,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#create StorageIntegrationAws#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#create | StorageIntegrationAws#create}.
 
 ---
 
@@ -1451,7 +1453,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#delete StorageIntegrationAws#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#delete | StorageIntegrationAws#delete}.
 
 ---
 
@@ -1463,7 +1465,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#read StorageIntegrationAws#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#read | StorageIntegrationAws#read}.
 
 ---
 
@@ -1475,13 +1477,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#update StorageIntegrationAws#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/storage_integration_aws#update | StorageIntegrationAws#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StorageIntegrationAwsDescribeOutputList <a name="StorageIntegrationAwsDescribeOutputList" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsDescribeOutputList.Initializer"></a>
 
@@ -1631,6 +1635,8 @@ public string Fqn { get; }
 
 
 ### StorageIntegrationAwsDescribeOutputOutputReference <a name="StorageIntegrationAwsDescribeOutputOutputReference" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsDescribeOutputOutputReference.Initializer"></a>
 
@@ -2020,6 +2026,8 @@ public StorageIntegrationAwsDescribeOutput InternalValue { get; }
 
 ### StorageIntegrationAwsShowOutputList <a name="StorageIntegrationAwsShowOutputList" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsShowOutputList.Initializer"></a>
 
 ```csharp
@@ -2168,6 +2176,8 @@ public string Fqn { get; }
 
 
 ### StorageIntegrationAwsShowOutputOutputReference <a name="StorageIntegrationAwsShowOutputOutputReference" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsShowOutputOutputReference.Initializer"></a>
 
@@ -2501,6 +2511,8 @@ public StorageIntegrationAwsShowOutput InternalValue { get; }
 
 
 ### StorageIntegrationAwsTimeoutsOutputReference <a name="StorageIntegrationAwsTimeoutsOutputReference" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.storageIntegrationAws.StorageIntegrationAwsTimeoutsOutputReference.Initializer"></a>
 

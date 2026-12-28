@@ -4,7 +4,9 @@
 
 ### Listing <a name="Listing" id="@cdktn/provider-snowflake.listing.Listing"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing snowflake_listing}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing | snowflake_listing}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.Listing.Initializer"></a>
 
@@ -47,7 +49,7 @@ listing.Listing(
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.name">name</a></code> | <code>str</code> | Specifies the listing identifier (name). |
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.applicationPackage">application_package</a></code> | <code>str</code> | Specifies the application package attached to the listing. |
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Specifies a comment for the listing. |
-| <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id Listing#id}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id \| Listing#id}. |
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.publish">publish</a></code> | <code>str</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Determines if the listing should be published. |
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.share">share</a></code> | <code>str</code> | Specifies the identifier for the share to attach to the listing. |
 | <code><a href="#@cdktn/provider-snowflake.listing.Listing.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts">ListingTimeouts</a></code> | timeouts block. |
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 manifest block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#manifest Listing#manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#manifest | Listing#manifest}
 
 ---
 
@@ -132,7 +134,7 @@ Specifies the listing identifier (name).
 
 It must be unique within the organization, regardless of which Snowflake region the account is located in. Must start with an alphabetic character and cannot contain spaces or special characters except for underscores and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#name Listing#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#name | Listing#name}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the application package attached to the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#application_package Listing#application_package}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#application_package | Listing#application_package}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#comment Listing#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#comment | Listing#comment}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id Listing#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id | Listing#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -173,7 +175,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Determines if the listing should be published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#publish Listing#publish}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#publish | Listing#publish}
 
 ---
 
@@ -183,7 +185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the identifier for the share to attach to the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#share Listing#share}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#share | Listing#share}
 
 ---
 
@@ -193,7 +195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#timeouts Listing#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#timeouts | Listing#timeouts}
 
 ---
 
@@ -638,7 +640,7 @@ def put_manifest(
 
 from_stage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_stage Listing#from_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_stage | Listing#from_stage}
 
 ---
 
@@ -650,7 +652,7 @@ Manifest provided as a string.
 
 For more information on manifest syntax, see [Listing manifest reference](https://docs.snowflake.com/en/progaccess/listing-manifest-reference). Also, the [multiline string syntax](https://developer.hashicorp.com/terraform/language/expressions/strings#heredoc-strings) is a must here. A proper YAML indentation (2 spaces) is required. The provider wraps it in `$$` by default, so be aware of that while referencing the argument in the spec definition. Using `$$` in this field is disallowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_string Listing#from_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_string | Listing#from_string}
 
 ---
 
@@ -669,7 +671,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create Listing#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create | Listing#create}.
 
 ---
 
@@ -677,7 +679,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete Listing#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete | Listing#delete}.
 
 ---
 
@@ -685,7 +687,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read Listing#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read | Listing#read}.
 
 ---
 
@@ -693,7 +695,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update Listing#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update | Listing#update}.
 
 ---
 
@@ -847,7 +849,7 @@ The construct id used in the generated config for the Listing to import.
 
 The id of the existing Listing that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1281,7 +1283,7 @@ listing.ListingConfig(
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.name">name</a></code> | <code>str</code> | Specifies the listing identifier (name). |
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.applicationPackage">application_package</a></code> | <code>str</code> | Specifies the application package attached to the listing. |
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.comment">comment</a></code> | <code>str</code> | Specifies a comment for the listing. |
-| <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id Listing#id}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id \| Listing#id}. |
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.publish">publish</a></code> | <code>str</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Determines if the listing should be published. |
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.share">share</a></code> | <code>str</code> | Specifies the identifier for the share to attach to the listing. |
 | <code><a href="#@cdktn/provider-snowflake.listing.ListingConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts">ListingTimeouts</a></code> | timeouts block. |
@@ -1368,7 +1370,7 @@ manifest: ListingManifest
 
 manifest block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#manifest Listing#manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#manifest | Listing#manifest}
 
 ---
 
@@ -1384,7 +1386,7 @@ Specifies the listing identifier (name).
 
 It must be unique within the organization, regardless of which Snowflake region the account is located in. Must start with an alphabetic character and cannot contain spaces or special characters except for underscores and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#name Listing#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#name | Listing#name}
 
 ---
 
@@ -1398,7 +1400,7 @@ application_package: str
 
 Specifies the application package attached to the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#application_package Listing#application_package}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#application_package | Listing#application_package}
 
 ---
 
@@ -1412,7 +1414,7 @@ comment: str
 
 Specifies a comment for the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#comment Listing#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#comment | Listing#comment}
 
 ---
 
@@ -1424,7 +1426,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id Listing#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#id | Listing#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1441,7 +1443,7 @@ publish: str
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Determines if the listing should be published.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#publish Listing#publish}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#publish | Listing#publish}
 
 ---
 
@@ -1455,7 +1457,7 @@ share: str
 
 Specifies the identifier for the share to attach to the listing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#share Listing#share}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#share | Listing#share}
 
 ---
 
@@ -1469,7 +1471,7 @@ timeouts: ListingTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#timeouts Listing#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#timeouts | Listing#timeouts}
 
 ---
 
@@ -1505,7 +1507,7 @@ from_stage: ListingManifestFromStage
 
 from_stage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_stage Listing#from_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_stage | Listing#from_stage}
 
 ---
 
@@ -1521,7 +1523,7 @@ Manifest provided as a string.
 
 For more information on manifest syntax, see [Listing manifest reference](https://docs.snowflake.com/en/progaccess/listing-manifest-reference). Also, the [multiline string syntax](https://developer.hashicorp.com/terraform/language/expressions/strings#heredoc-strings) is a must here. A proper YAML indentation (2 spaces) is required. The provider wraps it in `$$` by default, so be aware of that while referencing the argument in the spec definition. Using `$$` in this field is disallowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_string Listing#from_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#from_string | Listing#from_string}
 
 ---
 
@@ -1561,7 +1563,7 @@ stage: str
 
 Identifier of the stage where the manifest file is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#stage Listing#stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#stage | Listing#stage}
 
 ---
 
@@ -1577,7 +1579,7 @@ Location of the manifest file in the stage.
 
 If not specified, the manifest file will be expected to be at the root of the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#location Listing#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#location | Listing#location}
 
 ---
 
@@ -1593,7 +1595,7 @@ Specifies a comment for the listing version.
 
 Whenever a new version is created, this comment will be associated with it. The comment on the version will be visible in the [SHOW VERSIONS IN LISTING](https://docs.snowflake.com/en/sql-reference/sql/show-versions-in-listing) command output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_comment Listing#version_comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_comment | Listing#version_comment}
 
 ---
 
@@ -1609,7 +1611,7 @@ Represents manifest version name.
 
 It's case-sensitive and used in manifest versioning. Version name should be specified or changed whenever any changes in the manifest should be applied to the listing. Later on the versions of the listing can be analyzed by calling the [SHOW VERSIONS IN LISTING](https://docs.snowflake.com/en/sql-reference/sql/show-versions-in-listing) command. The resource does not track the changes on the specified stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_name Listing#version_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_name | Listing#version_name}
 
 ---
 
@@ -1643,10 +1645,10 @@ listing.ListingTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create Listing#create}. |
-| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete Listing#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read Listing#read}. |
-| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update Listing#update}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create \| Listing#create}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete \| Listing#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read \| Listing#read}. |
+| <code><a href="#@cdktn/provider-snowflake.listing.ListingTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update \| Listing#update}. |
 
 ---
 
@@ -1658,7 +1660,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create Listing#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#create | Listing#create}.
 
 ---
 
@@ -1670,7 +1672,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete Listing#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#delete | Listing#delete}.
 
 ---
 
@@ -1682,7 +1684,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read Listing#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#read | Listing#read}.
 
 ---
 
@@ -1694,13 +1696,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update Listing#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#update | Listing#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ListingManifestFromStageOutputReference <a name="ListingManifestFromStageOutputReference" id="@cdktn/provider-snowflake.listing.ListingManifestFromStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.ListingManifestFromStageOutputReference.Initializer"></a>
 
@@ -2085,6 +2089,8 @@ internal_value: ListingManifestFromStage
 
 ### ListingManifestOutputReference <a name="ListingManifestOutputReference" id="@cdktn/provider-snowflake.listing.ListingManifestOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.ListingManifestOutputReference.Initializer"></a>
 
 ```python
@@ -2331,7 +2337,7 @@ def put_from_stage(
 
 Identifier of the stage where the manifest file is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#stage Listing#stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#stage | Listing#stage}
 
 ---
 
@@ -2343,7 +2349,7 @@ Location of the manifest file in the stage.
 
 If not specified, the manifest file will be expected to be at the root of the stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#location Listing#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#location | Listing#location}
 
 ---
 
@@ -2355,7 +2361,7 @@ Specifies a comment for the listing version.
 
 Whenever a new version is created, this comment will be associated with it. The comment on the version will be visible in the [SHOW VERSIONS IN LISTING](https://docs.snowflake.com/en/sql-reference/sql/show-versions-in-listing) command output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_comment Listing#version_comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_comment | Listing#version_comment}
 
 ---
 
@@ -2367,7 +2373,7 @@ Represents manifest version name.
 
 It's case-sensitive and used in manifest versioning. Version name should be specified or changed whenever any changes in the manifest should be applied to the listing. Later on the versions of the listing can be analyzed by calling the [SHOW VERSIONS IN LISTING](https://docs.snowflake.com/en/sql-reference/sql/show-versions-in-listing) command. The resource does not track the changes on the specified stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_name Listing#version_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/listing#version_name | Listing#version_name}
 
 ---
 
@@ -2474,6 +2480,8 @@ internal_value: ListingManifest
 
 
 ### ListingShowOutputList <a name="ListingShowOutputList" id="@cdktn/provider-snowflake.listing.ListingShowOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.ListingShowOutputList.Initializer"></a>
 
@@ -2633,6 +2641,8 @@ fqn: str
 
 
 ### ListingShowOutputOutputReference <a name="ListingShowOutputOutputReference" id="@cdktn/provider-snowflake.listing.ListingShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.ListingShowOutputOutputReference.Initializer"></a>
 
@@ -3213,6 +3223,8 @@ internal_value: ListingShowOutput
 
 
 ### ListingTimeoutsOutputReference <a name="ListingTimeoutsOutputReference" id="@cdktn/provider-snowflake.listing.ListingTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.listing.ListingTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### MaintenancePolicy <a name="MaintenancePolicy" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy snowflake_maintenance_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy | snowflake_maintenance_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicy.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the MaintenancePolicy to impor
 
 The id of the existing MaintenancePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -981,7 +983,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/maintenanc
 | <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.schedule">Schedule</a></code> | <code>*string</code> | Specifies the schedule for the maintenance policy, for example `USING CRON 0 2 * * SAT UTC`. |
 | <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.schema">Schema</a></code> | <code>*string</code> | The schema in which to create the maintenance policy. |
 | <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.comment">Comment</a></code> | <code>*string</code> | Specifies a comment for the maintenance policy. |
-| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#id MaintenancePolicy#id}. |
+| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#id \| MaintenancePolicy#id}. |
 | <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts">MaintenancePolicyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1068,7 +1070,7 @@ The database in which to create the maintenance policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#database MaintenancePolicy#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#database | MaintenancePolicy#database}
 
 ---
 
@@ -1084,7 +1086,7 @@ Specifies the identifier for the maintenance policy;
 
 must be unique for the schema in which the maintenance policy is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#name MaintenancePolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#name | MaintenancePolicy#name}
 
 ---
 
@@ -1100,7 +1102,7 @@ Specifies the schedule for the maintenance policy, for example `USING CRON 0 2 *
 
 It uses the same syntax as the SCHEDULE parameter of the CREATE TASK command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#schedule MaintenancePolicy#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#schedule | MaintenancePolicy#schedule}
 
 ---
 
@@ -1116,7 +1118,7 @@ The schema in which to create the maintenance policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#schema MaintenancePolicy#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#schema | MaintenancePolicy#schema}
 
 ---
 
@@ -1130,7 +1132,7 @@ Comment *string
 
 Specifies a comment for the maintenance policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#comment MaintenancePolicy#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#comment | MaintenancePolicy#comment}
 
 ---
 
@@ -1142,7 +1144,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#id MaintenancePolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#id | MaintenancePolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1159,7 +1161,7 @@ Timeouts MaintenancePolicyTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#timeouts MaintenancePolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#timeouts | MaintenancePolicy#timeouts}
 
 ---
 
@@ -1208,10 +1210,10 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/maintenanc
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#create MaintenancePolicy#create}. |
-| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#delete MaintenancePolicy#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#read MaintenancePolicy#read}. |
-| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#update MaintenancePolicy#update}. |
+| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#create \| MaintenancePolicy#create}. |
+| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#delete \| MaintenancePolicy#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#read \| MaintenancePolicy#read}. |
+| <code><a href="#@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#update \| MaintenancePolicy#update}. |
 
 ---
 
@@ -1223,7 +1225,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#create MaintenancePolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#create | MaintenancePolicy#create}.
 
 ---
 
@@ -1235,7 +1237,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#delete MaintenancePolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#delete | MaintenancePolicy#delete}.
 
 ---
 
@@ -1247,7 +1249,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#read MaintenancePolicy#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#read | MaintenancePolicy#read}.
 
 ---
 
@@ -1259,13 +1261,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#update MaintenancePolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/maintenance_policy#update | MaintenancePolicy#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MaintenancePolicyDescribeOutputList <a name="MaintenancePolicyDescribeOutputList" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyDescribeOutputList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyDescribeOutputList.Initializer"></a>
 
@@ -1415,6 +1419,8 @@ func Fqn() *string
 
 
 ### MaintenancePolicyDescribeOutputOutputReference <a name="MaintenancePolicyDescribeOutputOutputReference" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyDescribeOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyDescribeOutputOutputReference.Initializer"></a>
 
@@ -1749,6 +1755,8 @@ func InternalValue() MaintenancePolicyDescribeOutput
 
 ### MaintenancePolicyShowOutputList <a name="MaintenancePolicyShowOutputList" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyShowOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyShowOutputList.Initializer"></a>
 
 ```go
@@ -1897,6 +1905,8 @@ func Fqn() *string
 
 
 ### MaintenancePolicyShowOutputOutputReference <a name="MaintenancePolicyShowOutputOutputReference" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyShowOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyShowOutputOutputReference.Initializer"></a>
 
@@ -2274,6 +2284,8 @@ func InternalValue() MaintenancePolicyShowOutput
 
 
 ### MaintenancePolicyTimeoutsOutputReference <a name="MaintenancePolicyTimeoutsOutputReference" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.maintenancePolicy.MaintenancePolicyTimeoutsOutputReference.Initializer"></a>
 

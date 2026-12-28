@@ -4,7 +4,9 @@
 
 ### JobService <a name="JobService" id="@cdktn/provider-snowflake.jobService.JobService"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service snowflake_job_service}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service | snowflake_job_service}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobService.Initializer"></a>
 
@@ -612,7 +614,7 @@ The construct id used in the generated config for the JobService to import.
 
 The id of the existing JobService that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1141,7 +1143,7 @@ new JobServiceConfig {
 | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.externalAccessIntegrations">ExternalAccessIntegrations</a></code> | <code>string[]</code> | Specifies the names of the external access integrations that allow your service to access external sites. |
 | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.fromSpecification">FromSpecification</a></code> | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceFromSpecification">JobServiceFromSpecification</a></code> | from_specification block. |
 | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.fromSpecificationTemplate">FromSpecificationTemplate</a></code> | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplate">JobServiceFromSpecificationTemplate</a></code> | from_specification_template block. |
-| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#id JobService#id}. |
+| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#id \| JobService#id}. |
 | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.queryWarehouse">QueryWarehouse</a></code> | <code>string</code> | Warehouse to use if a service container connects to Snowflake to execute a query but does not explicitly specify a warehouse to use. |
 | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts">JobServiceTimeouts</a></code> | timeouts block. |
 
@@ -1229,7 +1231,7 @@ Specifies the name of the compute pool in your account on which to run the servi
 
 Identifiers with special or lower-case characters are not supported. This limitation in the provider follows the limitation in Snowflake (see [docs](https://docs.snowflake.com/en/sql-reference/sql/create-compute-pool)). Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#compute_pool JobService#compute_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#compute_pool | JobService#compute_pool}
 
 ---
 
@@ -1245,7 +1247,7 @@ The database in which to create the service.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#database JobService#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#database | JobService#database}
 
 ---
 
@@ -1261,7 +1263,7 @@ Specifies the identifier for the service;
 
 must be unique for the schema in which the service is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#name JobService#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#name | JobService#name}
 
 ---
 
@@ -1277,7 +1279,7 @@ The schema in which to create the service.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#schema JobService#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#schema | JobService#schema}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#comment JobService#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#comment | JobService#comment}
 
 ---
 
@@ -1305,7 +1307,7 @@ public string[] ExternalAccessIntegrations { get; set; }
 
 Specifies the names of the external access integrations that allow your service to access external sites.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#external_access_integrations JobService#external_access_integrations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#external_access_integrations | JobService#external_access_integrations}
 
 ---
 
@@ -1319,7 +1321,7 @@ public JobServiceFromSpecification FromSpecification { get; set; }
 
 from_specification block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#from_specification JobService#from_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#from_specification | JobService#from_specification}
 
 ---
 
@@ -1333,7 +1335,7 @@ public JobServiceFromSpecificationTemplate FromSpecificationTemplate { get; set;
 
 from_specification_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#from_specification_template JobService#from_specification_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#from_specification_template | JobService#from_specification_template}
 
 ---
 
@@ -1345,7 +1347,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#id JobService#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#id | JobService#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1364,7 +1366,7 @@ Warehouse to use if a service container connects to Snowflake to execute a query
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#query_warehouse JobService#query_warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#query_warehouse | JobService#query_warehouse}
 
 ---
 
@@ -1378,7 +1380,7 @@ public JobServiceTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#timeouts JobService#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#timeouts | JobService#timeouts}
 
 ---
 
@@ -1431,7 +1433,7 @@ public string File { get; set; }
 
 The file name of the service specification. Example: `spec.yaml`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#file JobService#file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#file | JobService#file}
 
 ---
 
@@ -1447,7 +1449,7 @@ The path to the service specification file on the given stage.
 
 When the path is specified, the `/` character is automatically added as a path prefix. Example: `path/to/spec`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#path JobService#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#path | JobService#path}
 
 ---
 
@@ -1463,7 +1465,7 @@ The fully qualified name of the stage containing the service specification file.
 
 At symbol (`@`) is added automatically. Example: `"\"<db_name>\".\"<schema_name>\".\"<stage_name>\""`. For more information about this resource, see [docs](./stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#stage JobService#stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#stage | JobService#stage}
 
 ---
 
@@ -1477,7 +1479,7 @@ public string Text { get; set; }
 
 The embedded text of the service specification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#text JobService#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#text | JobService#text}
 
 ---
 
@@ -1519,7 +1521,7 @@ public IResolvable|JobServiceFromSpecificationTemplateUsing[] Using { get; set; 
 
 using block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#using JobService#using}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#using | JobService#using}
 
 ---
 
@@ -1533,7 +1535,7 @@ public string File { get; set; }
 
 The file name of the service specification template. Example: `spec.yaml`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#file JobService#file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#file | JobService#file}
 
 ---
 
@@ -1549,7 +1551,7 @@ The path to the service specification template file on the given stage.
 
 When the path is specified, the `/` character is automatically added as a path prefix. Example: `path/to/spec`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#path JobService#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#path | JobService#path}
 
 ---
 
@@ -1565,7 +1567,7 @@ The fully qualified name of the stage containing the service specification templ
 
 At symbol (`@`) is added automatically. Example: `"\"<db_name>\".\"<schema_name>\".\"<stage_name>\""`. For more information about this resource, see [docs](./stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#stage JobService#stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#stage | JobService#stage}
 
 ---
 
@@ -1579,7 +1581,7 @@ public string Text { get; set; }
 
 The embedded text of the service specification template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#text JobService#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#text | JobService#text}
 
 ---
 
@@ -1617,7 +1619,7 @@ The name of the template variable.
 
 The provider wraps it in double quotes by default, so be aware of that while referencing the argument in the spec definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#key JobService#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#key | JobService#key}
 
 ---
 
@@ -1633,7 +1635,7 @@ The value to assign to the variable in the template.
 
 The value must either be alphanumeric or valid JSON. The provider wraps it in `$$` by default, so be aware of that while referencing the argument in the spec definition. Using `$$` in this field is disallowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#value JobService#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#value | JobService#value}
 
 ---
 
@@ -1669,10 +1671,10 @@ new JobServiceTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#create JobService#create}. |
-| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#delete JobService#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#read JobService#read}. |
-| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#update JobService#update}. |
+| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#create \| JobService#create}. |
+| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#delete \| JobService#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#read \| JobService#read}. |
+| <code><a href="#@cdktn/provider-snowflake.jobService.JobServiceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#update \| JobService#update}. |
 
 ---
 
@@ -1684,7 +1686,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#create JobService#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#create | JobService#create}.
 
 ---
 
@@ -1696,7 +1698,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#delete JobService#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#delete | JobService#delete}.
 
 ---
 
@@ -1708,7 +1710,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#read JobService#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#read | JobService#read}.
 
 ---
 
@@ -1720,13 +1722,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#update JobService#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/job_service#update | JobService#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### JobServiceDescribeOutputList <a name="JobServiceDescribeOutputList" id="@cdktn/provider-snowflake.jobService.JobServiceDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceDescribeOutputList.Initializer"></a>
 
@@ -1876,6 +1880,8 @@ public string Fqn { get; }
 
 
 ### JobServiceDescribeOutputOutputReference <a name="JobServiceDescribeOutputOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceDescribeOutputOutputReference.Initializer"></a>
 
@@ -2463,6 +2469,8 @@ public JobServiceDescribeOutput InternalValue { get; }
 
 ### JobServiceFromSpecificationOutputReference <a name="JobServiceFromSpecificationOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationOutputReference.Initializer"></a>
 
 ```csharp
@@ -2827,6 +2835,8 @@ public JobServiceFromSpecification InternalValue { get; }
 
 
 ### JobServiceFromSpecificationTemplateOutputReference <a name="JobServiceFromSpecificationTemplateOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateOutputReference.Initializer"></a>
 
@@ -3228,6 +3238,8 @@ public JobServiceFromSpecificationTemplate InternalValue { get; }
 
 ### JobServiceFromSpecificationTemplateUsingList <a name="JobServiceFromSpecificationTemplateUsingList" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateUsingList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateUsingList.Initializer"></a>
 
 ```csharp
@@ -3387,6 +3399,8 @@ public IResolvable|JobServiceFromSpecificationTemplateUsing[] InternalValue { ge
 
 
 ### JobServiceFromSpecificationTemplateUsingOutputReference <a name="JobServiceFromSpecificationTemplateUsingOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateUsingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceFromSpecificationTemplateUsingOutputReference.Initializer"></a>
 
@@ -3699,6 +3713,8 @@ public IResolvable|JobServiceFromSpecificationTemplateUsing InternalValue { get;
 
 ### JobServiceShowOutputList <a name="JobServiceShowOutputList" id="@cdktn/provider-snowflake.jobService.JobServiceShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceShowOutputList.Initializer"></a>
 
 ```csharp
@@ -3847,6 +3863,8 @@ public string Fqn { get; }
 
 
 ### JobServiceShowOutputOutputReference <a name="JobServiceShowOutputOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceShowOutputOutputReference.Initializer"></a>
 
@@ -4422,6 +4440,8 @@ public JobServiceShowOutput InternalValue { get; }
 
 
 ### JobServiceTimeoutsOutputReference <a name="JobServiceTimeoutsOutputReference" id="@cdktn/provider-snowflake.jobService.JobServiceTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.jobService.JobServiceTimeoutsOutputReference.Initializer"></a>
 

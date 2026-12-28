@@ -4,7 +4,9 @@
 
 ### DataSnowflakeAccounts <a name="DataSnowflakeAccounts" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts snowflake_accounts}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts | snowflake_accounts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts.Initializer"></a>
 
@@ -450,7 +452,7 @@ The construct id used in the generated config for the DataSnowflakeAccounts to i
 
 The id of the existing DataSnowflakeAccounts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2679,7 +2681,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/datasnowfl
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id \| DataSnowflakeAccounts#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.like">Like</a></code> | <code>*string</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withHistory">WithHistory</a></code> | <code>interface{}</code> | Includes dropped accounts that have not yet been deleted. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withParameters">WithParameters</a></code> | <code>interface{}</code> | (Default: `true`) Runs SHOW PARAMETERS IN ACCOUNT once, for the connected account, and saves the output on that account's row only. |
@@ -2764,7 +2766,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id | DataSnowflakeAccounts#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2781,7 +2783,7 @@ Like *string
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#like DataSnowflakeAccounts#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#like | DataSnowflakeAccounts#like}
 
 ---
 
@@ -2795,7 +2797,7 @@ WithHistory interface{}
 
 Includes dropped accounts that have not yet been deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_history DataSnowflakeAccounts#with_history}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_history | DataSnowflakeAccounts#with_history}
 
 ---
 
@@ -2811,13 +2813,15 @@ WithParameters interface{}
 
 Other listed accounts stay empty because Snowflake cannot show parameters for another organization account; the call is not repeated or skipped per row. By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_parameters DataSnowflakeAccounts#with_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_parameters | DataSnowflakeAccounts#with_parameters}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataSnowflakeAccountsAccountsList <a name="DataSnowflakeAccountsAccountsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsList.Initializer"></a>
 
@@ -2967,6 +2971,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsOutputReference <a name="DataSnowflakeAccountsAccountsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsOutputReference.Initializer"></a>
 
@@ -3257,6 +3263,8 @@ func InternalValue() DataSnowflakeAccountsAccounts
 
 ### DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList <a name="DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList.Initializer"></a>
 
 ```go
@@ -3405,6 +3413,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference <a name="DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference.Initializer"></a>
 
@@ -3728,6 +3738,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAbortDetachedQuery
 
 ### DataSnowflakeAccountsAccountsParametersActivePythonProfilerList <a name="DataSnowflakeAccountsAccountsParametersActivePythonProfilerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerList.Initializer"></a>
 
 ```go
@@ -3876,6 +3888,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference <a name="DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference.Initializer"></a>
 
@@ -4199,6 +4213,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersActivePythonProfiler
 
 ### DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList <a name="DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList.Initializer"></a>
 
 ```go
@@ -4347,6 +4363,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference.Initializer"></a>
 
@@ -4670,6 +4688,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAllowBindValuesAcces
 
 ### DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList <a name="DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList.Initializer"></a>
 
 ```go
@@ -4818,6 +4838,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference.Initializer"></a>
 
@@ -5141,6 +5163,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAllowClientMfaCachin
 
 ### DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList <a name="DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList.Initializer"></a>
 
 ```go
@@ -5289,6 +5313,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference.Initializer"></a>
 
@@ -5612,6 +5638,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadT
 
 ### DataSnowflakeAccountsAccountsParametersAllowIdTokenList <a name="DataSnowflakeAccountsAccountsParametersAllowIdTokenList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenList.Initializer"></a>
 
 ```go
@@ -5760,6 +5788,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference.Initializer"></a>
 
@@ -6083,6 +6113,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAllowIdToken
 
 ### DataSnowflakeAccountsAccountsParametersAutocommitList <a name="DataSnowflakeAccountsAccountsParametersAutocommitList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitList.Initializer"></a>
 
 ```go
@@ -6231,6 +6263,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersAutocommitOutputReference <a name="DataSnowflakeAccountsAccountsParametersAutocommitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitOutputReference.Initializer"></a>
 
@@ -6554,6 +6588,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersAutocommit
 
 ### DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList <a name="DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList.Initializer"></a>
 
 ```go
@@ -6702,6 +6738,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference <a name="DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference.Initializer"></a>
 
@@ -7025,6 +7063,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersBaseLocationPrefix
 
 ### DataSnowflakeAccountsAccountsParametersBinaryInputFormatList <a name="DataSnowflakeAccountsAccountsParametersBinaryInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatList.Initializer"></a>
 
 ```go
@@ -7173,6 +7213,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference.Initializer"></a>
 
@@ -7496,6 +7538,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersBinaryInputFormat
 
 ### DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList.Initializer"></a>
 
 ```go
@@ -7644,6 +7688,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference.Initializer"></a>
 
@@ -7967,6 +8013,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersBinaryOutputFormat
 
 ### DataSnowflakeAccountsAccountsParametersCatalogList <a name="DataSnowflakeAccountsAccountsParametersCatalogList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogList.Initializer"></a>
 
 ```go
@@ -8115,6 +8163,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCatalogOutputReference <a name="DataSnowflakeAccountsAccountsParametersCatalogOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogOutputReference.Initializer"></a>
 
@@ -8438,6 +8488,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCatalog
 
 ### DataSnowflakeAccountsAccountsParametersCatalogSyncList <a name="DataSnowflakeAccountsAccountsParametersCatalogSyncList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncList.Initializer"></a>
 
 ```go
@@ -8586,6 +8638,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference <a name="DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference.Initializer"></a>
 
@@ -8909,6 +8963,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCatalogSync
 
 ### DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList <a name="DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList.Initializer"></a>
 
 ```go
@@ -9057,6 +9113,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference.Initializer"></a>
 
@@ -9380,6 +9438,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientEnableLogInfoS
 
 ### DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList <a name="DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList.Initializer"></a>
 
 ```go
@@ -9528,6 +9588,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference.Initializer"></a>
 
@@ -9851,6 +9913,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientEncryptionKeyS
 
 ### DataSnowflakeAccountsAccountsParametersClientMemoryLimitList <a name="DataSnowflakeAccountsAccountsParametersClientMemoryLimitList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitList.Initializer"></a>
 
 ```go
@@ -9999,6 +10063,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference.Initializer"></a>
 
@@ -10322,6 +10388,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientMemoryLimit
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList <a name="DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList.Initializer"></a>
 
 ```go
@@ -10470,6 +10538,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference.Initializer"></a>
 
@@ -10793,6 +10863,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientMetadataReques
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList <a name="DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList.Initializer"></a>
 
 ```go
@@ -10941,6 +11013,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference.Initializer"></a>
 
@@ -11264,6 +11338,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientMetadataUseSes
 
 ### DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList <a name="DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList.Initializer"></a>
 
 ```go
@@ -11412,6 +11488,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference.Initializer"></a>
 
@@ -11735,6 +11813,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientPrefetchThread
 
 ### DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList <a name="DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList.Initializer"></a>
 
 ```go
@@ -11883,6 +11963,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference.Initializer"></a>
 
@@ -12206,6 +12288,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientResultChunkSiz
 
 ### DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList <a name="DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList.Initializer"></a>
 
 ```go
@@ -12354,6 +12438,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference.Initializer"></a>
 
@@ -12677,6 +12763,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientResultColumnCa
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList.Initializer"></a>
 
 ```go
@@ -12825,6 +12913,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference.Initializer"></a>
 
@@ -13148,6 +13238,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientSessionKeepAli
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList.Initializer"></a>
 
 ```go
@@ -13296,6 +13388,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference.Initializer"></a>
 
@@ -13619,6 +13713,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientSessionKeepAli
 
 ### DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList <a name="DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList.Initializer"></a>
 
 ```go
@@ -13767,6 +13863,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -14090,6 +14188,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersClientTimestampTypeM
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```go
@@ -14238,6 +14338,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -14561,6 +14663,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEs
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```go
@@ -14709,6 +14813,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -15032,6 +15138,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDai
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```go
@@ -15180,6 +15288,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -15503,6 +15613,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightD
 
 ### DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList <a name="DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList.Initializer"></a>
 
 ```go
@@ -15651,6 +15763,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference.Initializer"></a>
 
@@ -15974,6 +16088,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRe
 
 ### DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList <a name="DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList.Initializer"></a>
 
 ```go
@@ -16122,6 +16238,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference.Initializer"></a>
 
@@ -16445,6 +16563,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCortexModelsAllowlis
 
 ### DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList <a name="DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList.Initializer"></a>
 
 ```go
@@ -16593,6 +16713,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference.Initializer"></a>
 
@@ -16916,6 +17038,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersCsvTimestampFormat
 
 ### DataSnowflakeAccountsAccountsParametersDataMetricScheduleList <a name="DataSnowflakeAccountsAccountsParametersDataMetricScheduleList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleList.Initializer"></a>
 
 ```go
@@ -17064,6 +17188,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference <a name="DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference.Initializer"></a>
 
@@ -17387,6 +17513,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDataMetricSchedule
 
 ### DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList.Initializer"></a>
 
 ```go
@@ -17535,6 +17663,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference.Initializer"></a>
 
@@ -17858,6 +17988,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDataRetentionTimeInD
 
 ### DataSnowflakeAccountsAccountsParametersDateInputFormatList <a name="DataSnowflakeAccountsAccountsParametersDateInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatList.Initializer"></a>
 
 ```go
@@ -18006,6 +18138,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference.Initializer"></a>
 
@@ -18329,6 +18463,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDateInputFormat
 
 ### DataSnowflakeAccountsAccountsParametersDateOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersDateOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatList.Initializer"></a>
 
 ```go
@@ -18477,6 +18613,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference.Initializer"></a>
 
@@ -18800,6 +18938,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDateOutputFormat
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList <a name="DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList.Initializer"></a>
 
 ```go
@@ -18948,6 +19088,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference.Initializer"></a>
 
@@ -19271,6 +19413,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultDbtVersion
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList <a name="DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList.Initializer"></a>
 
 ```go
@@ -19419,6 +19563,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference.Initializer"></a>
 
@@ -19742,6 +19888,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultDdlCollation
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList.Initializer"></a>
 
 ```go
@@ -19890,6 +20038,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference.Initializer"></a>
 
@@ -20213,6 +20363,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultNotebookCompu
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList.Initializer"></a>
 
 ```go
@@ -20361,6 +20513,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference.Initializer"></a>
 
@@ -20684,6 +20838,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultNotebookCompu
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList <a name="DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList.Initializer"></a>
 
 ```go
@@ -20832,6 +20988,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference.Initializer"></a>
 
@@ -21155,6 +21313,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultNullOrdering
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList.Initializer"></a>
 
 ```go
@@ -21303,6 +21463,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference.Initializer"></a>
 
@@ -21626,6 +21788,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultStreamlitComp
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList.Initializer"></a>
 
 ```go
@@ -21774,6 +21938,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference.Initializer"></a>
 
@@ -22097,6 +22263,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDefaultStreamlitNote
 
 ### DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList <a name="DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList.Initializer"></a>
 
 ```go
@@ -22245,6 +22413,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference.Initializer"></a>
 
@@ -22568,6 +22738,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDisableUiDownloadBut
 
 ### DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList <a name="DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList.Initializer"></a>
 
 ```go
@@ -22716,6 +22888,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference.Initializer"></a>
 
@@ -23039,6 +23213,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDisableUserPrivilege
 
 ### DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList <a name="DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList.Initializer"></a>
 
 ```go
@@ -23187,6 +23363,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference.Initializer"></a>
 
@@ -23510,6 +23688,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorklo
 
 ### DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList <a name="DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList.Initializer"></a>
 
 ```go
@@ -23658,6 +23838,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference.Initializer"></a>
 
@@ -23981,6 +24163,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableAutomaticSensi
 
 ### DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList <a name="DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList.Initializer"></a>
 
 ```go
@@ -24129,6 +24313,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference.Initializer"></a>
 
@@ -24452,6 +24638,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableBudgetEventLog
 
 ### DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList <a name="DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList.Initializer"></a>
 
 ```go
@@ -24600,6 +24788,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference.Initializer"></a>
 
@@ -24923,6 +25113,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableConsoleOutput
 
 ### DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList <a name="DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList.Initializer"></a>
 
 ```go
@@ -25071,6 +25263,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference.Initializer"></a>
 
@@ -25394,6 +25588,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableCortexAnalyst
 
 ### DataSnowflakeAccountsAccountsParametersEnableDataCompactionList <a name="DataSnowflakeAccountsAccountsParametersEnableDataCompactionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionList.Initializer"></a>
 
 ```go
@@ -25542,6 +25738,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference.Initializer"></a>
 
@@ -25865,6 +26063,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableDataCompaction
 
 ### DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList <a name="DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList.Initializer"></a>
 
 ```go
@@ -26013,6 +26213,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference.Initializer"></a>
 
@@ -26336,6 +26538,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableEgressCostOpti
 
 ### DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList <a name="DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList.Initializer"></a>
 
 ```go
@@ -26484,6 +26688,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference.Initializer"></a>
 
@@ -26807,6 +27013,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataT
 
 ### DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList <a name="DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList.Initializer"></a>
 
 ```go
@@ -26955,6 +27163,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference.Initializer"></a>
 
@@ -27278,6 +27488,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOn
 
 ### DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList <a name="DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList.Initializer"></a>
 
 ```go
@@ -27426,6 +27638,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference.Initializer"></a>
 
@@ -27749,6 +27963,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableIdentifierFirs
 
 ### DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList <a name="DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList.Initializer"></a>
 
 ```go
@@ -27897,6 +28113,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference.Initializer"></a>
 
@@ -28220,6 +28438,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableInternalStages
 
 ### DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList <a name="DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList.Initializer"></a>
 
 ```go
@@ -28368,6 +28588,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference.Initializer"></a>
 
@@ -28691,6 +28913,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableNotebookCreati
 
 ### DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList <a name="DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList.Initializer"></a>
 
 ```go
@@ -28839,6 +29063,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference.Initializer"></a>
 
@@ -29162,6 +29388,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnablePerAccountAppS
 
 ### DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList <a name="DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList.Initializer"></a>
 
 ```go
@@ -29310,6 +29538,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference.Initializer"></a>
 
@@ -29633,6 +29863,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnablePersonalDataba
 
 ### DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList <a name="DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList.Initializer"></a>
 
 ```go
@@ -29781,6 +30013,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference.Initializer"></a>
 
@@ -30104,6 +30338,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStora
 
 ### DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList <a name="DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList.Initializer"></a>
 
 ```go
@@ -30252,6 +30488,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference.Initializer"></a>
 
@@ -30575,6 +30813,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableTagPropagation
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList.Initializer"></a>
 
 ```go
@@ -30723,6 +30963,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference.Initializer"></a>
 
@@ -31046,6 +31288,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRe
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList.Initializer"></a>
 
 ```go
@@ -31194,6 +31438,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference.Initializer"></a>
 
@@ -31517,6 +31763,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRe
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList <a name="DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList.Initializer"></a>
 
 ```go
@@ -31665,6 +31913,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference.Initializer"></a>
 
@@ -31988,6 +32238,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableUnhandledExcep
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList <a name="DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList.Initializer"></a>
 
 ```go
@@ -32136,6 +32388,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference.Initializer"></a>
 
@@ -32459,6 +32713,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableUnloadPhysical
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList.Initializer"></a>
 
 ```go
@@ -32607,6 +32863,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference.Initializer"></a>
 
@@ -32930,6 +33188,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableUnredactedQuer
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList.Initializer"></a>
 
 ```go
@@ -33078,6 +33338,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference.Initializer"></a>
 
@@ -33401,6 +33663,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnableUnredactedSecu
 
 ### DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList <a name="DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList.Initializer"></a>
 
 ```go
@@ -33549,6 +33813,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference.Initializer"></a>
 
@@ -33872,6 +34138,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesF
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList.Initializer"></a>
 
 ```go
@@ -34020,6 +34288,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference.Initializer"></a>
 
@@ -34343,6 +34613,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersErrorOnNondeterminis
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList.Initializer"></a>
 
 ```go
@@ -34491,6 +34763,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference.Initializer"></a>
 
@@ -34814,6 +35088,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersErrorOnNondeterminis
 
 ### DataSnowflakeAccountsAccountsParametersEventTableList <a name="DataSnowflakeAccountsAccountsParametersEventTableList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableList.Initializer"></a>
 
 ```go
@@ -34962,6 +35238,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersEventTableOutputReference <a name="DataSnowflakeAccountsAccountsParametersEventTableOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableOutputReference.Initializer"></a>
 
@@ -35285,6 +35563,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersEventTable
 
 ### DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList <a name="DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList.Initializer"></a>
 
 ```go
@@ -35433,6 +35713,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference.Initializer"></a>
 
@@ -35756,6 +36038,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersExternalOauthAddPriv
 
 ### DataSnowflakeAccountsAccountsParametersExternalVolumeList <a name="DataSnowflakeAccountsAccountsParametersExternalVolumeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeList.Initializer"></a>
 
 ```go
@@ -35904,6 +36188,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference <a name="DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference.Initializer"></a>
 
@@ -36227,6 +36513,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersExternalVolume
 
 ### DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList.Initializer"></a>
 
 ```go
@@ -36375,6 +36663,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference.Initializer"></a>
 
@@ -36698,6 +36988,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersGeographyOutputForma
 
 ### DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList.Initializer"></a>
 
 ```go
@@ -36846,6 +37138,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference.Initializer"></a>
 
@@ -37169,6 +37463,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersGeometryOutputFormat
 
 ### DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList <a name="DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList.Initializer"></a>
 
 ```go
@@ -37317,6 +37613,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference <a name="DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference.Initializer"></a>
 
@@ -37640,6 +37938,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersHybridTableLockTimeo
 
 ### DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList <a name="DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList.Initializer"></a>
 
 ```go
@@ -37788,6 +38088,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference.Initializer"></a>
 
@@ -38111,6 +38413,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersIcebergVersionDefaul
 
 ### DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList <a name="DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList.Initializer"></a>
 
 ```go
@@ -38259,6 +38563,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference <a name="DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference.Initializer"></a>
 
@@ -38582,6 +38888,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersInitialReplicationSi
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```go
@@ -38730,6 +39038,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -39053,6 +39363,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIn
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList.Initializer"></a>
 
 ```go
@@ -39201,6 +39513,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference.Initializer"></a>
 
@@ -39524,6 +39838,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNt
 
 ### DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList <a name="DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList.Initializer"></a>
 
 ```go
@@ -39672,6 +39988,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference.Initializer"></a>
 
@@ -39995,6 +40313,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezo
 
 ### DataSnowflakeAccountsAccountsParametersJsonIndentList <a name="DataSnowflakeAccountsAccountsParametersJsonIndentList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentList.Initializer"></a>
 
 ```go
@@ -40143,6 +40463,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference <a name="DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference.Initializer"></a>
 
@@ -40466,6 +40788,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersJsonIndent
 
 ### DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList <a name="DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList.Initializer"></a>
 
 ```go
@@ -40614,6 +40938,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference <a name="DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference.Initializer"></a>
 
@@ -40937,6 +41263,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigi
 
 ### DataSnowflakeAccountsAccountsParametersList <a name="DataSnowflakeAccountsAccountsParametersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersList.Initializer"></a>
 
 ```go
@@ -41086,6 +41414,8 @@ func Fqn() *string
 
 ### DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList <a name="DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList.Initializer"></a>
 
 ```go
@@ -41234,6 +41564,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference <a name="DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference.Initializer"></a>
 
@@ -41557,6 +41889,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersListingAutoFulfillme
 
 ### DataSnowflakeAccountsAccountsParametersLockTimeoutList <a name="DataSnowflakeAccountsAccountsParametersLockTimeoutList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutList.Initializer"></a>
 
 ```go
@@ -41705,6 +42039,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference <a name="DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference.Initializer"></a>
 
@@ -42028,6 +42364,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersLockTimeout
 
 ### DataSnowflakeAccountsAccountsParametersLogEventLevelList <a name="DataSnowflakeAccountsAccountsParametersLogEventLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelList.Initializer"></a>
 
 ```go
@@ -42176,6 +42514,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference.Initializer"></a>
 
@@ -42499,6 +42839,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersLogEventLevel
 
 ### DataSnowflakeAccountsAccountsParametersLogLevelList <a name="DataSnowflakeAccountsAccountsParametersLogLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelList.Initializer"></a>
 
 ```go
@@ -42647,6 +42989,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersLogLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelOutputReference.Initializer"></a>
 
@@ -42970,6 +43314,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersLogLevel
 
 ### DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList <a name="DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList.Initializer"></a>
 
 ```go
@@ -43118,6 +43464,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference.Initializer"></a>
 
@@ -43441,6 +43789,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevel
 
 ### DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList.Initializer"></a>
 
 ```go
@@ -43589,6 +43939,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference.Initializer"></a>
 
@@ -43912,6 +44264,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersMaxDataExtensionTime
 
 ### DataSnowflakeAccountsAccountsParametersMetricLevelList <a name="DataSnowflakeAccountsAccountsParametersMetricLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelList.Initializer"></a>
 
 ```go
@@ -44060,6 +44414,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference.Initializer"></a>
 
@@ -44383,6 +44739,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersMetricLevel
 
 ### DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList.Initializer"></a>
 
 ```go
@@ -44531,6 +44889,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference.Initializer"></a>
 
@@ -44854,6 +45214,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersMinDataRetentionTime
 
 ### DataSnowflakeAccountsAccountsParametersMultiStatementCountList <a name="DataSnowflakeAccountsAccountsParametersMultiStatementCountList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountList.Initializer"></a>
 
 ```go
@@ -45002,6 +45364,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference <a name="DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference.Initializer"></a>
 
@@ -45325,6 +45689,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersMultiStatementCount
 
 ### DataSnowflakeAccountsAccountsParametersNetworkPolicyList <a name="DataSnowflakeAccountsAccountsParametersNetworkPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyList.Initializer"></a>
 
 ```go
@@ -45473,6 +45839,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference.Initializer"></a>
 
@@ -45796,6 +46164,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersNetworkPolicy
 
 ### DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList <a name="DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList.Initializer"></a>
 
 ```go
@@ -45944,6 +46314,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference.Initializer"></a>
 
@@ -46267,6 +46639,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDef
 
 ### DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList <a name="DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList.Initializer"></a>
 
 ```go
@@ -46415,6 +46789,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference.Initializer"></a>
 
@@ -46738,6 +47114,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRo
 
 ### DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList <a name="DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```go
@@ -46886,6 +47264,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference <a name="DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -47208,6 +47588,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIn
 
 
 ### DataSnowflakeAccountsAccountsParametersOutputReference <a name="DataSnowflakeAccountsAccountsParametersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.Initializer"></a>
 
@@ -49071,6 +49453,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParameters
 
 ### DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList <a name="DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList.Initializer"></a>
 
 ```go
@@ -49219,6 +49603,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference <a name="DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference.Initializer"></a>
 
@@ -49542,6 +49928,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPeriodicDataRekeying
 
 ### DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList <a name="DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList.Initializer"></a>
 
 ```go
@@ -49690,6 +50078,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference <a name="DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference.Initializer"></a>
 
@@ -50013,6 +50403,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPipeExecutionPaused
 
 ### DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList <a name="DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList.Initializer"></a>
 
 ```go
@@ -50161,6 +50553,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference.Initializer"></a>
 
@@ -50484,6 +50878,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPreventLoadFromInlin
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList.Initializer"></a>
 
 ```go
@@ -50632,6 +51028,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference.Initializer"></a>
 
@@ -50955,6 +51353,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPreventUnloadToInlin
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList.Initializer"></a>
 
 ```go
@@ -51103,6 +51503,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference.Initializer"></a>
 
@@ -51426,6 +51828,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPreventUnloadToInter
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList.Initializer"></a>
 
 ```go
@@ -51574,6 +51978,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference.Initializer"></a>
 
@@ -51897,6 +52303,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPythonProfilerModule
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList.Initializer"></a>
 
 ```go
@@ -52045,6 +52453,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference.Initializer"></a>
 
@@ -52368,6 +52778,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersPythonProfilerTarget
 
 ### DataSnowflakeAccountsAccountsParametersQueryTagList <a name="DataSnowflakeAccountsAccountsParametersQueryTagList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagList.Initializer"></a>
 
 ```go
@@ -52516,6 +52928,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersQueryTagOutputReference <a name="DataSnowflakeAccountsAccountsParametersQueryTagOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagOutputReference.Initializer"></a>
 
@@ -52839,6 +53253,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersQueryTag
 
 ### DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList <a name="DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList.Initializer"></a>
 
 ```go
@@ -52987,6 +53403,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference.Initializer"></a>
 
@@ -53310,6 +53728,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgn
 
 ### DataSnowflakeAccountsAccountsParametersReadConsistencyModeList <a name="DataSnowflakeAccountsAccountsParametersReadConsistencyModeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeList.Initializer"></a>
 
 ```go
@@ -53458,6 +53878,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference <a name="DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference.Initializer"></a>
 
@@ -53781,6 +54203,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersReadConsistencyMode
 
 ### DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList <a name="DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList.Initializer"></a>
 
 ```go
@@ -53929,6 +54353,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference <a name="DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference.Initializer"></a>
 
@@ -54252,6 +54678,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersReplaceInvalidCharac
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList.Initializer"></a>
 
 ```go
@@ -54400,6 +54828,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference.Initializer"></a>
 
@@ -54723,6 +55153,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersRequireStorageIntegr
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList.Initializer"></a>
 
 ```go
@@ -54871,6 +55303,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference.Initializer"></a>
 
@@ -55194,6 +55628,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersRequireStorageIntegr
 
 ### DataSnowflakeAccountsAccountsParametersRowsPerResultsetList <a name="DataSnowflakeAccountsAccountsParametersRowsPerResultsetList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetList.Initializer"></a>
 
 ```go
@@ -55342,6 +55778,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference <a name="DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference.Initializer"></a>
 
@@ -55665,6 +56103,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersRowsPerResultset
 
 ### DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList <a name="DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList.Initializer"></a>
 
 ```go
@@ -55813,6 +56253,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference.Initializer"></a>
 
@@ -56136,6 +56578,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersRowTimestampDefault
 
 ### DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList <a name="DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList.Initializer"></a>
 
 ```go
@@ -56284,6 +56728,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference <a name="DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference.Initializer"></a>
 
@@ -56607,6 +57053,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersS3StageVpceDnsName
 
 ### DataSnowflakeAccountsAccountsParametersSearchPathList <a name="DataSnowflakeAccountsAccountsParametersSearchPathList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathList.Initializer"></a>
 
 ```go
@@ -56755,6 +57203,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersSearchPathOutputReference <a name="DataSnowflakeAccountsAccountsParametersSearchPathOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathOutputReference.Initializer"></a>
 
@@ -57078,6 +57528,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersSearchPath
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList.Initializer"></a>
 
 ```go
@@ -57226,6 +57678,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference.Initializer"></a>
 
@@ -57549,6 +58003,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersServerlessTaskMaxSta
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList.Initializer"></a>
 
 ```go
@@ -57697,6 +58153,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference.Initializer"></a>
 
@@ -58020,6 +58478,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersServerlessTaskMinSta
 
 ### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer"></a>
 
 ```go
@@ -58168,6 +58628,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer"></a>
 
@@ -58491,6 +58953,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersServiceCallerTokenVa
 
 ### DataSnowflakeAccountsAccountsParametersShareRestrictionsList <a name="DataSnowflakeAccountsAccountsParametersShareRestrictionsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsList.Initializer"></a>
 
 ```go
@@ -58639,6 +59103,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference <a name="DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference.Initializer"></a>
 
@@ -58962,6 +59428,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersShareRestrictions
 
 ### DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList <a name="DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList.Initializer"></a>
 
 ```go
@@ -59110,6 +59578,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference <a name="DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference.Initializer"></a>
 
@@ -59433,6 +59903,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersSimulatedDataSharing
 
 ### DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList <a name="DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList.Initializer"></a>
 
 ```go
@@ -59581,6 +60053,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference <a name="DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference.Initializer"></a>
 
@@ -59904,6 +60378,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersSqlTraceQueryText
 
 ### DataSnowflakeAccountsAccountsParametersSsoLoginPageList <a name="DataSnowflakeAccountsAccountsParametersSsoLoginPageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageList.Initializer"></a>
 
 ```go
@@ -60052,6 +60528,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference <a name="DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference.Initializer"></a>
 
@@ -60375,6 +60853,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersSsoLoginPage
 
 ### DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList <a name="DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList.Initializer"></a>
 
 ```go
@@ -60523,6 +61003,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -60846,6 +61328,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersStatementQueuedTimeo
 
 ### DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList <a name="DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList.Initializer"></a>
 
 ```go
@@ -60994,6 +61478,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -61317,6 +61803,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersStatementTimeoutInSe
 
 ### DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList <a name="DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList.Initializer"></a>
 
 ```go
@@ -61465,6 +61953,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference.Initializer"></a>
 
@@ -61788,6 +62278,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersStorageSerialization
 
 ### DataSnowflakeAccountsAccountsParametersStrictJsonOutputList <a name="DataSnowflakeAccountsAccountsParametersStrictJsonOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputList.Initializer"></a>
 
 ```go
@@ -61936,6 +62428,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference <a name="DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference.Initializer"></a>
 
@@ -62259,6 +62753,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersStrictJsonOutput
 
 ### DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList <a name="DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList.Initializer"></a>
 
 ```go
@@ -62407,6 +62903,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference <a name="DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference.Initializer"></a>
 
@@ -62730,6 +63228,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumF
 
 ### DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList <a name="DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList.Initializer"></a>
 
 ```go
@@ -62878,6 +63378,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference <a name="DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference.Initializer"></a>
 
@@ -63201,6 +63703,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttempt
 
 ### DataSnowflakeAccountsAccountsParametersTimeInputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimeInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatList.Initializer"></a>
 
 ```go
@@ -63349,6 +63853,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference.Initializer"></a>
 
@@ -63672,6 +64178,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimeInputFormat
 
 ### DataSnowflakeAccountsAccountsParametersTimeOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimeOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatList.Initializer"></a>
 
 ```go
@@ -63820,6 +64328,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference.Initializer"></a>
 
@@ -64143,6 +64653,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimeOutputFormat
 
 ### DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList <a name="DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList.Initializer"></a>
 
 ```go
@@ -64291,6 +64803,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference.Initializer"></a>
 
@@ -64614,6 +65128,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways
 
 ### DataSnowflakeAccountsAccountsParametersTimestampInputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatList.Initializer"></a>
 
 ```go
@@ -64762,6 +65278,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference.Initializer"></a>
 
@@ -65085,6 +65603,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampInputFormat
 
 ### DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList.Initializer"></a>
 
 ```go
@@ -65233,6 +65753,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference.Initializer"></a>
 
@@ -65556,6 +66078,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFo
 
 ### DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList.Initializer"></a>
 
 ```go
@@ -65704,6 +66228,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference.Initializer"></a>
 
@@ -66027,6 +66553,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFo
 
 ### DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList.Initializer"></a>
 
 ```go
@@ -66175,6 +66703,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference.Initializer"></a>
 
@@ -66498,6 +67028,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampOutputForma
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList <a name="DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList.Initializer"></a>
 
 ```go
@@ -66646,6 +67178,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -66969,6 +67503,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampTypeMapping
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList.Initializer"></a>
 
 ```go
@@ -67117,6 +67653,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference.Initializer"></a>
 
@@ -67440,6 +67978,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimestampTzOutputFor
 
 ### DataSnowflakeAccountsAccountsParametersTimezoneList <a name="DataSnowflakeAccountsAccountsParametersTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneList.Initializer"></a>
 
 ```go
@@ -67588,6 +68128,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTimezoneOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneOutputReference.Initializer"></a>
 
@@ -67911,6 +68453,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTimezone
 
 ### DataSnowflakeAccountsAccountsParametersTraceLevelList <a name="DataSnowflakeAccountsAccountsParametersTraceLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelList.Initializer"></a>
 
 ```go
@@ -68059,6 +68603,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference.Initializer"></a>
 
@@ -68382,6 +68928,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTraceLevel
 
 ### DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList <a name="DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList.Initializer"></a>
 
 ```go
@@ -68530,6 +69078,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference.Initializer"></a>
 
@@ -68853,6 +69403,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTransactionAbortOnEr
 
 ### DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList <a name="DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList.Initializer"></a>
 
 ```go
@@ -69001,6 +69553,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference.Initializer"></a>
 
@@ -69324,6 +69878,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTransactionDefaultIs
 
 ### DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList <a name="DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList.Initializer"></a>
 
 ```go
@@ -69472,6 +70028,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference <a name="DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference.Initializer"></a>
 
@@ -69795,6 +70353,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStart
 
 ### DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList <a name="DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList.Initializer"></a>
 
 ```go
@@ -69943,6 +70503,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference <a name="DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference.Initializer"></a>
 
@@ -70266,6 +70828,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUnsupportedDdlAction
 
 ### DataSnowflakeAccountsAccountsParametersUseCachedResultList <a name="DataSnowflakeAccountsAccountsParametersUseCachedResultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultList.Initializer"></a>
 
 ```go
@@ -70414,6 +70978,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference <a name="DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference.Initializer"></a>
 
@@ -70737,6 +71303,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUseCachedResult
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList <a name="DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList.Initializer"></a>
 
 ```go
@@ -70885,6 +71453,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference.Initializer"></a>
 
@@ -71208,6 +71778,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUserTaskManagedIniti
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList <a name="DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList.Initializer"></a>
 
 ```go
@@ -71356,6 +71928,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference.Initializer"></a>
 
@@ -71679,6 +72253,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUserTaskMinimumTrigg
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList <a name="DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList.Initializer"></a>
 
 ```go
@@ -71827,6 +72403,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference.Initializer"></a>
 
@@ -72150,6 +72728,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMs
 
 ### DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList <a name="DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList.Initializer"></a>
 
 ```go
@@ -72298,6 +72878,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference <a name="DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference.Initializer"></a>
 
@@ -72621,6 +73203,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersUseWorkspacesForSql
 
 ### DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList <a name="DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList.Initializer"></a>
 
 ```go
@@ -72769,6 +73353,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference.Initializer"></a>
 
@@ -73092,6 +73678,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersWeekOfYearPolicy
 
 ### DataSnowflakeAccountsAccountsParametersWeekStartList <a name="DataSnowflakeAccountsAccountsParametersWeekStartList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartList.Initializer"></a>
 
 ```go
@@ -73240,6 +73828,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsParametersWeekStartOutputReference <a name="DataSnowflakeAccountsAccountsParametersWeekStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartOutputReference.Initializer"></a>
 
@@ -73563,6 +74153,8 @@ func InternalValue() DataSnowflakeAccountsAccountsParametersWeekStart
 
 ### DataSnowflakeAccountsAccountsShowOutputList <a name="DataSnowflakeAccountsAccountsShowOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputList.Initializer"></a>
 
 ```go
@@ -73711,6 +74303,8 @@ func Fqn() *string
 
 
 ### DataSnowflakeAccountsAccountsShowOutputOutputReference <a name="DataSnowflakeAccountsAccountsShowOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputOutputReference.Initializer"></a>
 

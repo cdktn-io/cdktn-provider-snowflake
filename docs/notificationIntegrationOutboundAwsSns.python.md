@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationOutboundAwsSns <a name="NotificationIntegrationOutboundAwsSns" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns snowflake_notification_integration_outbound_aws_sns}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns | snowflake_notification_integration_outbound_aws_sns}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer"></a>
 
@@ -47,7 +49,7 @@ notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns(
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether the notification integration is enabled. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.name">name</a></code> | <code>str</code> | Specifies the identifier for the notification integration outbound aws sns; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id NotificationIntegrationOutboundAwsSns#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id \| NotificationIntegrationOutboundAwsSns#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSns.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts">NotificationIntegrationOutboundAwsSnsTimeouts</a></code> | timeouts block. |
 
 ---
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 Specifies the ARN of the IAM role that is allowed to publish to the topic. The value is case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_role_arn NotificationIntegrationOutboundAwsSns#aws_sns_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_role_arn | NotificationIntegrationOutboundAwsSns#aws_sns_role_arn}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the ARN of the Amazon SNS topic that Snowflake sends the notifications to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_topic_arn NotificationIntegrationOutboundAwsSns#aws_sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_topic_arn | NotificationIntegrationOutboundAwsSns#aws_sns_topic_arn}
 
 ---
 
@@ -140,7 +142,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#enabled NotificationIntegrationOutboundAwsSns#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#enabled | NotificationIntegrationOutboundAwsSns#enabled}
 
 ---
 
@@ -152,7 +154,7 @@ Specifies the identifier for the notification integration outbound aws sns;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#name NotificationIntegrationOutboundAwsSns#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#name | NotificationIntegrationOutboundAwsSns#name}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#comment NotificationIntegrationOutboundAwsSns#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#comment | NotificationIntegrationOutboundAwsSns#comment}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id NotificationIntegrationOutboundAwsSns#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id | NotificationIntegrationOutboundAwsSns#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -183,7 +185,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#timeouts NotificationIntegrationOutboundAwsSns#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#timeouts | NotificationIntegrationOutboundAwsSns#timeouts}
 
 ---
 
@@ -624,7 +626,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create NotificationIntegrationOutboundAwsSns#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create | NotificationIntegrationOutboundAwsSns#create}.
 
 ---
 
@@ -632,7 +634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete NotificationIntegrationOutboundAwsSns#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete | NotificationIntegrationOutboundAwsSns#delete}.
 
 ---
 
@@ -640,7 +642,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read NotificationIntegrationOutboundAwsSns#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read | NotificationIntegrationOutboundAwsSns#read}.
 
 ---
 
@@ -648,7 +650,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update NotificationIntegrationOutboundAwsSns#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update | NotificationIntegrationOutboundAwsSns#update}.
 
 ---
 
@@ -784,7 +786,7 @@ The construct id used in the generated config for the NotificationIntegrationOut
 
 The id of the existing NotificationIntegrationOutboundAwsSns that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1229,7 +1231,7 @@ notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfi
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether the notification integration is enabled. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.name">name</a></code> | <code>str</code> | Specifies the identifier for the notification integration outbound aws sns; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.comment">comment</a></code> | <code>str</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id NotificationIntegrationOutboundAwsSns#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id \| NotificationIntegrationOutboundAwsSns#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts">NotificationIntegrationOutboundAwsSnsTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1314,7 +1316,7 @@ aws_sns_role_arn: str
 
 Specifies the ARN of the IAM role that is allowed to publish to the topic. The value is case-sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_role_arn NotificationIntegrationOutboundAwsSns#aws_sns_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_role_arn | NotificationIntegrationOutboundAwsSns#aws_sns_role_arn}
 
 ---
 
@@ -1328,7 +1330,7 @@ aws_sns_topic_arn: str
 
 Specifies the ARN of the Amazon SNS topic that Snowflake sends the notifications to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_topic_arn NotificationIntegrationOutboundAwsSns#aws_sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#aws_sns_topic_arn | NotificationIntegrationOutboundAwsSns#aws_sns_topic_arn}
 
 ---
 
@@ -1344,7 +1346,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#enabled NotificationIntegrationOutboundAwsSns#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#enabled | NotificationIntegrationOutboundAwsSns#enabled}
 
 ---
 
@@ -1360,7 +1362,7 @@ Specifies the identifier for the notification integration outbound aws sns;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#name NotificationIntegrationOutboundAwsSns#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#name | NotificationIntegrationOutboundAwsSns#name}
 
 ---
 
@@ -1374,7 +1376,7 @@ comment: str
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#comment NotificationIntegrationOutboundAwsSns#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#comment | NotificationIntegrationOutboundAwsSns#comment}
 
 ---
 
@@ -1386,7 +1388,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id NotificationIntegrationOutboundAwsSns#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#id | NotificationIntegrationOutboundAwsSns#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1403,7 +1405,7 @@ timeouts: NotificationIntegrationOutboundAwsSnsTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#timeouts NotificationIntegrationOutboundAwsSns#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#timeouts | NotificationIntegrationOutboundAwsSns#timeouts}
 
 ---
 
@@ -1448,10 +1450,10 @@ notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeo
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create NotificationIntegrationOutboundAwsSns#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete NotificationIntegrationOutboundAwsSns#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read NotificationIntegrationOutboundAwsSns#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update NotificationIntegrationOutboundAwsSns#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create \| NotificationIntegrationOutboundAwsSns#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete \| NotificationIntegrationOutboundAwsSns#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read \| NotificationIntegrationOutboundAwsSns#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update \| NotificationIntegrationOutboundAwsSns#update}. |
 
 ---
 
@@ -1463,7 +1465,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create NotificationIntegrationOutboundAwsSns#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#create | NotificationIntegrationOutboundAwsSns#create}.
 
 ---
 
@@ -1475,7 +1477,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete NotificationIntegrationOutboundAwsSns#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#delete | NotificationIntegrationOutboundAwsSns#delete}.
 
 ---
 
@@ -1487,7 +1489,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read NotificationIntegrationOutboundAwsSns#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#read | NotificationIntegrationOutboundAwsSns#read}.
 
 ---
 
@@ -1499,13 +1501,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update NotificationIntegrationOutboundAwsSns#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_outbound_aws_sns#update | NotificationIntegrationOutboundAwsSns#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationOutboundAwsSnsDescribeOutputList <a name="NotificationIntegrationOutboundAwsSnsDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsDescribeOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsDescribeOutputList.Initializer"></a>
 
@@ -1665,6 +1669,8 @@ fqn: str
 
 
 ### NotificationIntegrationOutboundAwsSnsDescribeOutputOutputReference <a name="NotificationIntegrationOutboundAwsSnsDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsDescribeOutputOutputReference.Initializer"></a>
 
@@ -2059,6 +2065,8 @@ internal_value: NotificationIntegrationOutboundAwsSnsDescribeOutput
 
 ### NotificationIntegrationOutboundAwsSnsShowOutputList <a name="NotificationIntegrationOutboundAwsSnsShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsShowOutputList.Initializer"></a>
 
 ```python
@@ -2217,6 +2225,8 @@ fqn: str
 
 
 ### NotificationIntegrationOutboundAwsSnsShowOutputOutputReference <a name="NotificationIntegrationOutboundAwsSnsShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsShowOutputOutputReference.Initializer"></a>
 
@@ -2588,6 +2598,8 @@ internal_value: NotificationIntegrationOutboundAwsSnsShowOutput
 
 
 ### NotificationIntegrationOutboundAwsSnsTimeoutsOutputReference <a name="NotificationIntegrationOutboundAwsSnsTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationOutboundAwsSns.NotificationIntegrationOutboundAwsSnsTimeoutsOutputReference.Initializer"></a>
 

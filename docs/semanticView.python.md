@@ -4,7 +4,9 @@
 
 ### SemanticView <a name="SemanticView" id="@cdktn/provider-snowflake.semanticView.SemanticView"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view snowflake_semantic_view}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view | snowflake_semantic_view}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticView.Initializer"></a>
 
@@ -53,7 +55,7 @@ semanticView.SemanticView(
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Specifies a comment for the semantic view. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.dimensions">dimensions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewDimensions">SemanticViewDimensions</a>]</code> | dimensions block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.facts">facts</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewFacts">SemanticViewFacts</a>]</code> | facts block. |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id SemanticView#id}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id \| SemanticView#id}. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.metrics">metrics</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewMetrics">SemanticViewMetrics</a>]</code> | metrics block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.relationships">relationships</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewRelationships">SemanticViewRelationships</a>]</code> | relationships block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticView.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts">SemanticViewTimeouts</a></code> | timeouts block. |
@@ -128,7 +130,7 @@ The database in which to create the semantic view.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#database SemanticView#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#database | SemanticView#database}
 
 ---
 
@@ -140,7 +142,7 @@ Specifies the identifier for the semantic view;
 
 must be unique within the schema. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#name SemanticView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#name | SemanticView#name}
 
 ---
 
@@ -152,7 +154,7 @@ The schema in which to create the semantic view.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#schema SemanticView#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#schema | SemanticView#schema}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 tables block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#tables SemanticView#tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#tables | SemanticView#tables}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the semantic view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 dimensions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#dimensions SemanticView#dimensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#dimensions | SemanticView#dimensions}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 facts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#facts SemanticView#facts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#facts | SemanticView#facts}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id SemanticView#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id | SemanticView#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -213,7 +215,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#metrics SemanticView#metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#metrics | SemanticView#metrics}
 
 ---
 
@@ -223,7 +225,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 relationships block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationships SemanticView#relationships}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationships | SemanticView#relationships}
 
 ---
 
@@ -233,7 +235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#timeouts SemanticView#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#timeouts | SemanticView#timeouts}
 
 ---
 
@@ -753,7 +755,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create SemanticView#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create | SemanticView#create}.
 
 ---
 
@@ -761,7 +763,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete SemanticView#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete | SemanticView#delete}.
 
 ---
 
@@ -769,7 +771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read SemanticView#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read | SemanticView#read}.
 
 ---
 
@@ -777,7 +779,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update SemanticView#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update | SemanticView#update}.
 
 ---
 
@@ -937,7 +939,7 @@ The construct id used in the generated config for the SemanticView to import.
 
 The id of the existing SemanticView that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1443,7 +1445,7 @@ semanticView.SemanticViewConfig(
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.comment">comment</a></code> | <code>str</code> | Specifies a comment for the semantic view. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.dimensions">dimensions</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewDimensions">SemanticViewDimensions</a>]</code> | dimensions block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.facts">facts</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewFacts">SemanticViewFacts</a>]</code> | facts block. |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id SemanticView#id}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id \| SemanticView#id}. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.metrics">metrics</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewMetrics">SemanticViewMetrics</a>]</code> | metrics block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.relationships">relationships</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-snowflake.semanticView.SemanticViewRelationships">SemanticViewRelationships</a>]</code> | relationships block. |
 | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts">SemanticViewTimeouts</a></code> | timeouts block. |
@@ -1532,7 +1534,7 @@ The database in which to create the semantic view.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#database SemanticView#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#database | SemanticView#database}
 
 ---
 
@@ -1548,7 +1550,7 @@ Specifies the identifier for the semantic view;
 
 must be unique within the schema. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#name SemanticView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#name | SemanticView#name}
 
 ---
 
@@ -1564,7 +1566,7 @@ The schema in which to create the semantic view.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#schema SemanticView#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#schema | SemanticView#schema}
 
 ---
 
@@ -1578,7 +1580,7 @@ tables: IResolvable | typing.List[SemanticViewTables]
 
 tables block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#tables SemanticView#tables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#tables | SemanticView#tables}
 
 ---
 
@@ -1592,7 +1594,7 @@ comment: str
 
 Specifies a comment for the semantic view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -1606,7 +1608,7 @@ dimensions: IResolvable | typing.List[SemanticViewDimensions]
 
 dimensions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#dimensions SemanticView#dimensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#dimensions | SemanticView#dimensions}
 
 ---
 
@@ -1620,7 +1622,7 @@ facts: IResolvable | typing.List[SemanticViewFacts]
 
 facts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#facts SemanticView#facts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#facts | SemanticView#facts}
 
 ---
 
@@ -1632,7 +1634,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id SemanticView#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#id | SemanticView#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1649,7 +1651,7 @@ metrics: IResolvable | typing.List[SemanticViewMetrics]
 
 metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#metrics SemanticView#metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#metrics | SemanticView#metrics}
 
 ---
 
@@ -1663,7 +1665,7 @@ relationships: IResolvable | typing.List[SemanticViewRelationships]
 
 relationships block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationships SemanticView#relationships}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationships | SemanticView#relationships}
 
 ---
 
@@ -1677,7 +1679,7 @@ timeouts: SemanticViewTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#timeouts SemanticView#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#timeouts | SemanticView#timeouts}
 
 ---
 
@@ -1717,7 +1719,7 @@ qualified_expression_name: str
 
 Specifies a qualified name for the dimension, including the table name and a unique identifier for the dimension: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -1731,7 +1733,7 @@ sql_expression: str
 
 The SQL expression used to compute the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -1745,7 +1747,7 @@ comment: str
 
 Specifies a comment for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -1759,7 +1761,7 @@ synonym: typing.List[str]
 
 List of synonyms for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym SemanticView#synonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym | SemanticView#synonym}
 
 ---
 
@@ -1801,7 +1803,7 @@ qualified_expression_name: str
 
 Specifies a qualified name for the fact, including the table name and a unique identifier for the fact: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -1815,7 +1817,7 @@ sql_expression: str
 
 The SQL expression used to compute the fact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -1829,7 +1831,7 @@ comment: str
 
 Specifies a comment for the fact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -1843,7 +1845,7 @@ is_private: str
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether the fact is private.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#is_private SemanticView#is_private}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#is_private | SemanticView#is_private}
 
 ---
 
@@ -1857,7 +1859,7 @@ synonym: typing.List[str]
 
 List of synonyms for the fact.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym SemanticView#synonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym | SemanticView#synonym}
 
 ---
 
@@ -1895,7 +1897,7 @@ is_private: str
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether the metric is private.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#is_private SemanticView#is_private}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#is_private | SemanticView#is_private}
 
 ---
 
@@ -1909,7 +1911,7 @@ semantic_expression: SemanticViewMetricsSemanticExpression
 
 semantic_expression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#semantic_expression SemanticView#semantic_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#semantic_expression | SemanticView#semantic_expression}
 
 ---
 
@@ -1923,7 +1925,7 @@ window_function: SemanticViewMetricsWindowFunction
 
 window_function block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_function SemanticView#window_function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_function | SemanticView#window_function}
 
 ---
 
@@ -1963,7 +1965,7 @@ qualified_expression_name: str
 
 Specifies a qualified name for the metric: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`. For the [derived metric](https://docs.snowflake.com/en/user-guide/views-semantic/sql#label-semantic-views-create-derived-metrics) omit the `<table_alias>.` part but still wrap in double quotes, e.g. `"\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -1977,7 +1979,7 @@ sql_expression: str
 
 The SQL expression used to compute the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -1991,7 +1993,7 @@ comment: str
 
 Specifies a comment for the semantic expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -2005,7 +2007,7 @@ synonym: typing.List[str]
 
 List of synonyms for this semantic expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym SemanticView#synonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym | SemanticView#synonym}
 
 ---
 
@@ -2043,7 +2045,7 @@ over_clause: SemanticViewMetricsWindowFunctionOverClause
 
 over_clause block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#over_clause SemanticView#over_clause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#over_clause | SemanticView#over_clause}
 
 ---
 
@@ -2057,7 +2059,7 @@ qualified_expression_name: str
 
 Specifies a qualified name for the metric: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`. For the [derived metric](https://docs.snowflake.com/en/user-guide/views-semantic/sql#label-semantic-views-create-derived-metrics) omit the `<table_alias>.` part but still wrap in double quotes, e.g. `"\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -2071,7 +2073,7 @@ sql_expression: str
 
 The SQL expression used to compute the metric following the `<window_function>(<metric>)` format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -2111,7 +2113,7 @@ Specifies an order by clause.
 
 It must be a complete SQL expression, including any `[ ASC | DESC ] [ NULLS { FIRST | LAST } ]` modifiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#order_by SemanticView#order_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#order_by | SemanticView#order_by}
 
 ---
 
@@ -2125,7 +2127,7 @@ partition_by: str
 
 Specifies a partition by clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#partition_by SemanticView#partition_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#partition_by | SemanticView#partition_by}
 
 ---
 
@@ -2139,7 +2141,7 @@ window_frame_clause: str
 
 Specifies a window frame clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_frame_clause SemanticView#window_frame_clause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_frame_clause | SemanticView#window_frame_clause}
 
 ---
 
@@ -2181,7 +2183,7 @@ referenced_table_name_or_alias: SemanticViewRelationshipsReferencedTableNameOrAl
 
 referenced_table_name_or_alias block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#referenced_table_name_or_alias SemanticView#referenced_table_name_or_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#referenced_table_name_or_alias | SemanticView#referenced_table_name_or_alias}
 
 ---
 
@@ -2197,7 +2199,7 @@ Specifies one or more columns in the first logical table that refers to columns 
 
 Column names in this list are case-sensitive - the provider uses double quotes to wrap each of them when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationship_columns SemanticView#relationship_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationship_columns | SemanticView#relationship_columns}
 
 ---
 
@@ -2211,7 +2213,7 @@ table_name_or_alias: SemanticViewRelationshipsTableNameOrAlias
 
 table_name_or_alias block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name_or_alias SemanticView#table_name_or_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name_or_alias | SemanticView#table_name_or_alias}
 
 ---
 
@@ -2227,7 +2229,7 @@ Specifies one or more columns in the second logical table that are referred to b
 
 Column names in this list are case-sensitive - the provider uses double quotes to wrap each of them when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#referenced_relationship_columns SemanticView#referenced_relationship_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#referenced_relationship_columns | SemanticView#referenced_relationship_columns}
 
 ---
 
@@ -2243,7 +2245,7 @@ Specifies an optional identifier for the relationship.
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationship_identifier SemanticView#relationship_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#relationship_identifier | SemanticView#relationship_identifier}
 
 ---
 
@@ -2281,7 +2283,7 @@ The alias used for the logical table, cannot be used in combination with the `ta
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias SemanticView#table_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias | SemanticView#table_alias}
 
 ---
 
@@ -2297,7 +2299,7 @@ The name of the logical table, cannot be used in combination with the `table_ali
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name SemanticView#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name | SemanticView#table_name}
 
 ---
 
@@ -2335,7 +2337,7 @@ The alias used for the logical table, cannot be used in combination with the `ta
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias SemanticView#table_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias | SemanticView#table_alias}
 
 ---
 
@@ -2351,7 +2353,7 @@ The name of the logical table, cannot be used in combination with the `table_ali
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name SemanticView#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name | SemanticView#table_name}
 
 ---
 
@@ -2408,7 +2410,7 @@ Specifies an alias for a logical table in the semantic view.
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias SemanticView#table_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias | SemanticView#table_alias}
 
 ---
 
@@ -2424,7 +2426,7 @@ Specifies an identifier for the logical table.
 
 Example: `"\"<db_name>\".\"<schema_name>\".\"<table_name>\""`. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name SemanticView#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name | SemanticView#table_name}
 
 ---
 
@@ -2438,7 +2440,7 @@ comment: str
 
 Specifies a comment for the logical table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -2454,7 +2456,7 @@ Definitions of primary keys in the logical table.
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#primary_key SemanticView#primary_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#primary_key | SemanticView#primary_key}
 
 ---
 
@@ -2468,7 +2470,7 @@ synonym: typing.List[str]
 
 List of synonyms for the logical table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym SemanticView#synonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym | SemanticView#synonym}
 
 ---
 
@@ -2482,7 +2484,7 @@ unique: IResolvable | typing.List[SemanticViewTablesUnique]
 
 unique block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#unique SemanticView#unique}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#unique | SemanticView#unique}
 
 ---
 
@@ -2516,7 +2518,7 @@ values: typing.List[str]
 
 Unique key combinations in the logical table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#values SemanticView#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#values | SemanticView#values}
 
 ---
 
@@ -2539,10 +2541,10 @@ semanticView.SemanticViewTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create SemanticView#create}. |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete SemanticView#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read SemanticView#read}. |
-| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update SemanticView#update}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create \| SemanticView#create}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete \| SemanticView#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read \| SemanticView#read}. |
+| <code><a href="#@cdktn/provider-snowflake.semanticView.SemanticViewTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update \| SemanticView#update}. |
 
 ---
 
@@ -2554,7 +2556,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create SemanticView#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#create | SemanticView#create}.
 
 ---
 
@@ -2566,7 +2568,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete SemanticView#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#delete | SemanticView#delete}.
 
 ---
 
@@ -2578,7 +2580,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read SemanticView#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#read | SemanticView#read}.
 
 ---
 
@@ -2590,13 +2592,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update SemanticView#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#update | SemanticView#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SemanticViewDimensionsList <a name="SemanticViewDimensionsList" id="@cdktn/provider-snowflake.semanticView.SemanticViewDimensionsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewDimensionsList.Initializer"></a>
 
@@ -2767,6 +2771,8 @@ internal_value: IResolvable | typing.List[SemanticViewDimensions]
 
 
 ### SemanticViewDimensionsOutputReference <a name="SemanticViewDimensionsOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewDimensionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewDimensionsOutputReference.Initializer"></a>
 
@@ -3164,6 +3170,8 @@ internal_value: IResolvable | SemanticViewDimensions
 
 ### SemanticViewFactsList <a name="SemanticViewFactsList" id="@cdktn/provider-snowflake.semanticView.SemanticViewFactsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewFactsList.Initializer"></a>
 
 ```python
@@ -3333,6 +3341,8 @@ internal_value: IResolvable | typing.List[SemanticViewFacts]
 
 
 ### SemanticViewFactsOutputReference <a name="SemanticViewFactsOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewFactsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewFactsOutputReference.Initializer"></a>
 
@@ -3759,6 +3769,8 @@ internal_value: IResolvable | SemanticViewFacts
 
 ### SemanticViewMetricsList <a name="SemanticViewMetricsList" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsList.Initializer"></a>
 
 ```python
@@ -3928,6 +3940,8 @@ internal_value: IResolvable | typing.List[SemanticViewMetrics]
 
 
 ### SemanticViewMetricsOutputReference <a name="SemanticViewMetricsOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsOutputReference.Initializer"></a>
 
@@ -4197,7 +4211,7 @@ def put_semantic_expression(
 
 Specifies a qualified name for the metric: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`. For the [derived metric](https://docs.snowflake.com/en/user-guide/views-semantic/sql#label-semantic-views-create-derived-metrics) omit the `<table_alias>.` part but still wrap in double quotes, e.g. `"\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -4207,7 +4221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 The SQL expression used to compute the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -4217,7 +4231,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the semantic expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment SemanticView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#comment | SemanticView#comment}
 
 ---
 
@@ -4227,7 +4241,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 List of synonyms for this semantic expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym SemanticView#synonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#synonym | SemanticView#synonym}
 
 ---
 
@@ -4247,7 +4261,7 @@ def put_window_function(
 
 over_clause block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#over_clause SemanticView#over_clause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#over_clause | SemanticView#over_clause}
 
 ---
 
@@ -4257,7 +4271,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a qualified name for the metric: `<table_alias>.<semantic_expression_name>`. Remember to wrap each part in double quotes like `"\"<table_alias>\".\"<semantic_expression_name>\""`. For the [derived metric](https://docs.snowflake.com/en/user-guide/views-semantic/sql#label-semantic-views-create-derived-metrics) omit the `<table_alias>.` part but still wrap in double quotes, e.g. `"\"<semantic_expression_name>\""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name SemanticView#qualified_expression_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#qualified_expression_name | SemanticView#qualified_expression_name}
 
 ---
 
@@ -4267,7 +4281,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 The SQL expression used to compute the metric following the `<window_function>(<metric>)` format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression SemanticView#sql_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#sql_expression | SemanticView#sql_expression}
 
 ---
 
@@ -4402,6 +4416,8 @@ internal_value: IResolvable | SemanticViewMetrics
 
 
 ### SemanticViewMetricsSemanticExpressionOutputReference <a name="SemanticViewMetricsSemanticExpressionOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsSemanticExpressionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsSemanticExpressionOutputReference.Initializer"></a>
 
@@ -4779,6 +4795,8 @@ internal_value: SemanticViewMetricsSemanticExpression
 
 ### SemanticViewMetricsWindowFunctionOutputReference <a name="SemanticViewMetricsWindowFunctionOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsWindowFunctionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsWindowFunctionOutputReference.Initializer"></a>
 
 ```python
@@ -5024,7 +5042,7 @@ Specifies an order by clause.
 
 It must be a complete SQL expression, including any `[ ASC | DESC ] [ NULLS { FIRST | LAST } ]` modifiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#order_by SemanticView#order_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#order_by | SemanticView#order_by}
 
 ---
 
@@ -5034,7 +5052,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a partition by clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#partition_by SemanticView#partition_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#partition_by | SemanticView#partition_by}
 
 ---
 
@@ -5044,7 +5062,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a window frame clause.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_frame_clause SemanticView#window_frame_clause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#window_frame_clause | SemanticView#window_frame_clause}
 
 ---
 
@@ -5161,6 +5179,8 @@ internal_value: SemanticViewMetricsWindowFunction
 
 
 ### SemanticViewMetricsWindowFunctionOverClauseOutputReference <a name="SemanticViewMetricsWindowFunctionOverClauseOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsWindowFunctionOverClauseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewMetricsWindowFunctionOverClauseOutputReference.Initializer"></a>
 
@@ -5523,6 +5543,8 @@ internal_value: SemanticViewMetricsWindowFunctionOverClause
 
 ### SemanticViewRelationshipsList <a name="SemanticViewRelationshipsList" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsList.Initializer"></a>
 
 ```python
@@ -5692,6 +5714,8 @@ internal_value: IResolvable | typing.List[SemanticViewRelationships]
 
 
 ### SemanticViewRelationshipsOutputReference <a name="SemanticViewRelationshipsOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsOutputReference.Initializer"></a>
 
@@ -5960,7 +5984,7 @@ The alias used for the logical table, cannot be used in combination with the `ta
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias SemanticView#table_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias | SemanticView#table_alias}
 
 ---
 
@@ -5972,7 +5996,7 @@ The name of the logical table, cannot be used in combination with the `table_ali
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name SemanticView#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name | SemanticView#table_name}
 
 ---
 
@@ -5993,7 +6017,7 @@ The alias used for the logical table, cannot be used in combination with the `ta
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias SemanticView#table_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_alias | SemanticView#table_alias}
 
 ---
 
@@ -6005,7 +6029,7 @@ The name of the logical table, cannot be used in combination with the `table_ali
 
 This field is case-sensitive - the provider uses double quotes to wrap it when sending the SQL to Snowflake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name SemanticView#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/semantic_view#table_name | SemanticView#table_name}
 
 ---
 
@@ -6178,6 +6202,8 @@ internal_value: IResolvable | SemanticViewRelationships
 
 
 ### SemanticViewRelationshipsReferencedTableNameOrAliasOutputReference <a name="SemanticViewRelationshipsReferencedTableNameOrAliasOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsReferencedTableNameOrAliasOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsReferencedTableNameOrAliasOutputReference.Initializer"></a>
 
@@ -6511,6 +6537,8 @@ internal_value: SemanticViewRelationshipsReferencedTableNameOrAlias
 
 ### SemanticViewRelationshipsTableNameOrAliasOutputReference <a name="SemanticViewRelationshipsTableNameOrAliasOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsTableNameOrAliasOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewRelationshipsTableNameOrAliasOutputReference.Initializer"></a>
 
 ```python
@@ -6843,6 +6871,8 @@ internal_value: SemanticViewRelationshipsTableNameOrAlias
 
 ### SemanticViewShowOutputList <a name="SemanticViewShowOutputList" id="@cdktn/provider-snowflake.semanticView.SemanticViewShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewShowOutputList.Initializer"></a>
 
 ```python
@@ -7001,6 +7031,8 @@ fqn: str
 
 
 ### SemanticViewShowOutputOutputReference <a name="SemanticViewShowOutputOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewShowOutputOutputReference.Initializer"></a>
 
@@ -7384,6 +7416,8 @@ internal_value: SemanticViewShowOutput
 
 ### SemanticViewTablesList <a name="SemanticViewTablesList" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesList.Initializer"></a>
 
 ```python
@@ -7553,6 +7587,8 @@ internal_value: IResolvable | typing.List[SemanticViewTables]
 
 
 ### SemanticViewTablesOutputReference <a name="SemanticViewTablesOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesOutputReference.Initializer"></a>
 
@@ -8023,6 +8059,8 @@ internal_value: IResolvable | SemanticViewTables
 
 ### SemanticViewTablesUniqueList <a name="SemanticViewTablesUniqueList" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesUniqueList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesUniqueList.Initializer"></a>
 
 ```python
@@ -8192,6 +8230,8 @@ internal_value: IResolvable | typing.List[SemanticViewTablesUnique]
 
 
 ### SemanticViewTablesUniqueOutputReference <a name="SemanticViewTablesUniqueOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesUniqueOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewTablesUniqueOutputReference.Initializer"></a>
 
@@ -8508,6 +8548,8 @@ internal_value: IResolvable | SemanticViewTablesUnique
 
 
 ### SemanticViewTimeoutsOutputReference <a name="SemanticViewTimeoutsOutputReference" id="@cdktn/provider-snowflake.semanticView.SemanticViewTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.semanticView.SemanticViewTimeoutsOutputReference.Initializer"></a>
 

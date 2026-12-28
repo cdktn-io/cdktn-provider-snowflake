@@ -4,7 +4,9 @@
 
 ### HybridTable <a name="HybridTable" id="@cdktn/provider-snowflake.hybridTable.HybridTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table snowflake_hybrid_table}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table | snowflake_hybrid_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTable.Initializer"></a>
 
@@ -658,7 +660,7 @@ The construct id used in the generated config for the HybridTable to import.
 
 The id of the existing HybridTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1223,7 +1225,7 @@ public string Name { get; set; }
 
 Column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
@@ -1237,7 +1239,7 @@ public string Type { get; set; }
 
 Column type. See [Snowflake data types](https://docs.snowflake.com/en/sql-reference-data-types) for supported values. Example: VARCHAR(256), NUMBER(38,0).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#type HybridTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#type | HybridTable#type}
 
 ---
 
@@ -1251,7 +1253,7 @@ public string Collate { get; set; }
 
 Column collation specification, e.g. en-ci. Case-insensitive (en-ci and EN-CI are treated as equal).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#collate HybridTable#collate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#collate | HybridTable#collate}
 
 ---
 
@@ -1265,7 +1267,7 @@ public string Comment { get; set; }
 
 Column-level comment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#comment HybridTable#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#comment | HybridTable#comment}
 
 ---
 
@@ -1279,7 +1281,7 @@ public HybridTableColumnDefault Default { get; set; }
 
 default block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#default HybridTable#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#default | HybridTable#default}
 
 ---
 
@@ -1295,7 +1297,7 @@ Whether to restrict the column to NOT NULL values.
 
 Changing this on an existing column forces recreation. Primary key columns must set this to true because NOT NULL is implied by the primary key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#not_null HybridTable#not_null}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#not_null | HybridTable#not_null}
 
 ---
 
@@ -1333,7 +1335,7 @@ public string Constant { get; set; }
 
 A constant default value for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#constant HybridTable#constant}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#constant | HybridTable#constant}
 
 ---
 
@@ -1347,7 +1349,7 @@ public string Expression { get; set; }
 
 A SQL expression default value for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#expression HybridTable#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#expression | HybridTable#expression}
 
 ---
 
@@ -1361,7 +1363,7 @@ public string Sequence { get; set; }
 
 The default sequence for the column (uses NEXTVAL).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#sequence HybridTable#sequence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#sequence | HybridTable#sequence}
 
 ---
 
@@ -1415,7 +1417,7 @@ new HybridTableConfig {
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the hybrid table. |
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.dataRetentionTimeInDays">DataRetentionTimeInDays</a></code> | <code>double</code> | Specifies the number of days for which Time Travel actions (CLONE and UNDROP) can be performed on the hybrid table. |
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.foreignKeyConstraint">ForeignKeyConstraint</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-snowflake.hybridTable.HybridTableForeignKeyConstraint">HybridTableForeignKeyConstraint</a>[]</code> | foreign_key_constraint block. |
-| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#id HybridTable#id}. |
+| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#id \| HybridTable#id}. |
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.index">Index</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-snowflake.hybridTable.HybridTableIndex">HybridTableIndex</a>[]</code> | index block. |
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.maxDataExtensionTimeInDays">MaxDataExtensionTimeInDays</a></code> | <code>double</code> | Object parameter that specifies the maximum number of days for which Snowflake can extend the data retention period for the hybrid table to prevent streams on it from becoming stale. |
 | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts">HybridTableTimeouts</a></code> | timeouts block. |
@@ -1503,7 +1505,7 @@ public IResolvable|HybridTableColumn[] Column { get; set; }
 
 column block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#column HybridTable#column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#column | HybridTable#column}
 
 ---
 
@@ -1519,7 +1521,7 @@ The database in which to create the hybrid table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#database HybridTable#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#database | HybridTable#database}
 
 ---
 
@@ -1535,7 +1537,7 @@ Specifies the identifier for the hybrid table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
@@ -1549,7 +1551,7 @@ public HybridTablePrimaryKeyConstraint PrimaryKeyConstraint { get; set; }
 
 primary_key_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#primary_key_constraint HybridTable#primary_key_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#primary_key_constraint | HybridTable#primary_key_constraint}
 
 ---
 
@@ -1565,7 +1567,7 @@ The schema in which to create the hybrid table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#schema HybridTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#schema | HybridTable#schema}
 
 ---
 
@@ -1579,7 +1581,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the hybrid table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#comment HybridTable#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#comment | HybridTable#comment}
 
 ---
 
@@ -1595,7 +1597,7 @@ Specifies the number of days for which Time Travel actions (CLONE and UNDROP) ca
 
 For more information, check [DATA_RETENTION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#data-retention-time-in-days).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#data_retention_time_in_days HybridTable#data_retention_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#data_retention_time_in_days | HybridTable#data_retention_time_in_days}
 
 ---
 
@@ -1609,7 +1611,7 @@ public IResolvable|HybridTableForeignKeyConstraint[] ForeignKeyConstraint { get;
 
 foreign_key_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#foreign_key_constraint HybridTable#foreign_key_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#foreign_key_constraint | HybridTable#foreign_key_constraint}
 
 ---
 
@@ -1621,7 +1623,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#id HybridTable#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#id | HybridTable#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1638,7 +1640,7 @@ public IResolvable|HybridTableIndex[] Index { get; set; }
 
 index block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#index HybridTable#index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#index | HybridTable#index}
 
 ---
 
@@ -1654,7 +1656,7 @@ Object parameter that specifies the maximum number of days for which Snowflake c
 
 For more information, check [MAX_DATA_EXTENSION_TIME_IN_DAYS docs](https://docs.snowflake.com/en/sql-reference/parameters#max-data-extension-time-in-days).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#max_data_extension_time_in_days HybridTable#max_data_extension_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#max_data_extension_time_in_days | HybridTable#max_data_extension_time_in_days}
 
 ---
 
@@ -1668,7 +1670,7 @@ public HybridTableTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#timeouts HybridTable#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#timeouts | HybridTable#timeouts}
 
 ---
 
@@ -1682,7 +1684,7 @@ public IResolvable|HybridTableUniqueConstraint[] UniqueConstraint { get; set; }
 
 unique_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#unique_constraint HybridTable#unique_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#unique_constraint | HybridTable#unique_constraint}
 
 ---
 
@@ -1735,7 +1737,7 @@ public string[] Columns { get; set; }
 
 The local column(s) the foreign key is defined on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns HybridTable#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns | HybridTable#columns}
 
 ---
 
@@ -1749,7 +1751,7 @@ public string[] RefColumns { get; set; }
 
 The column(s) in the referenced table that the foreign key references.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#ref_columns HybridTable#ref_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#ref_columns | HybridTable#ref_columns}
 
 ---
 
@@ -1763,7 +1765,7 @@ public string TableName { get; set; }
 
 The table that the foreign key references.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#table_name HybridTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#table_name | HybridTable#table_name}
 
 ---
 
@@ -1777,7 +1779,7 @@ public string Name { get; set; }
 
 Name of the constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
@@ -1815,7 +1817,7 @@ public string[] Columns { get; set; }
 
 Index key columns, in order. Order is semantically meaningful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns HybridTable#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns | HybridTable#columns}
 
 ---
 
@@ -1829,7 +1831,7 @@ public string Name { get; set; }
 
 Name of the secondary index.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
@@ -1843,7 +1845,7 @@ public string[] IncludeColumns { get; set; }
 
 Columns included in the index payload via INCLUDE (...). Order carries no meaning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#include_columns HybridTable#include_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#include_columns | HybridTable#include_columns}
 
 ---
 
@@ -1879,7 +1881,7 @@ public string[] Columns { get; set; }
 
 The column(s) the constraint applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns HybridTable#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns | HybridTable#columns}
 
 ---
 
@@ -1893,7 +1895,7 @@ public string Name { get; set; }
 
 Name of the constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
@@ -1942,10 +1944,10 @@ new HybridTableTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#create HybridTable#create}. |
-| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#delete HybridTable#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#read HybridTable#read}. |
-| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#update HybridTable#update}. |
+| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#create \| HybridTable#create}. |
+| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#delete \| HybridTable#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#read \| HybridTable#read}. |
+| <code><a href="#@cdktn/provider-snowflake.hybridTable.HybridTableTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#update \| HybridTable#update}. |
 
 ---
 
@@ -1957,7 +1959,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#create HybridTable#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#create | HybridTable#create}.
 
 ---
 
@@ -1969,7 +1971,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#delete HybridTable#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#delete | HybridTable#delete}.
 
 ---
 
@@ -1981,7 +1983,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#read HybridTable#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#read | HybridTable#read}.
 
 ---
 
@@ -1993,7 +1995,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#update HybridTable#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#update | HybridTable#update}.
 
 ---
 
@@ -2029,7 +2031,7 @@ public string[] Columns { get; set; }
 
 The column(s) the constraint applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns HybridTable#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#columns | HybridTable#columns}
 
 ---
 
@@ -2043,13 +2045,15 @@ public string Name { get; set; }
 
 Name of the constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name HybridTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/hybrid_table#name | HybridTable#name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### HybridTableColumnDefaultOutputReference <a name="HybridTableColumnDefaultOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnDefaultOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnDefaultOutputReference.Initializer"></a>
 
@@ -2387,6 +2391,8 @@ public HybridTableColumnDefault InternalValue { get; }
 
 ### HybridTableColumnList <a name="HybridTableColumnList" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnList.Initializer"></a>
 
 ```csharp
@@ -2546,6 +2552,8 @@ public IResolvable|HybridTableColumn[] InternalValue { get; }
 
 
 ### HybridTableColumnOutputReference <a name="HybridTableColumnOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableColumnOutputReference.Initializer"></a>
 
@@ -2987,6 +2995,8 @@ public IResolvable|HybridTableColumn InternalValue { get; }
 
 ### HybridTableDescribeOutputList <a name="HybridTableDescribeOutputList" id="@cdktn/provider-snowflake.hybridTable.HybridTableDescribeOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableDescribeOutputList.Initializer"></a>
 
 ```csharp
@@ -3135,6 +3145,8 @@ public string Fqn { get; }
 
 
 ### HybridTableDescribeOutputOutputReference <a name="HybridTableDescribeOutputOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableDescribeOutputOutputReference.Initializer"></a>
 
@@ -3557,6 +3569,8 @@ public HybridTableDescribeOutput InternalValue { get; }
 
 ### HybridTableForeignKeyConstraintList <a name="HybridTableForeignKeyConstraintList" id="@cdktn/provider-snowflake.hybridTable.HybridTableForeignKeyConstraintList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableForeignKeyConstraintList.Initializer"></a>
 
 ```csharp
@@ -3716,6 +3730,8 @@ public IResolvable|HybridTableForeignKeyConstraint[] InternalValue { get; }
 
 
 ### HybridTableForeignKeyConstraintOutputReference <a name="HybridTableForeignKeyConstraintOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableForeignKeyConstraintOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableForeignKeyConstraintOutputReference.Initializer"></a>
 
@@ -4079,6 +4095,8 @@ public IResolvable|HybridTableForeignKeyConstraint InternalValue { get; }
 
 ### HybridTableIndexList <a name="HybridTableIndexList" id="@cdktn/provider-snowflake.hybridTable.HybridTableIndexList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableIndexList.Initializer"></a>
 
 ```csharp
@@ -4238,6 +4256,8 @@ public IResolvable|HybridTableIndex[] InternalValue { get; }
 
 
 ### HybridTableIndexOutputReference <a name="HybridTableIndexOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableIndexOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableIndexOutputReference.Initializer"></a>
 
@@ -4579,6 +4599,8 @@ public IResolvable|HybridTableIndex InternalValue { get; }
 
 ### HybridTablePrimaryKeyConstraintOutputReference <a name="HybridTablePrimaryKeyConstraintOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTablePrimaryKeyConstraintOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTablePrimaryKeyConstraintOutputReference.Initializer"></a>
 
 ```csharp
@@ -4879,6 +4901,8 @@ public HybridTablePrimaryKeyConstraint InternalValue { get; }
 
 ### HybridTableShowKeysOutputList <a name="HybridTableShowKeysOutputList" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowKeysOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowKeysOutputList.Initializer"></a>
 
 ```csharp
@@ -5027,6 +5051,8 @@ public string Fqn { get; }
 
 
 ### HybridTableShowKeysOutputOutputReference <a name="HybridTableShowKeysOutputOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowKeysOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowKeysOutputOutputReference.Initializer"></a>
 
@@ -5372,6 +5398,8 @@ public HybridTableShowKeysOutput InternalValue { get; }
 
 ### HybridTableShowOutputList <a name="HybridTableShowOutputList" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowOutputList.Initializer"></a>
 
 ```csharp
@@ -5520,6 +5548,8 @@ public string Fqn { get; }
 
 
 ### HybridTableShowOutputOutputReference <a name="HybridTableShowOutputOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableShowOutputOutputReference.Initializer"></a>
 
@@ -5887,6 +5917,8 @@ public HybridTableShowOutput InternalValue { get; }
 
 ### HybridTableTimeoutsOutputReference <a name="HybridTableTimeoutsOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableTimeoutsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableTimeoutsOutputReference.Initializer"></a>
 
 ```csharp
@@ -6252,6 +6284,8 @@ public IResolvable|HybridTableTimeouts InternalValue { get; }
 
 ### HybridTableUniqueConstraintList <a name="HybridTableUniqueConstraintList" id="@cdktn/provider-snowflake.hybridTable.HybridTableUniqueConstraintList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableUniqueConstraintList.Initializer"></a>
 
 ```csharp
@@ -6411,6 +6445,8 @@ public IResolvable|HybridTableUniqueConstraint[] InternalValue { get; }
 
 
 ### HybridTableUniqueConstraintOutputReference <a name="HybridTableUniqueConstraintOutputReference" id="@cdktn/provider-snowflake.hybridTable.HybridTableUniqueConstraintOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.hybridTable.HybridTableUniqueConstraintOutputReference.Initializer"></a>
 

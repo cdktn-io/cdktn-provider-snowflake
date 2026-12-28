@@ -4,7 +4,9 @@
 
 ### DataSnowflakeAccounts <a name="DataSnowflakeAccounts" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts snowflake_accounts}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts | snowflake_accounts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccounts.Initializer"></a>
 
@@ -450,7 +452,7 @@ The construct id used in the generated config for the DataSnowflakeAccounts to i
 
 The id of the existing DataSnowflakeAccounts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2371,7 +2373,7 @@ const dataSnowflakeAccountsConfig: dataSnowflakeAccounts.DataSnowflakeAccountsCo
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id \| DataSnowflakeAccounts#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.like">like</a></code> | <code>string</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withHistory">withHistory</a></code> | <code>boolean \| cdktn.IResolvable</code> | Includes dropped accounts that have not yet been deleted. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsConfig.property.withParameters">withParameters</a></code> | <code>boolean \| cdktn.IResolvable</code> | (Default: `true`) Runs SHOW PARAMETERS IN ACCOUNT once, for the connected account, and saves the output on that account's row only. |
@@ -2456,7 +2458,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id DataSnowflakeAccounts#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#id | DataSnowflakeAccounts#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2473,7 +2475,7 @@ public readonly like: string;
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#like DataSnowflakeAccounts#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#like | DataSnowflakeAccounts#like}
 
 ---
 
@@ -2487,7 +2489,7 @@ public readonly withHistory: boolean | IResolvable;
 
 Includes dropped accounts that have not yet been deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_history DataSnowflakeAccounts#with_history}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_history | DataSnowflakeAccounts#with_history}
 
 ---
 
@@ -2503,13 +2505,15 @@ public readonly withParameters: boolean | IResolvable;
 
 Other listed accounts stay empty because Snowflake cannot show parameters for another organization account; the call is not repeated or skipped per row. By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_parameters DataSnowflakeAccounts#with_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/accounts#with_parameters | DataSnowflakeAccounts#with_parameters}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataSnowflakeAccountsAccountsList <a name="DataSnowflakeAccountsAccountsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsList.Initializer"></a>
 
@@ -2659,6 +2663,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsOutputReference <a name="DataSnowflakeAccountsAccountsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsOutputReference.Initializer"></a>
 
@@ -2949,6 +2955,8 @@ public readonly internalValue: DataSnowflakeAccountsAccounts;
 
 ### DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList <a name="DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryList.Initializer"></a>
 
 ```typescript
@@ -3097,6 +3105,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference <a name="DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAbortDetachedQueryOutputReference.Initializer"></a>
 
@@ -3420,6 +3430,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAbortDetac
 
 ### DataSnowflakeAccountsAccountsParametersActivePythonProfilerList <a name="DataSnowflakeAccountsAccountsParametersActivePythonProfilerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerList.Initializer"></a>
 
 ```typescript
@@ -3568,6 +3580,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference <a name="DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersActivePythonProfilerOutputReference.Initializer"></a>
 
@@ -3891,6 +3905,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersActivePyth
 
 ### DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList <a name="DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessList.Initializer"></a>
 
 ```typescript
@@ -4039,6 +4055,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowBindValuesAccessOutputReference.Initializer"></a>
 
@@ -4362,6 +4380,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAllowBindV
 
 ### DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList <a name="DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingList.Initializer"></a>
 
 ```typescript
@@ -4510,6 +4530,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowClientMfaCachingOutputReference.Initializer"></a>
 
@@ -4833,6 +4855,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAllowClien
 
 ### DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList <a name="DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesList.Initializer"></a>
 
 ```typescript
@@ -4981,6 +5005,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowedSpcsWorkloadTypesOutputReference.Initializer"></a>
 
@@ -5304,6 +5330,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAllowedSpc
 
 ### DataSnowflakeAccountsAccountsParametersAllowIdTokenList <a name="DataSnowflakeAccountsAccountsParametersAllowIdTokenList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenList.Initializer"></a>
 
 ```typescript
@@ -5452,6 +5480,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference <a name="DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAllowIdTokenOutputReference.Initializer"></a>
 
@@ -5775,6 +5805,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAllowIdTok
 
 ### DataSnowflakeAccountsAccountsParametersAutocommitList <a name="DataSnowflakeAccountsAccountsParametersAutocommitList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitList.Initializer"></a>
 
 ```typescript
@@ -5923,6 +5955,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersAutocommitOutputReference <a name="DataSnowflakeAccountsAccountsParametersAutocommitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersAutocommitOutputReference.Initializer"></a>
 
@@ -6246,6 +6280,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersAutocommit
 
 ### DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList <a name="DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixList.Initializer"></a>
 
 ```typescript
@@ -6394,6 +6430,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference <a name="DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBaseLocationPrefixOutputReference.Initializer"></a>
 
@@ -6717,6 +6755,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersBaseLocati
 
 ### DataSnowflakeAccountsAccountsParametersBinaryInputFormatList <a name="DataSnowflakeAccountsAccountsParametersBinaryInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatList.Initializer"></a>
 
 ```typescript
@@ -6865,6 +6905,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryInputFormatOutputReference.Initializer"></a>
 
@@ -7188,6 +7230,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersBinaryInpu
 
 ### DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -7336,6 +7380,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersBinaryOutputFormatOutputReference.Initializer"></a>
 
@@ -7659,6 +7705,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersBinaryOutp
 
 ### DataSnowflakeAccountsAccountsParametersCatalogList <a name="DataSnowflakeAccountsAccountsParametersCatalogList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogList.Initializer"></a>
 
 ```typescript
@@ -7807,6 +7855,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCatalogOutputReference <a name="DataSnowflakeAccountsAccountsParametersCatalogOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogOutputReference.Initializer"></a>
 
@@ -8130,6 +8180,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCatalog;
 
 ### DataSnowflakeAccountsAccountsParametersCatalogSyncList <a name="DataSnowflakeAccountsAccountsParametersCatalogSyncList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncList.Initializer"></a>
 
 ```typescript
@@ -8278,6 +8330,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference <a name="DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCatalogSyncOutputReference.Initializer"></a>
 
@@ -8601,6 +8655,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCatalogSyn
 
 ### DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList <a name="DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersList.Initializer"></a>
 
 ```typescript
@@ -8749,6 +8805,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEnableLogInfoStatementParametersOutputReference.Initializer"></a>
 
@@ -9072,6 +9130,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientEnab
 
 ### DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList <a name="DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeList.Initializer"></a>
 
 ```typescript
@@ -9220,6 +9280,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientEncryptionKeySizeOutputReference.Initializer"></a>
 
@@ -9543,6 +9605,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientEncr
 
 ### DataSnowflakeAccountsAccountsParametersClientMemoryLimitList <a name="DataSnowflakeAccountsAccountsParametersClientMemoryLimitList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitList.Initializer"></a>
 
 ```typescript
@@ -9691,6 +9755,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMemoryLimitOutputReference.Initializer"></a>
 
@@ -10014,6 +10080,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientMemo
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList <a name="DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxList.Initializer"></a>
 
 ```typescript
@@ -10162,6 +10230,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataRequestUseConnectionCtxOutputReference.Initializer"></a>
 
@@ -10485,6 +10555,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientMeta
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList <a name="DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseList.Initializer"></a>
 
 ```typescript
@@ -10633,6 +10705,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientMetadataUseSessionDatabaseOutputReference.Initializer"></a>
 
@@ -10956,6 +11030,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientMeta
 
 ### DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList <a name="DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsList.Initializer"></a>
 
 ```typescript
@@ -11104,6 +11180,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientPrefetchThreadsOutputReference.Initializer"></a>
 
@@ -11427,6 +11505,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientPref
 
 ### DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList <a name="DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeList.Initializer"></a>
 
 ```typescript
@@ -11575,6 +11655,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultChunkSizeOutputReference.Initializer"></a>
 
@@ -11898,6 +11980,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientResu
 
 ### DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList <a name="DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveList.Initializer"></a>
 
 ```typescript
@@ -12046,6 +12130,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientResultColumnCaseInsensitiveOutputReference.Initializer"></a>
 
@@ -12369,6 +12455,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientResu
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyList.Initializer"></a>
 
 ```typescript
@@ -12517,6 +12605,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference.Initializer"></a>
 
@@ -12840,6 +12930,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientSess
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveList.Initializer"></a>
 
 ```typescript
@@ -12988,6 +13080,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientSessionKeepAliveOutputReference.Initializer"></a>
 
@@ -13311,6 +13405,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientSess
 
 ### DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList <a name="DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingList.Initializer"></a>
 
 ```typescript
@@ -13459,6 +13555,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference <a name="DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersClientTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -13782,6 +13880,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersClientTime
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```typescript
@@ -13930,6 +14030,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeCliDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -14253,6 +14355,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCortexCode
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```typescript
@@ -14401,6 +14505,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeDesktopDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -14724,6 +14830,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCortexCode
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList <a name="DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserList.Initializer"></a>
 
 ```typescript
@@ -14872,6 +14980,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexCodeSnowsightDailyEstCreditLimitPerUserOutputReference.Initializer"></a>
 
@@ -15195,6 +15305,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCortexCode
 
 ### DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList <a name="DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionList.Initializer"></a>
 
 ```typescript
@@ -15343,6 +15455,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexEnabledCrossRegionOutputReference.Initializer"></a>
 
@@ -15666,6 +15780,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCortexEnab
 
 ### DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList <a name="DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructList.Initializer"></a>
 
 ```typescript
@@ -15814,6 +15930,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCortexModelsAllowlistStructOutputReference.Initializer"></a>
 
@@ -16137,6 +16255,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCortexMode
 
 ### DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList <a name="DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatList.Initializer"></a>
 
 ```typescript
@@ -16285,6 +16405,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersCsvTimestampFormatOutputReference.Initializer"></a>
 
@@ -16608,6 +16730,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersCsvTimesta
 
 ### DataSnowflakeAccountsAccountsParametersDataMetricScheduleList <a name="DataSnowflakeAccountsAccountsParametersDataMetricScheduleList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleList.Initializer"></a>
 
 ```typescript
@@ -16756,6 +16880,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference <a name="DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataMetricScheduleOutputReference.Initializer"></a>
 
@@ -17079,6 +17205,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDataMetric
 
 ### DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysList.Initializer"></a>
 
 ```typescript
@@ -17227,6 +17355,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDataRetentionTimeInDaysOutputReference.Initializer"></a>
 
@@ -17550,6 +17680,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDataRetent
 
 ### DataSnowflakeAccountsAccountsParametersDateInputFormatList <a name="DataSnowflakeAccountsAccountsParametersDateInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatList.Initializer"></a>
 
 ```typescript
@@ -17698,6 +17830,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateInputFormatOutputReference.Initializer"></a>
 
@@ -18021,6 +18155,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDateInputF
 
 ### DataSnowflakeAccountsAccountsParametersDateOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersDateOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -18169,6 +18305,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDateOutputFormatOutputReference.Initializer"></a>
 
@@ -18492,6 +18630,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDateOutput
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList <a name="DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionList.Initializer"></a>
 
 ```typescript
@@ -18640,6 +18780,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDbtVersionOutputReference.Initializer"></a>
 
@@ -18963,6 +19105,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultDbt
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList <a name="DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationList.Initializer"></a>
 
 ```typescript
@@ -19111,6 +19255,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultDdlCollationOutputReference.Initializer"></a>
 
@@ -19434,6 +19580,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultDdl
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuList.Initializer"></a>
 
 ```typescript
@@ -19582,6 +19730,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolCpuOutputReference.Initializer"></a>
 
@@ -19905,6 +20055,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultNot
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuList.Initializer"></a>
 
 ```typescript
@@ -20053,6 +20205,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNotebookComputePoolGpuOutputReference.Initializer"></a>
 
@@ -20376,6 +20530,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultNot
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList <a name="DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingList.Initializer"></a>
 
 ```typescript
@@ -20524,6 +20680,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultNullOrderingOutputReference.Initializer"></a>
 
@@ -20847,6 +21005,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultNul
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolList.Initializer"></a>
 
 ```typescript
@@ -20995,6 +21155,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitComputePoolOutputReference.Initializer"></a>
 
@@ -21318,6 +21480,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultStr
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseList.Initializer"></a>
 
 ```typescript
@@ -21466,6 +21630,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference <a name="DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDefaultStreamlitNotebookWarehouseOutputReference.Initializer"></a>
 
@@ -21789,6 +21955,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDefaultStr
 
 ### DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList <a name="DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonList.Initializer"></a>
 
 ```typescript
@@ -21937,6 +22105,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUiDownloadButtonOutputReference.Initializer"></a>
 
@@ -22260,6 +22430,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDisableUiD
 
 ### DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList <a name="DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsList.Initializer"></a>
 
 ```typescript
@@ -22408,6 +22580,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisableUserPrivilegeGrantsOutputReference.Initializer"></a>
 
@@ -22731,6 +22905,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDisableUse
 
 ### DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList <a name="DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesList.Initializer"></a>
 
 ```typescript
@@ -22879,6 +23055,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference <a name="DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersDisallowedSpcsWorkloadTypesOutputReference.Initializer"></a>
 
@@ -23202,6 +23380,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersDisallowed
 
 ### DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList <a name="DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogList.Initializer"></a>
 
 ```typescript
@@ -23350,6 +23530,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableAutomaticSensitiveDataClassificationLogOutputReference.Initializer"></a>
 
@@ -23673,6 +23855,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableAuto
 
 ### DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList <a name="DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingList.Initializer"></a>
 
 ```typescript
@@ -23821,6 +24005,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableBudgetEventLoggingOutputReference.Initializer"></a>
 
@@ -24144,6 +24330,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableBudg
 
 ### DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList <a name="DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputList.Initializer"></a>
 
 ```typescript
@@ -24292,6 +24480,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableConsoleOutputOutputReference.Initializer"></a>
 
@@ -24615,6 +24805,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableCons
 
 ### DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList <a name="DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystList.Initializer"></a>
 
 ```typescript
@@ -24763,6 +24955,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableCortexAnalystOutputReference.Initializer"></a>
 
@@ -25086,6 +25280,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableCort
 
 ### DataSnowflakeAccountsAccountsParametersEnableDataCompactionList <a name="DataSnowflakeAccountsAccountsParametersEnableDataCompactionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionList.Initializer"></a>
 
 ```typescript
@@ -25234,6 +25430,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableDataCompactionOutputReference.Initializer"></a>
 
@@ -25557,6 +25755,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableData
 
 ### DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList <a name="DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerList.Initializer"></a>
 
 ```typescript
@@ -25705,6 +25905,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableEgressCostOptimizerOutputReference.Initializer"></a>
 
@@ -26028,6 +26230,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableEgre
 
 ### DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList <a name="DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasList.Initializer"></a>
 
 ```typescript
@@ -26176,6 +26380,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableGetDdlUseDataTypeAliasOutputReference.Initializer"></a>
 
@@ -26499,6 +26705,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableGetD
 
 ### DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList <a name="DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadList.Initializer"></a>
 
 ```typescript
@@ -26647,6 +26855,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIcebergMergeOnReadOutputReference.Initializer"></a>
 
@@ -26970,6 +27180,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableIceb
 
 ### DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList <a name="DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginList.Initializer"></a>
 
 ```typescript
@@ -27118,6 +27330,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableIdentifierFirstLoginOutputReference.Initializer"></a>
 
@@ -27441,6 +27655,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableIden
 
 ### DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList <a name="DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkList.Initializer"></a>
 
 ```typescript
@@ -27589,6 +27805,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableInternalStagesPrivatelinkOutputReference.Initializer"></a>
 
@@ -27912,6 +28130,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableInte
 
 ### DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList <a name="DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbList.Initializer"></a>
 
 ```typescript
@@ -28060,6 +28280,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableNotebookCreationInPersonalDbOutputReference.Initializer"></a>
 
@@ -28383,6 +28605,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableNote
 
 ### DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList <a name="DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlList.Initializer"></a>
 
 ```typescript
@@ -28531,6 +28755,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePerAccountAppServicePrivatelinkUrlOutputReference.Initializer"></a>
 
@@ -28854,6 +29080,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnablePerA
 
 ### DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList <a name="DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseList.Initializer"></a>
 
 ```typescript
@@ -29002,6 +29230,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnablePersonalDatabaseOutputReference.Initializer"></a>
 
@@ -29325,6 +29555,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnablePers
 
 ### DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList <a name="DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementList.Initializer"></a>
 
 ```typescript
@@ -29473,6 +29705,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableSpcsBlockStorageSnowflakeFullEncryptionEnforcementOutputReference.Initializer"></a>
 
@@ -29796,6 +30030,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableSpcs
 
 ### DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList <a name="DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingList.Initializer"></a>
 
 ```typescript
@@ -29944,6 +30180,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTagPropagationEventLoggingOutputReference.Initializer"></a>
 
@@ -30267,6 +30505,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableTagP
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryList.Initializer"></a>
 
 ```typescript
@@ -30415,6 +30655,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForImageRepositoryOutputReference.Initializer"></a>
 
@@ -30738,6 +30980,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableTriS
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageList.Initializer"></a>
 
 ```typescript
@@ -30886,6 +31130,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableTriSecretAndRekeyOptOutForSpcsBlockStorageOutputReference.Initializer"></a>
 
@@ -31209,6 +31455,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableTriS
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList <a name="DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingList.Initializer"></a>
 
 ```typescript
@@ -31357,6 +31605,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnhandledExceptionsReportingOutputReference.Initializer"></a>
 
@@ -31680,6 +31930,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableUnha
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList <a name="DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationList.Initializer"></a>
 
 ```typescript
@@ -31828,6 +32080,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnloadPhysicalTypeOptimizationOutputReference.Initializer"></a>
 
@@ -32151,6 +32405,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableUnlo
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorList.Initializer"></a>
 
 ```typescript
@@ -32299,6 +32555,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedQuerySyntaxErrorOutputReference.Initializer"></a>
 
@@ -32622,6 +32880,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableUnre
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorList.Initializer"></a>
 
 ```typescript
@@ -32770,6 +33030,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnableUnredactedSecureObjectErrorOutputReference.Initializer"></a>
 
@@ -33093,6 +33355,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnableUnre
 
 ### DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList <a name="DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesList.Initializer"></a>
 
 ```typescript
@@ -33241,6 +33505,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference <a name="DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEnforceNetworkRulesForInternalStagesOutputReference.Initializer"></a>
 
@@ -33564,6 +33830,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEnforceNet
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeList.Initializer"></a>
 
 ```typescript
@@ -33712,6 +33980,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicMergeOutputReference.Initializer"></a>
 
@@ -34035,6 +34305,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersErrorOnNon
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateList.Initializer"></a>
 
 ```typescript
@@ -34183,6 +34455,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference <a name="DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersErrorOnNondeterministicUpdateOutputReference.Initializer"></a>
 
@@ -34506,6 +34780,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersErrorOnNon
 
 ### DataSnowflakeAccountsAccountsParametersEventTableList <a name="DataSnowflakeAccountsAccountsParametersEventTableList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableList.Initializer"></a>
 
 ```typescript
@@ -34654,6 +34930,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersEventTableOutputReference <a name="DataSnowflakeAccountsAccountsParametersEventTableOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersEventTableOutputReference.Initializer"></a>
 
@@ -34977,6 +35255,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersEventTable
 
 ### DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList <a name="DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructList.Initializer"></a>
 
 ```typescript
@@ -35125,6 +35405,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalOauthAddPrivilegedRolesToBlockedListStructOutputReference.Initializer"></a>
 
@@ -35448,6 +35730,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersExternalOa
 
 ### DataSnowflakeAccountsAccountsParametersExternalVolumeList <a name="DataSnowflakeAccountsAccountsParametersExternalVolumeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeList.Initializer"></a>
 
 ```typescript
@@ -35596,6 +35880,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference <a name="DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersExternalVolumeOutputReference.Initializer"></a>
 
@@ -35919,6 +36205,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersExternalVo
 
 ### DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -36067,6 +36355,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeographyOutputFormatOutputReference.Initializer"></a>
 
@@ -36390,6 +36680,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersGeographyO
 
 ### DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -36538,6 +36830,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersGeometryOutputFormatOutputReference.Initializer"></a>
 
@@ -36861,6 +37155,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersGeometryOu
 
 ### DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList <a name="DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutList.Initializer"></a>
 
 ```typescript
@@ -37009,6 +37305,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference <a name="DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersHybridTableLockTimeoutOutputReference.Initializer"></a>
 
@@ -37332,6 +37630,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersHybridTabl
 
 ### DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList <a name="DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultList.Initializer"></a>
 
 ```typescript
@@ -37480,6 +37780,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersIcebergVersionDefaultOutputReference.Initializer"></a>
 
@@ -37803,6 +38105,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersIcebergVer
 
 ### DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList <a name="DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbList.Initializer"></a>
 
 ```typescript
@@ -37951,6 +38255,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference <a name="DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersInitialReplicationSizeLimitInTbOutputReference.Initializer"></a>
 
@@ -38274,6 +38580,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersInitialRep
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```typescript
@@ -38422,6 +38730,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -38745,6 +39055,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersJdbcTreatD
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcList.Initializer"></a>
 
 ```typescript
@@ -38893,6 +39205,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcTreatTimestampNtzAsUtcOutputReference.Initializer"></a>
 
@@ -39216,6 +39530,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersJdbcTreatT
 
 ### DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList <a name="DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneList.Initializer"></a>
 
 ```typescript
@@ -39364,6 +39680,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference <a name="DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJdbcUseSessionTimezoneOutputReference.Initializer"></a>
 
@@ -39687,6 +40005,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersJdbcUseSes
 
 ### DataSnowflakeAccountsAccountsParametersJsonIndentList <a name="DataSnowflakeAccountsAccountsParametersJsonIndentList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentList.Initializer"></a>
 
 ```typescript
@@ -39835,6 +40155,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference <a name="DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsonIndentOutputReference.Initializer"></a>
 
@@ -40158,6 +40480,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersJsonIndent
 
 ### DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList <a name="DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintList.Initializer"></a>
 
 ```typescript
@@ -40306,6 +40630,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference <a name="DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersJsTreatIntegerAsBigintOutputReference.Initializer"></a>
 
@@ -40629,6 +40955,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersJsTreatInt
 
 ### DataSnowflakeAccountsAccountsParametersList <a name="DataSnowflakeAccountsAccountsParametersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersList.Initializer"></a>
 
 ```typescript
@@ -40778,6 +41106,8 @@ public readonly fqn: string;
 
 ### DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList <a name="DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleList.Initializer"></a>
 
 ```typescript
@@ -40926,6 +41256,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference <a name="DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersListingAutoFulfillmentReplicationRefreshScheduleOutputReference.Initializer"></a>
 
@@ -41249,6 +41581,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersListingAut
 
 ### DataSnowflakeAccountsAccountsParametersLockTimeoutList <a name="DataSnowflakeAccountsAccountsParametersLockTimeoutList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutList.Initializer"></a>
 
 ```typescript
@@ -41397,6 +41731,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference <a name="DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLockTimeoutOutputReference.Initializer"></a>
 
@@ -41720,6 +42056,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersLockTimeou
 
 ### DataSnowflakeAccountsAccountsParametersLogEventLevelList <a name="DataSnowflakeAccountsAccountsParametersLogEventLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelList.Initializer"></a>
 
 ```typescript
@@ -41868,6 +42206,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogEventLevelOutputReference.Initializer"></a>
 
@@ -42191,6 +42531,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersLogEventLe
 
 ### DataSnowflakeAccountsAccountsParametersLogLevelList <a name="DataSnowflakeAccountsAccountsParametersLogLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelList.Initializer"></a>
 
 ```typescript
@@ -42339,6 +42681,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersLogLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersLogLevelOutputReference.Initializer"></a>
 
@@ -42662,6 +43006,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersLogLevel;
 
 ### DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList <a name="DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelList.Initializer"></a>
 
 ```typescript
@@ -42810,6 +43156,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxConcurrencyLevelOutputReference.Initializer"></a>
 
@@ -43133,6 +43481,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersMaxConcurr
 
 ### DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysList.Initializer"></a>
 
 ```typescript
@@ -43281,6 +43631,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMaxDataExtensionTimeInDaysOutputReference.Initializer"></a>
 
@@ -43604,6 +43956,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersMaxDataExt
 
 ### DataSnowflakeAccountsAccountsParametersMetricLevelList <a name="DataSnowflakeAccountsAccountsParametersMetricLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelList.Initializer"></a>
 
 ```typescript
@@ -43752,6 +44106,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMetricLevelOutputReference.Initializer"></a>
 
@@ -44075,6 +44431,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersMetricLeve
 
 ### DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList <a name="DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysList.Initializer"></a>
 
 ```typescript
@@ -44223,6 +44581,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference <a name="DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMinDataRetentionTimeInDaysOutputReference.Initializer"></a>
 
@@ -44546,6 +44906,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersMinDataRet
 
 ### DataSnowflakeAccountsAccountsParametersMultiStatementCountList <a name="DataSnowflakeAccountsAccountsParametersMultiStatementCountList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountList.Initializer"></a>
 
 ```typescript
@@ -44694,6 +45056,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference <a name="DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersMultiStatementCountOutputReference.Initializer"></a>
 
@@ -45017,6 +45381,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersMultiState
 
 ### DataSnowflakeAccountsAccountsParametersNetworkPolicyList <a name="DataSnowflakeAccountsAccountsParametersNetworkPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyList.Initializer"></a>
 
 ```typescript
@@ -45165,6 +45531,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNetworkPolicyOutputReference.Initializer"></a>
 
@@ -45488,6 +45856,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersNetworkPol
 
 ### DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList <a name="DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultList.Initializer"></a>
 
 ```typescript
@@ -45636,6 +46006,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersNoorderSequenceAsDefaultOutputReference.Initializer"></a>
 
@@ -45959,6 +46331,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersNoorderSeq
 
 ### DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList <a name="DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructList.Initializer"></a>
 
 ```typescript
@@ -46107,6 +46481,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference <a name="DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOauthAddPrivilegedRolesToBlockedListStructOutputReference.Initializer"></a>
 
@@ -46430,6 +46806,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersOauthAddPr
 
 ### DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList <a name="DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```typescript
@@ -46578,6 +46956,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference <a name="DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -46900,6 +47280,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersOdbcTreatD
 
 
 ### DataSnowflakeAccountsAccountsParametersOutputReference <a name="DataSnowflakeAccountsAccountsParametersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersOutputReference.Initializer"></a>
 
@@ -48763,6 +49145,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParameters;
 
 ### DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList <a name="DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingList.Initializer"></a>
 
 ```typescript
@@ -48911,6 +49295,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference <a name="DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPeriodicDataRekeyingOutputReference.Initializer"></a>
 
@@ -49234,6 +49620,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPeriodicDa
 
 ### DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList <a name="DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedList.Initializer"></a>
 
 ```typescript
@@ -49382,6 +49770,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference <a name="DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPipeExecutionPausedOutputReference.Initializer"></a>
 
@@ -49705,6 +50095,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPipeExecut
 
 ### DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList <a name="DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlList.Initializer"></a>
 
 ```typescript
@@ -49853,6 +50245,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventLoadFromInlineUrlOutputReference.Initializer"></a>
 
@@ -50176,6 +50570,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPreventLoa
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlList.Initializer"></a>
 
 ```typescript
@@ -50324,6 +50720,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInlineUrlOutputReference.Initializer"></a>
 
@@ -50647,6 +51045,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPreventUnl
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesList.Initializer"></a>
 
 ```typescript
@@ -50795,6 +51195,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference <a name="DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPreventUnloadToInternalStagesOutputReference.Initializer"></a>
 
@@ -51118,6 +51520,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPreventUnl
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesList.Initializer"></a>
 
 ```typescript
@@ -51266,6 +51670,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerModulesOutputReference.Initializer"></a>
 
@@ -51589,6 +51995,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPythonProf
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageList.Initializer"></a>
 
 ```typescript
@@ -51737,6 +52145,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference <a name="DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersPythonProfilerTargetStageOutputReference.Initializer"></a>
 
@@ -52060,6 +52470,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersPythonProf
 
 ### DataSnowflakeAccountsAccountsParametersQueryTagList <a name="DataSnowflakeAccountsAccountsParametersQueryTagList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagList.Initializer"></a>
 
 ```typescript
@@ -52208,6 +52620,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersQueryTagOutputReference <a name="DataSnowflakeAccountsAccountsParametersQueryTagOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQueryTagOutputReference.Initializer"></a>
 
@@ -52531,6 +52945,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersQueryTag;
 
 ### DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList <a name="DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseList.Initializer"></a>
 
 ```typescript
@@ -52679,6 +53095,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference <a name="DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersQuotedIdentifiersIgnoreCaseOutputReference.Initializer"></a>
 
@@ -53002,6 +53420,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersQuotedIden
 
 ### DataSnowflakeAccountsAccountsParametersReadConsistencyModeList <a name="DataSnowflakeAccountsAccountsParametersReadConsistencyModeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeList.Initializer"></a>
 
 ```typescript
@@ -53150,6 +53570,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference <a name="DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReadConsistencyModeOutputReference.Initializer"></a>
 
@@ -53473,6 +53895,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersReadConsis
 
 ### DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList <a name="DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersList.Initializer"></a>
 
 ```typescript
@@ -53621,6 +54045,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference <a name="DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersReplaceInvalidCharactersOutputReference.Initializer"></a>
 
@@ -53944,6 +54370,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersReplaceInv
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationList.Initializer"></a>
 
 ```typescript
@@ -54092,6 +54520,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageCreationOutputReference.Initializer"></a>
 
@@ -54415,6 +54845,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersRequireSto
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationList.Initializer"></a>
 
 ```typescript
@@ -54563,6 +54995,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference <a name="DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRequireStorageIntegrationForStageOperationOutputReference.Initializer"></a>
 
@@ -54886,6 +55320,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersRequireSto
 
 ### DataSnowflakeAccountsAccountsParametersRowsPerResultsetList <a name="DataSnowflakeAccountsAccountsParametersRowsPerResultsetList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetList.Initializer"></a>
 
 ```typescript
@@ -55034,6 +55470,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference <a name="DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowsPerResultsetOutputReference.Initializer"></a>
 
@@ -55357,6 +55795,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersRowsPerRes
 
 ### DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList <a name="DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultList.Initializer"></a>
 
 ```typescript
@@ -55505,6 +55945,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference <a name="DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersRowTimestampDefaultOutputReference.Initializer"></a>
 
@@ -55828,6 +56270,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersRowTimesta
 
 ### DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList <a name="DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameList.Initializer"></a>
 
 ```typescript
@@ -55976,6 +56420,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference <a name="DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersS3StageVpceDnsNameOutputReference.Initializer"></a>
 
@@ -56299,6 +56745,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersS3StageVpc
 
 ### DataSnowflakeAccountsAccountsParametersSearchPathList <a name="DataSnowflakeAccountsAccountsParametersSearchPathList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathList.Initializer"></a>
 
 ```typescript
@@ -56447,6 +56895,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersSearchPathOutputReference <a name="DataSnowflakeAccountsAccountsParametersSearchPathOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSearchPathOutputReference.Initializer"></a>
 
@@ -56770,6 +57220,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersSearchPath
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeList.Initializer"></a>
 
 ```typescript
@@ -56918,6 +57370,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMaxStatementSizeOutputReference.Initializer"></a>
 
@@ -57241,6 +57695,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersServerless
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeList.Initializer"></a>
 
 ```typescript
@@ -57389,6 +57845,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServerlessTaskMinStatementSizeOutputReference.Initializer"></a>
 
@@ -57712,6 +58170,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersServerless
 
 ### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsList.Initializer"></a>
 
 ```typescript
@@ -57860,6 +58320,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference <a name="DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersServiceCallerTokenValiditySecsOutputReference.Initializer"></a>
 
@@ -58183,6 +58645,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersServiceCal
 
 ### DataSnowflakeAccountsAccountsParametersShareRestrictionsList <a name="DataSnowflakeAccountsAccountsParametersShareRestrictionsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsList.Initializer"></a>
 
 ```typescript
@@ -58331,6 +58795,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference <a name="DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersShareRestrictionsOutputReference.Initializer"></a>
 
@@ -58654,6 +59120,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersShareRestr
 
 ### DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList <a name="DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerList.Initializer"></a>
 
 ```typescript
@@ -58802,6 +59270,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference <a name="DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSimulatedDataSharingConsumerOutputReference.Initializer"></a>
 
@@ -59125,6 +59595,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersSimulatedD
 
 ### DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList <a name="DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextList.Initializer"></a>
 
 ```typescript
@@ -59273,6 +59745,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference <a name="DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSqlTraceQueryTextOutputReference.Initializer"></a>
 
@@ -59596,6 +60070,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersSqlTraceQu
 
 ### DataSnowflakeAccountsAccountsParametersSsoLoginPageList <a name="DataSnowflakeAccountsAccountsParametersSsoLoginPageList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageList.Initializer"></a>
 
 ```typescript
@@ -59744,6 +60220,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference <a name="DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSsoLoginPageOutputReference.Initializer"></a>
 
@@ -60067,6 +60545,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersSsoLoginPa
 
 ### DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList <a name="DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsList.Initializer"></a>
 
 ```typescript
@@ -60215,6 +60695,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementQueuedTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -60538,6 +61020,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersStatementQ
 
 ### DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList <a name="DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsList.Initializer"></a>
 
 ```typescript
@@ -60686,6 +61170,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStatementTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -61009,6 +61495,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersStatementT
 
 ### DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList <a name="DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyList.Initializer"></a>
 
 ```typescript
@@ -61157,6 +61645,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStorageSerializationPolicyOutputReference.Initializer"></a>
 
@@ -61480,6 +61970,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersStorageSer
 
 ### DataSnowflakeAccountsAccountsParametersStrictJsonOutputList <a name="DataSnowflakeAccountsAccountsParametersStrictJsonOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputList.Initializer"></a>
 
 ```typescript
@@ -61628,6 +62120,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference <a name="DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersStrictJsonOutputOutputReference.Initializer"></a>
 
@@ -61951,6 +62445,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersStrictJson
 
 ### DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList <a name="DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresList.Initializer"></a>
 
 ```typescript
@@ -62099,6 +62595,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference <a name="DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersSuspendTaskAfterNumFailuresOutputReference.Initializer"></a>
 
@@ -62422,6 +62920,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersSuspendTas
 
 ### DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList <a name="DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsList.Initializer"></a>
 
 ```typescript
@@ -62570,6 +63070,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference <a name="DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTaskAutoRetryAttemptsOutputReference.Initializer"></a>
 
@@ -62893,6 +63395,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTaskAutoRe
 
 ### DataSnowflakeAccountsAccountsParametersTimeInputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimeInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatList.Initializer"></a>
 
 ```typescript
@@ -63041,6 +63545,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeInputFormatOutputReference.Initializer"></a>
 
@@ -63364,6 +63870,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimeInputF
 
 ### DataSnowflakeAccountsAccountsParametersTimeOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimeOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -63512,6 +64020,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimeOutputFormatOutputReference.Initializer"></a>
 
@@ -63835,6 +64345,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimeOutput
 
 ### DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList <a name="DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HList.Initializer"></a>
 
 ```typescript
@@ -63983,6 +64495,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampDayIsAlways24HOutputReference.Initializer"></a>
 
@@ -64306,6 +64820,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampD
 
 ### DataSnowflakeAccountsAccountsParametersTimestampInputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatList.Initializer"></a>
 
 ```typescript
@@ -64454,6 +64970,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampInputFormatOutputReference.Initializer"></a>
 
@@ -64777,6 +65295,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampI
 
 ### DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -64925,6 +65445,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampLtzOutputFormatOutputReference.Initializer"></a>
 
@@ -65248,6 +65770,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampL
 
 ### DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -65396,6 +65920,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampNtzOutputFormatOutputReference.Initializer"></a>
 
@@ -65719,6 +66245,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampN
 
 ### DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -65867,6 +66395,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampOutputFormatOutputReference.Initializer"></a>
 
@@ -66190,6 +66720,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampO
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList <a name="DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingList.Initializer"></a>
 
 ```typescript
@@ -66338,6 +66870,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -66661,6 +67195,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampT
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList <a name="DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatList.Initializer"></a>
 
 ```typescript
@@ -66809,6 +67345,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimestampTzOutputFormatOutputReference.Initializer"></a>
 
@@ -67132,6 +67670,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimestampT
 
 ### DataSnowflakeAccountsAccountsParametersTimezoneList <a name="DataSnowflakeAccountsAccountsParametersTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneList.Initializer"></a>
 
 ```typescript
@@ -67280,6 +67820,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTimezoneOutputReference <a name="DataSnowflakeAccountsAccountsParametersTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTimezoneOutputReference.Initializer"></a>
 
@@ -67603,6 +68145,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTimezone;
 
 ### DataSnowflakeAccountsAccountsParametersTraceLevelList <a name="DataSnowflakeAccountsAccountsParametersTraceLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelList.Initializer"></a>
 
 ```typescript
@@ -67751,6 +68295,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTraceLevelOutputReference.Initializer"></a>
 
@@ -68074,6 +68620,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTraceLevel
 
 ### DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList <a name="DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorList.Initializer"></a>
 
 ```typescript
@@ -68222,6 +68770,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference <a name="DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionAbortOnErrorOutputReference.Initializer"></a>
 
@@ -68545,6 +69095,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTransactio
 
 ### DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList <a name="DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelList.Initializer"></a>
 
 ```typescript
@@ -68693,6 +69245,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference <a name="DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTransactionDefaultIsolationLevelOutputReference.Initializer"></a>
 
@@ -69016,6 +69570,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTransactio
 
 ### DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList <a name="DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartList.Initializer"></a>
 
 ```typescript
@@ -69164,6 +69720,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference <a name="DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersTwoDigitCenturyStartOutputReference.Initializer"></a>
 
@@ -69487,6 +70045,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersTwoDigitCe
 
 ### DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList <a name="DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionList.Initializer"></a>
 
 ```typescript
@@ -69635,6 +70195,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference <a name="DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUnsupportedDdlActionOutputReference.Initializer"></a>
 
@@ -69958,6 +70520,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUnsupporte
 
 ### DataSnowflakeAccountsAccountsParametersUseCachedResultList <a name="DataSnowflakeAccountsAccountsParametersUseCachedResultList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultList.Initializer"></a>
 
 ```typescript
@@ -70106,6 +70670,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference <a name="DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseCachedResultOutputReference.Initializer"></a>
 
@@ -70429,6 +70995,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUseCachedR
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList <a name="DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeList.Initializer"></a>
 
 ```typescript
@@ -70577,6 +71145,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskManagedInitialWarehouseSizeOutputReference.Initializer"></a>
 
@@ -70900,6 +71470,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUserTaskMa
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList <a name="DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsList.Initializer"></a>
 
 ```typescript
@@ -71048,6 +71620,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference.Initializer"></a>
 
@@ -71371,6 +71945,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUserTaskMi
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList <a name="DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsList.Initializer"></a>
 
 ```typescript
@@ -71519,6 +72095,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference <a name="DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUserTaskTimeoutMsOutputReference.Initializer"></a>
 
@@ -71842,6 +72420,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUserTaskTi
 
 ### DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList <a name="DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlList.Initializer"></a>
 
 ```typescript
@@ -71990,6 +72570,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference <a name="DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersUseWorkspacesForSqlOutputReference.Initializer"></a>
 
@@ -72313,6 +72895,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersUseWorkspa
 
 ### DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList <a name="DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyList.Initializer"></a>
 
 ```typescript
@@ -72461,6 +73045,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference <a name="DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekOfYearPolicyOutputReference.Initializer"></a>
 
@@ -72784,6 +73370,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersWeekOfYear
 
 ### DataSnowflakeAccountsAccountsParametersWeekStartList <a name="DataSnowflakeAccountsAccountsParametersWeekStartList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartList.Initializer"></a>
 
 ```typescript
@@ -72932,6 +73520,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsParametersWeekStartOutputReference <a name="DataSnowflakeAccountsAccountsParametersWeekStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsParametersWeekStartOutputReference.Initializer"></a>
 
@@ -73255,6 +73845,8 @@ public readonly internalValue: DataSnowflakeAccountsAccountsParametersWeekStart;
 
 ### DataSnowflakeAccountsAccountsShowOutputList <a name="DataSnowflakeAccountsAccountsShowOutputList" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputList.Initializer"></a>
 
 ```typescript
@@ -73403,6 +73995,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeAccountsAccountsShowOutputOutputReference <a name="DataSnowflakeAccountsAccountsShowOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeAccounts.DataSnowflakeAccountsAccountsShowOutputOutputReference.Initializer"></a>
 

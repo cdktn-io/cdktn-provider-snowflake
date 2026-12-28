@@ -4,7 +4,9 @@
 
 ### User <a name="User" id="@cdktn/provider-snowflake.user.User"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user snowflake_user}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user | snowflake_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.User.Initializer"></a>
 
@@ -166,7 +168,7 @@ User.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.geographyOutputFormat">geographyOutputFormat</a></code> | <code>java.lang.String</code> | Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.geometryOutputFormat">geometryOutputFormat</a></code> | <code>java.lang.String</code> | Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.hybridTableLockTimeout">hybridTableLockTimeout</a></code> | <code>java.lang.Number</code> | Number of seconds to wait while trying to acquire row-level locks on a hybrid table, before timing out and aborting the statement. |
-| <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id User#id}. |
+| <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id \| User#id}. |
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.jdbcTreatDecimalAsInt">jdbcTreatDecimalAsInt</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int). |
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.jdbcTreatTimestampNtzAsUtc">jdbcTreatTimestampNtzAsUtc</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc). |
 | <code><a href="#@cdktn/provider-snowflake.user.User.Initializer.parameter.jdbcUseSessionTimezone">jdbcUseSessionTimezone</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone). |
@@ -294,7 +296,7 @@ Name of the user.
 
 Note that if you do not supply login_name this will be used as login_name. Check the [docs](https://docs.snowflake.net/manuals/sql-reference/sql/create-user.html#required-parameters). Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#name User#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#name | User#name}
 
 ---
 
@@ -304,7 +306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the action that Snowflake performs for in-progress queries if connectivity is lost due to abrupt termination of a session (e.g. network outage, browser termination, service interruption). For more information, check [ABORT_DETACHED_QUERY docs](https://docs.snowflake.com/en/sql-reference/parameters#abort-detached-query).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#abort_detached_query User#abort_detached_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#abort_detached_query | User#abort_detached_query}
 
 ---
 
@@ -314,7 +316,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Sets the profiler to use for the session when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). Valid values are (case-insensitive): `LINE` | `MEMORY`. For more information, check [ACTIVE_PYTHON_PROFILER docs](https://docs.snowflake.com/en/sql-reference/parameters#active-python-profiler).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#active_python_profiler User#active_python_profiler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#active_python_profiler | User#active_python_profiler}
 
 ---
 
@@ -326,7 +328,7 @@ Specifies whether autocommit is enabled for the session.
 
 Autocommit determines whether a DML statement, when executed without an active transaction, is automatically committed after the statement successfully completes. For more information, see [Transactions](https://docs.snowflake.com/en/sql-reference/transactions). For more information, check [AUTOCOMMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#autocommit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#autocommit User#autocommit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#autocommit | User#autocommit}
 
 ---
 
@@ -338,7 +340,7 @@ The format of VARCHAR values passed as input to VARCHAR-to-BINARY conversion fun
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64` | `UTF8`. For more information, check [BINARY_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_input_format User#binary_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_input_format | User#binary_input_format}
 
 ---
 
@@ -350,7 +352,7 @@ The format for VARCHAR values returned as output by BINARY-to-VARCHAR conversion
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64`. For more information, check [BINARY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_output_format User#binary_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_output_format | User#binary_output_format}
 
 ---
 
@@ -360,7 +362,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Enables users to log the data values bound to [PreparedStatements](https://docs.snowflake.com/en/developer-guide/jdbc/jdbc-api.html#label-jdbc-api-preparedstatement). For more information, check [CLIENT_ENABLE_LOG_INFO_STATEMENT_PARAMETERS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-enable-log-info-statement-parameters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_enable_log_info_statement_parameters User#client_enable_log_info_statement_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_enable_log_info_statement_parameters | User#client_enable_log_info_statement_parameters}
 
 ---
 
@@ -372,7 +374,7 @@ Parameter that specifies the maximum amount of memory the JDBC driver or ODBC dr
 
 For more information, check [CLIENT_MEMORY_LIMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#client-memory-limit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_memory_limit User#client_memory_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_memory_limit | User#client_memory_limit}
 
 ---
 
@@ -384,7 +386,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly. For more information, check [CLIENT_METADATA_REQUEST_USE_CONNECTION_CTX docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-request-use-connection-ctx).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_request_use_connection_ctx User#client_metadata_request_use_connection_ctx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_request_use_connection_ctx | User#client_metadata_request_use_connection_ctx}
 
 ---
 
@@ -396,7 +398,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly ([more details on the usage](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database)). For more information, check [CLIENT_METADATA_USE_SESSION_DATABASE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_use_session_database User#client_metadata_use_session_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_use_session_database | User#client_metadata_use_session_database}
 
 ---
 
@@ -408,7 +410,7 @@ Parameter that specifies the number of threads used by the client to pre-fetch l
 
 The driver will attempt to honor the parameter value, but defines the minimum and maximum values (depending on your system’s resources) to improve performance. For more information, check [CLIENT_PREFETCH_THREADS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-prefetch-threads).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_prefetch_threads User#client_prefetch_threads}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_prefetch_threads | User#client_prefetch_threads}
 
 ---
 
@@ -420,7 +422,7 @@ Parameter that specifies the maximum size of each set (or chunk) of query result
 
 The JDBC driver downloads query results in chunks. For more information, check [CLIENT_RESULT_CHUNK_SIZE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-chunk-size).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_chunk_size User#client_result_chunk_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_chunk_size | User#client_result_chunk_size}
 
 ---
 
@@ -430,7 +432,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Parameter that indicates whether to match column name case-insensitively in ResultSet.get* methods in JDBC. For more information, check [CLIENT_RESULT_COLUMN_CASE_INSENSITIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-column-case-insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_column_case_insensitive User#client_result_column_case_insensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_column_case_insensitive | User#client_result_column_case_insensitive}
 
 ---
 
@@ -442,7 +444,7 @@ Parameter that indicates whether to force a user to log in again after a period 
 
 For more information, check [CLIENT_SESSION_KEEP_ALIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive User#client_session_keep_alive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive | User#client_session_keep_alive}
 
 ---
 
@@ -452,7 +454,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Number of seconds in-between client attempts to update the token for the session. For more information, check [CLIENT_SESSION_KEEP_ALIVE_HEARTBEAT_FREQUENCY docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive-heartbeat-frequency).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive_heartbeat_frequency User#client_session_keep_alive_heartbeat_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive_heartbeat_frequency | User#client_session_keep_alive_heartbeat_frequency}
 
 ---
 
@@ -462,7 +464,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the [TIMESTAMP_* variation](https://docs.snowflake.com/en/sql-reference/data-types-datetime.html#label-datatypes-timestamp-variations) to use when binding timestamp variables for JDBC or ODBC applications that use the bind API to load data. Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ`. For more information, check [CLIENT_TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#client-timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_timestamp_type_mapping User#client_timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_timestamp_type_mapping | User#client_timestamp_type_mapping}
 
 ---
 
@@ -472,7 +474,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#comment User#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#comment | User#comment}
 
 ---
 
@@ -484,7 +486,7 @@ Specifies the format for TIMESTAMP values in CSV files downloaded from Snowsight
 
 If this parameter is not set, [TIMESTAMP_LTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ltz-output-format) will be used for TIMESTAMP_LTZ values, [TIMESTAMP_TZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-tz-output-format) will be used for TIMESTAMP_TZ and [TIMESTAMP_NTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ntz-output-format) for TIMESTAMP_NTZ values. For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output) or [Download your query results](https://docs.snowflake.com/en/user-guide/ui-snowsight-query.html#label-snowsight-download-query-results). For more information, check [CSV_TIMESTAMP_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#csv-timestamp-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#csv_timestamp_format User#csv_timestamp_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#csv_timestamp_format | User#csv_timestamp_format}
 
 ---
 
@@ -496,7 +498,7 @@ Specifies the input format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_input_format User#date_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_input_format | User#date_input_format}
 
 ---
 
@@ -508,7 +510,7 @@ Specifies the display format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_output_format User#date_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_output_format | User#date_output_format}
 
 ---
 
@@ -520,7 +522,7 @@ Specifies the number of days after which the user status is set to `Expired` and
 
 This is useful for defining temporary users (i.e. users who should only have access to Snowflake for a limited time period). In general, you should not set this property for [account administrators](https://docs.snowflake.com/en/user-guide/security-access-control-considerations.html#label-accountadmin-users) (i.e. users with the `ACCOUNTADMIN` role) because Snowflake locks them out when they become `Expired`. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#days_to_expiry User#days_to_expiry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#days_to_expiry | User#days_to_expiry}
 
 ---
 
@@ -532,7 +534,7 @@ Specifies the namespace (database only or database and schema) that is active by
 
 Note that the CREATE USER operation does not verify that the namespace exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_namespace User#default_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_namespace | User#default_namespace}
 
 ---
 
@@ -544,7 +546,7 @@ Specifies the role that is active by default for the user’s session upon login
 
 Note that specifying a default role for a user does **not** grant the role to the user. The role must be granted explicitly to the user using the [GRANT ROLE](https://docs.snowflake.com/en/sql-reference/sql/grant-role) command. In addition, the CREATE USER operation does not verify that the role exists. For more information about this resource, see [docs](./account_role).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_role User#default_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_role | User#default_role}
 
 ---
 
@@ -556,7 +558,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Valid values are (case-insensitive): `DEFAULT` | `NONE` | `ALL`. More information can be found in [doc](https://docs.snowflake.com/en/sql-reference/sql/create-user#optional-object-properties-objectproperties).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_secondary_roles_option User#default_secondary_roles_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_secondary_roles_option | User#default_secondary_roles_option}
 
 ---
 
@@ -568,7 +570,7 @@ Specifies the virtual warehouse that is active by default for the user’s sessi
 
 Note that the CREATE USER operation does not verify that the warehouse exists. For more information about this resource, see [docs](./warehouse).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_warehouse User#default_warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_warehouse | User#default_warehouse}
 
 ---
 
@@ -580,7 +582,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disabled User#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disabled | User#disabled}
 
 ---
 
@@ -590,7 +592,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Allows enabling or disabling [multi-factor authentication](https://docs.snowflake.com/en/user-guide/security-mfa). Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disable_mfa User#disable_mfa}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disable_mfa | User#disable_mfa}
 
 ---
 
@@ -600,7 +602,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Name displayed for the user in the Snowflake web interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#display_name User#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#display_name | User#display_name}
 
 ---
 
@@ -610,7 +612,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Email address for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#email User#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#email | User#email}
 
 ---
 
@@ -622,7 +624,7 @@ Specifies whether the output returned by the GET_DDL function contains data type
 
 Data type synonyms are also called data type aliases. For more information, check [ENABLE_GET_DDL_USE_DATA_TYPE_ALIAS docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-get-ddl-use-data-type-alias).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_get_ddl_use_data_type_alias User#enable_get_ddl_use_data_type_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_get_ddl_use_data_type_alias | User#enable_get_ddl_use_data_type_alias}
 
 ---
 
@@ -632,7 +634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether to set the schema for unloaded Parquet files based on the logical column data types (i.e. the types in the unload SQL query or source table) or on the unloaded column values (i.e. the smallest data types and precision that support the values in the output columns of the unload SQL statement or source table). For more information, check [ENABLE_UNLOAD_PHYSICAL_TYPE_OPTIMIZATION docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unload-physical-type-optimization).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unload_physical_type_optimization User#enable_unload_physical_type_optimization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unload_physical_type_optimization | User#enable_unload_physical_type_optimization}
 
 ---
 
@@ -644,7 +646,7 @@ Controls whether query text is redacted if a SQL query fails due to a syntax or 
 
 If FALSE, the content of a failed query is redacted in the views, pages, and functions that provide a query history. Only users with a role that is granted or inherits the AUDIT privilege can set the ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR parameter. When using the ALTER USER command to set the parameter to TRUE for a particular user, modify the user that you want to see the query text, not the user who executed the query (if those are different users). For more information, check [ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unredacted-query-syntax-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unredacted_query_syntax_error User#enable_unredacted_query_syntax_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unredacted_query_syntax_error | User#enable_unredacted_query_syntax_error}
 
 ---
 
@@ -654,7 +656,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether to return an error when the [MERGE](https://docs.snowflake.com/en/sql-reference/sql/merge) command is used to update or delete a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_MERGE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-merge).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_merge User#error_on_nondeterministic_merge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_merge | User#error_on_nondeterministic_merge}
 
 ---
 
@@ -664,7 +666,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether to return an error when the [UPDATE](https://docs.snowflake.com/en/sql-reference/sql/update) command is used to update a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_UPDATE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-update).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_update User#error_on_nondeterministic_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_update | User#error_on_nondeterministic_update}
 
 ---
 
@@ -674,7 +676,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 First name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#first_name User#first_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#first_name | User#first_name}
 
 ---
 
@@ -684,7 +686,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geography_output_format User#geography_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geography_output_format | User#geography_output_format}
 
 ---
 
@@ -694,7 +696,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geometry_output_format User#geometry_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geometry_output_format | User#geometry_output_format}
 
 ---
 
@@ -706,7 +708,7 @@ Number of seconds to wait while trying to acquire row-level locks on a hybrid ta
 
 For more information, check [HYBRID_TABLE_LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#hybrid-table-lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#hybrid_table_lock_timeout User#hybrid_table_lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#hybrid_table_lock_timeout | User#hybrid_table_lock_timeout}
 
 ---
 
@@ -714,7 +716,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id User#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id | User#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -727,7 +729,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_decimal_as_int User#jdbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_decimal_as_int | User#jdbc_treat_decimal_as_int}
 
 ---
 
@@ -737,7 +739,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_timestamp_ntz_as_utc User#jdbc_treat_timestamp_ntz_as_utc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_timestamp_ntz_as_utc | User#jdbc_treat_timestamp_ntz_as_utc}
 
 ---
 
@@ -747,7 +749,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_use_session_timezone User#jdbc_use_session_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_use_session_timezone | User#jdbc_use_session_timezone}
 
 ---
 
@@ -759,7 +761,7 @@ Specifies the number of blank spaces to indent each new element in JSON output i
 
 Also specifies whether to insert newline characters after each element. For more information, check [JSON_INDENT docs](https://docs.snowflake.com/en/sql-reference/parameters#json-indent).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#json_indent User#json_indent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#json_indent | User#json_indent}
 
 ---
 
@@ -769,7 +771,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies how the Snowflake Node.js Driver processes numeric columns that have a scale of zero (0), for example INTEGER or NUMBER(p, 0). For more information, check [JS_TREAT_INTEGER_AS_BIGINT docs](https://docs.snowflake.com/en/sql-reference/parameters#js-treat-integer-as-bigint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#js_treat_integer_as_bigint User#js_treat_integer_as_bigint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#js_treat_integer_as_bigint | User#js_treat_integer_as_bigint}
 
 ---
 
@@ -779,7 +781,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Last name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#last_name User#last_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#last_name | User#last_name}
 
 ---
 
@@ -791,7 +793,7 @@ Number of seconds to wait while trying to lock a resource, before timing out and
 
 For more information, check [LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#lock_timeout User#lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#lock_timeout | User#lock_timeout}
 
 ---
 
@@ -803,7 +805,7 @@ Specifies the severity level of log events (rows with record type EVENT) that sh
 
 Log events at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_EVENT_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-event-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_event_level User#log_event_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_event_level | User#log_event_level}
 
 ---
 
@@ -815,7 +817,7 @@ The name users use to log in.
 
 If not supplied, snowflake will use name instead. Login names are always case-insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#login_name User#login_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#login_name | User#login_name}
 
 ---
 
@@ -827,7 +829,7 @@ Specifies the severity level of messages that should be ingested and made availa
 
 Messages at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_level User#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_level | User#log_level}
 
 ---
 
@@ -837,7 +839,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Middle name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#middle_name User#middle_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#middle_name | User#middle_name}
 
 ---
 
@@ -849,7 +851,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 This property can be used to allow a MFA-enrolled user to temporarily bypass MFA during login in the event that their MFA device is not available. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_bypass_mfa User#mins_to_bypass_mfa}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_bypass_mfa | User#mins_to_bypass_mfa}
 
 ---
 
@@ -861,7 +863,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 To protect against unauthorized user login, Snowflake places a temporary lock on a user after five consecutive unsuccessful login attempts. When creating a user, this property can be set to prevent them from logging in until the specified amount of time passes. To remove a lock immediately for a user, specify a value of 0 for this parameter. **Note** because this value changes continuously after setting it, the provider is currently NOT handling the external changes to it. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_unlock User#mins_to_unlock}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_unlock | User#mins_to_unlock}
 
 ---
 
@@ -871,7 +873,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Number of statements to execute when using the multi-statement capability. For more information, check [MULTI_STATEMENT_COUNT docs](https://docs.snowflake.com/en/sql-reference/parameters#multi-statement-count).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#multi_statement_count User#multi_statement_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#multi_statement_count | User#multi_statement_count}
 
 ---
 
@@ -883,7 +885,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#must_change_password User#must_change_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#must_change_password | User#must_change_password}
 
 ---
 
@@ -895,7 +897,7 @@ Specifies the network policy to enforce for your account.
 
 Network policies enable restricting access to your account based on users’ IP address. For more details, see [Controlling network traffic with network policies](https://docs.snowflake.com/en/user-guide/network-policies). For more information, check [NETWORK_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#network-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#network_policy User#network_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#network_policy | User#network_policy}
 
 ---
 
@@ -907,7 +909,7 @@ Specifies whether the ORDER or NOORDER property is set by default when you creat
 
 The ORDER and NOORDER properties determine whether or not the values are generated for the sequence or auto-incremented column in [increasing or decreasing order](https://docs.snowflake.com/en/user-guide/querying-sequences.html#label-querying-sequences-increasing-values). For more information, check [NOORDER_SEQUENCE_AS_DEFAULT docs](https://docs.snowflake.com/en/sql-reference/parameters#noorder-sequence-as-default).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#noorder_sequence_as_default User#noorder_sequence_as_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#noorder_sequence_as_default | User#noorder_sequence_as_default}
 
 ---
 
@@ -917,7 +919,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies how ODBC processes columns that have a scale of zero (0). For more information, check [ODBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#odbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#odbc_treat_decimal_as_int User#odbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#odbc_treat_decimal_as_int | User#odbc_treat_decimal_as_int}
 
 ---
 
@@ -929,7 +931,7 @@ Password for the user.
 
 **WARNING:** this will put the password in the terraform state file. Use carefully. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#password User#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#password | User#password}
 
 ---
 
@@ -939,7 +941,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether to prevent data unload operations to internal (Snowflake) stages using [COPY INTO location](https://docs.snowflake.com/en/sql-reference/sql/copy-into-location) statements. For more information, check [PREVENT_UNLOAD_TO_INTERNAL_STAGES docs](https://docs.snowflake.com/en/sql-reference/parameters#prevent-unload-to-internal-stages).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#prevent_unload_to_internal_stages User#prevent_unload_to_internal_stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#prevent_unload_to_internal_stages | User#prevent_unload_to_internal_stages}
 
 ---
 
@@ -949,7 +951,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the list of Python modules to include in a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_MODULES docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-modules).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_modules User#python_profiler_modules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_modules | User#python_profiler_modules}
 
 ---
 
@@ -959,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the fully-qualified name of the stage in which to save a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_TARGET_STAGE docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-target-stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_target_stage User#python_profiler_target_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_target_stage | User#python_profiler_target_stage}
 
 ---
 
@@ -971,7 +973,7 @@ Optional string that can be used to tag queries and other SQL statements execute
 
 The tags are displayed in the output of the [QUERY_HISTORY, QUERY_HISTORY_BY_*](https://docs.snowflake.com/en/sql-reference/functions/query_history) functions. For more information, check [QUERY_TAG docs](https://docs.snowflake.com/en/sql-reference/parameters#query-tag).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#query_tag User#query_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#query_tag | User#query_tag}
 
 ---
 
@@ -981,7 +983,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 If true, the case of quoted identifiers is ignored. For more information, check [QUOTED_IDENTIFIERS_IGNORE_CASE docs](https://docs.snowflake.com/en/sql-reference/parameters#quoted-identifiers-ignore-case).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#quoted_identifiers_ignore_case User#quoted_identifiers_ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#quoted_identifiers_ignore_case | User#quoted_identifiers_ignore_case}
 
 ---
 
@@ -993,7 +995,7 @@ Specifies the maximum number of rows returned in a result set.
 
 A value of 0 specifies no maximum. For more information, check [ROWS_PER_RESULTSET docs](https://docs.snowflake.com/en/sql-reference/parameters#rows-per-resultset).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rows_per_resultset User#rows_per_resultset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rows_per_resultset | User#rows_per_resultset}
 
 ---
 
@@ -1003,7 +1005,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the user’s RSA public key; used for key-pair authentication. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key User#rsa_public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key | User#rsa_public_key}
 
 ---
 
@@ -1015,7 +1017,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2 User#rsa_public_key_2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2 | User#rsa_public_key_2}
 
 ---
 
@@ -1027,7 +1029,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_2_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_2_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo User#rsa_public_key_2_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo | User#rsa_public_key_2_wo}
 
 ---
 
@@ -1039,7 +1041,7 @@ Version counter for `rsa_public_key_2_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_2_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo_version User#rsa_public_key_2_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo_version | User#rsa_public_key_2_wo_version}
 
 ---
 
@@ -1051,7 +1053,7 @@ Specifies the user’s RSA public key;
 
 used for key-pair authentication. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo User#rsa_public_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo | User#rsa_public_key_wo}
 
 ---
 
@@ -1063,7 +1065,7 @@ Version counter for `rsa_public_key_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo_version User#rsa_public_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo_version | User#rsa_public_key_wo_version}
 
 ---
 
@@ -1075,7 +1077,7 @@ Specifies the DNS name of an Amazon S3 interface endpoint.
 
 Requests sent to the internal stage of an account via [AWS PrivateLink for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/privatelink-interface-endpoints.html) use this endpoint to connect. For more information, see [Accessing Internal stages with dedicated interface endpoints](https://docs.snowflake.com/en/user-guide/private-internal-stages-aws.html#label-aws-privatelink-internal-stage-network-isolation). For more information, check [S3_STAGE_VPCE_DNS_NAME docs](https://docs.snowflake.com/en/sql-reference/parameters#s3-stage-vpce-dns-name).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#s3_stage_vpce_dns_name User#s3_stage_vpce_dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#s3_stage_vpce_dns_name | User#s3_stage_vpce_dns_name}
 
 ---
 
@@ -1087,7 +1089,7 @@ Specifies the path to search to resolve unqualified object names in queries.
 
 For more information, see [Name resolution in queries](https://docs.snowflake.com/en/sql-reference/name-resolution.html#label-object-name-resolution-search-path). Comma-separated list of identifiers. An identifier can be a fully or partially qualified schema name. For more information, check [SEARCH_PATH docs](https://docs.snowflake.com/en/sql-reference/parameters#search-path).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#search_path User#search_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#search_path | User#search_path}
 
 ---
 
@@ -1099,7 +1101,7 @@ Specifies the name of a consumer account to simulate for testing/validating shar
 
 When this parameter is set in a session, shared views return rows as if executed in the specified consumer account rather than the provider account. For more information, check [SIMULATED_DATA_SHARING_CONSUMER docs](https://docs.snowflake.com/en/sql-reference/parameters#simulated-data-sharing-consumer).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#simulated_data_sharing_consumer User#simulated_data_sharing_consumer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#simulated_data_sharing_consumer | User#simulated_data_sharing_consumer}
 
 ---
 
@@ -1109,7 +1111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Amount of time, in seconds, a SQL statement (query, DDL, DML, etc.) remains queued for a warehouse before it is canceled by the system. This parameter can be used in conjunction with the [MAX_CONCURRENCY_LEVEL](https://docs.snowflake.com/en/sql-reference/parameters#label-max-concurrency-level) parameter to ensure a warehouse is never backlogged. For more information, check [STATEMENT_QUEUED_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-queued-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_queued_timeout_in_seconds User#statement_queued_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_queued_timeout_in_seconds | User#statement_queued_timeout_in_seconds}
 
 ---
 
@@ -1119,7 +1121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Amount of time, in seconds, after which a running SQL statement (query, DDL, DML, etc.) is canceled by the system. For more information, check [STATEMENT_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_timeout_in_seconds User#statement_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_timeout_in_seconds | User#statement_timeout_in_seconds}
 
 ---
 
@@ -1129,7 +1131,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 This parameter specifies whether JSON output in a session is compatible with the general standard (as described by [http://json.org](http://json.org)). By design, Snowflake allows JSON input that contains non-standard values; however, these non-standard values might result in Snowflake outputting JSON that is incompatible with other platforms and languages. This parameter, when enabled, ensures that Snowflake outputs valid/compatible JSON. For more information, check [STRICT_JSON_OUTPUT docs](https://docs.snowflake.com/en/sql-reference/parameters#strict-json-output).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#strict_json_output User#strict_json_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#strict_json_output | User#strict_json_output}
 
 ---
 
@@ -1141,7 +1143,7 @@ Specifies the input format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported time format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of times stored in the system during the session). For more information, check [TIME_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_input_format User#time_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_input_format | User#time_input_format}
 
 ---
 
@@ -1153,7 +1155,7 @@ Specifies the display format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIME_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_output_format User#time_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_output_format | User#time_output_format}
 
 ---
 
@@ -1163,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timeouts User#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timeouts | User#timeouts}
 
 ---
 
@@ -1173,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies whether the [DATEADD](https://docs.snowflake.com/en/sql-reference/functions/dateadd) function (and its aliases) always consider a day to be exactly 24 hours for expressions that span multiple days. For more information, check [TIMESTAMP_DAY_IS_ALWAYS_24H docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-day-is-always-24h).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_day_is_always_24h User#timestamp_day_is_always_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_day_is_always_24h | User#timestamp_day_is_always_24h}
 
 ---
 
@@ -1185,7 +1187,7 @@ Specifies the input format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported timestamp format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of timestamps stored in the system during the session). For more information, check [TIMESTAMP_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_input_format User#timestamp_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_input_format | User#timestamp_input_format}
 
 ---
 
@@ -1197,7 +1199,7 @@ Specifies the display format for the TIMESTAMP_LTZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_LTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ltz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ltz_output_format User#timestamp_ltz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ltz_output_format | User#timestamp_ltz_output_format}
 
 ---
 
@@ -1207,7 +1209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the display format for the TIMESTAMP_NTZ data type. For more information, check [TIMESTAMP_NTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ntz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ntz_output_format User#timestamp_ntz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ntz_output_format | User#timestamp_ntz_output_format}
 
 ---
 
@@ -1219,7 +1221,7 @@ Specifies the display format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_output_format User#timestamp_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_output_format | User#timestamp_output_format}
 
 ---
 
@@ -1231,7 +1233,7 @@ Specifies the TIMESTAMP_* variation that the TIMESTAMP data type alias maps to.
 
 Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ` | `TIMESTAMP_TZ`. For more information, check [TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_type_mapping User#timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_type_mapping | User#timestamp_type_mapping}
 
 ---
 
@@ -1243,7 +1245,7 @@ Specifies the display format for the TIMESTAMP_TZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_TZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-tz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_tz_output_format User#timestamp_tz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_tz_output_format | User#timestamp_tz_output_format}
 
 ---
 
@@ -1255,7 +1257,7 @@ Specifies the time zone for the session.
 
 You can specify a [time zone name](https://data.iana.org/time-zones/tzdb-2021a/zone1970.tab) or a [link name](https://data.iana.org/time-zones/tzdb-2021a/backward) from release 2021a of the [IANA Time Zone Database](https://www.iana.org/time-zones) (e.g. America/Los_Angeles, Europe/London, UTC, Etc/GMT, etc.). For more information, check [TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timezone User#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timezone | User#timezone}
 
 ---
 
@@ -1267,7 +1269,7 @@ Controls how trace events are ingested into the event table.
 
 Valid values are (case-insensitive): `ALWAYS` | `ON_EVENT` | `PROPAGATE` | `OFF`. For more information, check [TRACE_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#trace-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#trace_level User#trace_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#trace_level | User#trace_level}
 
 ---
 
@@ -1279,7 +1281,7 @@ Specifies the action to perform when a statement issued within a non-autocommit 
 
 For more information, check [TRANSACTION_ABORT_ON_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-abort-on-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_abort_on_error User#transaction_abort_on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_abort_on_error | User#transaction_abort_on_error}
 
 ---
 
@@ -1291,7 +1293,7 @@ Specifies the isolation level for transactions in the user session.
 
 Valid values are (case-insensitive): `READ COMMITTED`. For more information, check [TRANSACTION_DEFAULT_ISOLATION_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-default-isolation-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_default_isolation_level User#transaction_default_isolation_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_default_isolation_level | User#transaction_default_isolation_level}
 
 ---
 
@@ -1301,7 +1303,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the “century start” year for 2-digit years (i.e. the earliest year such dates can represent). This parameter prevents ambiguous dates when importing or converting data with the `YY` date format component (i.e. years represented as 2 digits). For more information, check [TWO_DIGIT_CENTURY_START docs](https://docs.snowflake.com/en/sql-reference/parameters#two-digit-century-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#two_digit_century_start User#two_digit_century_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#two_digit_century_start | User#two_digit_century_start}
 
 ---
 
@@ -1311,7 +1313,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Determines if an unsupported (i.e. non-default) value specified for a constraint property returns an error. Valid values are (case-insensitive): `IGNORE` | `FAIL`. For more information, check [UNSUPPORTED_DDL_ACTION docs](https://docs.snowflake.com/en/sql-reference/parameters#unsupported-ddl-action).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#unsupported_ddl_action User#unsupported_ddl_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#unsupported_ddl_action | User#unsupported_ddl_action}
 
 ---
 
@@ -1323,7 +1325,7 @@ Specifies whether to reuse persisted query results, if available, when a matchin
 
 For more information, check [USE_CACHED_RESULT docs](https://docs.snowflake.com/en/sql-reference/parameters#use-cached-result).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#use_cached_result User#use_cached_result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#use_cached_result | User#use_cached_result}
 
 ---
 
@@ -1335,7 +1337,7 @@ Specifies how the weeks in a given year are computed.
 
 `0`: The semantics used are equivalent to the ISO semantics, in which a week belongs to a given year if at least 4 days of that week are in that year. `1`: January 1 is included in the first week of the year and December 31 is included in the last week of the year. For more information, check [WEEK_OF_YEAR_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#week-of-year-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_of_year_policy User#week_of_year_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_of_year_policy | User#week_of_year_policy}
 
 ---
 
@@ -1347,7 +1349,7 @@ Specifies the first day of the week (used by week-related date functions).
 
 `0`: Legacy Snowflake behavior is used (i.e. ISO-like semantics). `1` (Monday) to `7` (Sunday): All the week-related functions use weeks that start on the specified day of the week. For more information, check [WEEK_START docs](https://docs.snowflake.com/en/sql-reference/parameters#week-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_start User#week_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_start | User#week_start}
 
 ---
 
@@ -2502,7 +2504,7 @@ The construct id used in the generated config for the User to import.
 
 The id of the existing User that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -4997,7 +4999,7 @@ UserConfig.builder()
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.geographyOutputFormat">geographyOutputFormat</a></code> | <code>java.lang.String</code> | Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.geometryOutputFormat">geometryOutputFormat</a></code> | <code>java.lang.String</code> | Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.hybridTableLockTimeout">hybridTableLockTimeout</a></code> | <code>java.lang.Number</code> | Number of seconds to wait while trying to acquire row-level locks on a hybrid table, before timing out and aborting the statement. |
-| <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id User#id}. |
+| <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id \| User#id}. |
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.jdbcTreatDecimalAsInt">jdbcTreatDecimalAsInt</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int). |
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.jdbcTreatTimestampNtzAsUtc">jdbcTreatTimestampNtzAsUtc</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc). |
 | <code><a href="#@cdktn/provider-snowflake.user.UserConfig.property.jdbcUseSessionTimezone">jdbcUseSessionTimezone</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone). |
@@ -5139,7 +5141,7 @@ Name of the user.
 
 Note that if you do not supply login_name this will be used as login_name. Check the [docs](https://docs.snowflake.net/manuals/sql-reference/sql/create-user.html#required-parameters). Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#name User#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#name | User#name}
 
 ---
 
@@ -5153,7 +5155,7 @@ public java.lang.Boolean|IResolvable getAbortDetachedQuery();
 
 Specifies the action that Snowflake performs for in-progress queries if connectivity is lost due to abrupt termination of a session (e.g. network outage, browser termination, service interruption). For more information, check [ABORT_DETACHED_QUERY docs](https://docs.snowflake.com/en/sql-reference/parameters#abort-detached-query).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#abort_detached_query User#abort_detached_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#abort_detached_query | User#abort_detached_query}
 
 ---
 
@@ -5167,7 +5169,7 @@ public java.lang.String getActivePythonProfiler();
 
 Sets the profiler to use for the session when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). Valid values are (case-insensitive): `LINE` | `MEMORY`. For more information, check [ACTIVE_PYTHON_PROFILER docs](https://docs.snowflake.com/en/sql-reference/parameters#active-python-profiler).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#active_python_profiler User#active_python_profiler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#active_python_profiler | User#active_python_profiler}
 
 ---
 
@@ -5183,7 +5185,7 @@ Specifies whether autocommit is enabled for the session.
 
 Autocommit determines whether a DML statement, when executed without an active transaction, is automatically committed after the statement successfully completes. For more information, see [Transactions](https://docs.snowflake.com/en/sql-reference/transactions). For more information, check [AUTOCOMMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#autocommit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#autocommit User#autocommit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#autocommit | User#autocommit}
 
 ---
 
@@ -5199,7 +5201,7 @@ The format of VARCHAR values passed as input to VARCHAR-to-BINARY conversion fun
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64` | `UTF8`. For more information, check [BINARY_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_input_format User#binary_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_input_format | User#binary_input_format}
 
 ---
 
@@ -5215,7 +5217,7 @@ The format for VARCHAR values returned as output by BINARY-to-VARCHAR conversion
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64`. For more information, check [BINARY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_output_format User#binary_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#binary_output_format | User#binary_output_format}
 
 ---
 
@@ -5229,7 +5231,7 @@ public java.lang.Boolean|IResolvable getClientEnableLogInfoStatementParameters()
 
 Enables users to log the data values bound to [PreparedStatements](https://docs.snowflake.com/en/developer-guide/jdbc/jdbc-api.html#label-jdbc-api-preparedstatement). For more information, check [CLIENT_ENABLE_LOG_INFO_STATEMENT_PARAMETERS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-enable-log-info-statement-parameters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_enable_log_info_statement_parameters User#client_enable_log_info_statement_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_enable_log_info_statement_parameters | User#client_enable_log_info_statement_parameters}
 
 ---
 
@@ -5245,7 +5247,7 @@ Parameter that specifies the maximum amount of memory the JDBC driver or ODBC dr
 
 For more information, check [CLIENT_MEMORY_LIMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#client-memory-limit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_memory_limit User#client_memory_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_memory_limit | User#client_memory_limit}
 
 ---
 
@@ -5261,7 +5263,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly. For more information, check [CLIENT_METADATA_REQUEST_USE_CONNECTION_CTX docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-request-use-connection-ctx).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_request_use_connection_ctx User#client_metadata_request_use_connection_ctx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_request_use_connection_ctx | User#client_metadata_request_use_connection_ctx}
 
 ---
 
@@ -5277,7 +5279,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly ([more details on the usage](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database)). For more information, check [CLIENT_METADATA_USE_SESSION_DATABASE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_use_session_database User#client_metadata_use_session_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_metadata_use_session_database | User#client_metadata_use_session_database}
 
 ---
 
@@ -5293,7 +5295,7 @@ Parameter that specifies the number of threads used by the client to pre-fetch l
 
 The driver will attempt to honor the parameter value, but defines the minimum and maximum values (depending on your system’s resources) to improve performance. For more information, check [CLIENT_PREFETCH_THREADS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-prefetch-threads).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_prefetch_threads User#client_prefetch_threads}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_prefetch_threads | User#client_prefetch_threads}
 
 ---
 
@@ -5309,7 +5311,7 @@ Parameter that specifies the maximum size of each set (or chunk) of query result
 
 The JDBC driver downloads query results in chunks. For more information, check [CLIENT_RESULT_CHUNK_SIZE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-chunk-size).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_chunk_size User#client_result_chunk_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_chunk_size | User#client_result_chunk_size}
 
 ---
 
@@ -5323,7 +5325,7 @@ public java.lang.Boolean|IResolvable getClientResultColumnCaseInsensitive();
 
 Parameter that indicates whether to match column name case-insensitively in ResultSet.get* methods in JDBC. For more information, check [CLIENT_RESULT_COLUMN_CASE_INSENSITIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-column-case-insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_column_case_insensitive User#client_result_column_case_insensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_result_column_case_insensitive | User#client_result_column_case_insensitive}
 
 ---
 
@@ -5339,7 +5341,7 @@ Parameter that indicates whether to force a user to log in again after a period 
 
 For more information, check [CLIENT_SESSION_KEEP_ALIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive User#client_session_keep_alive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive | User#client_session_keep_alive}
 
 ---
 
@@ -5353,7 +5355,7 @@ public java.lang.Number getClientSessionKeepAliveHeartbeatFrequency();
 
 Number of seconds in-between client attempts to update the token for the session. For more information, check [CLIENT_SESSION_KEEP_ALIVE_HEARTBEAT_FREQUENCY docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive-heartbeat-frequency).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive_heartbeat_frequency User#client_session_keep_alive_heartbeat_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_session_keep_alive_heartbeat_frequency | User#client_session_keep_alive_heartbeat_frequency}
 
 ---
 
@@ -5367,7 +5369,7 @@ public java.lang.String getClientTimestampTypeMapping();
 
 Specifies the [TIMESTAMP_* variation](https://docs.snowflake.com/en/sql-reference/data-types-datetime.html#label-datatypes-timestamp-variations) to use when binding timestamp variables for JDBC or ODBC applications that use the bind API to load data. Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ`. For more information, check [CLIENT_TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#client-timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_timestamp_type_mapping User#client_timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#client_timestamp_type_mapping | User#client_timestamp_type_mapping}
 
 ---
 
@@ -5381,7 +5383,7 @@ public java.lang.String getComment();
 
 Specifies a comment for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#comment User#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#comment | User#comment}
 
 ---
 
@@ -5397,7 +5399,7 @@ Specifies the format for TIMESTAMP values in CSV files downloaded from Snowsight
 
 If this parameter is not set, [TIMESTAMP_LTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ltz-output-format) will be used for TIMESTAMP_LTZ values, [TIMESTAMP_TZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-tz-output-format) will be used for TIMESTAMP_TZ and [TIMESTAMP_NTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ntz-output-format) for TIMESTAMP_NTZ values. For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output) or [Download your query results](https://docs.snowflake.com/en/user-guide/ui-snowsight-query.html#label-snowsight-download-query-results). For more information, check [CSV_TIMESTAMP_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#csv-timestamp-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#csv_timestamp_format User#csv_timestamp_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#csv_timestamp_format | User#csv_timestamp_format}
 
 ---
 
@@ -5413,7 +5415,7 @@ Specifies the input format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_input_format User#date_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_input_format | User#date_input_format}
 
 ---
 
@@ -5429,7 +5431,7 @@ Specifies the display format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_output_format User#date_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#date_output_format | User#date_output_format}
 
 ---
 
@@ -5445,7 +5447,7 @@ Specifies the number of days after which the user status is set to `Expired` and
 
 This is useful for defining temporary users (i.e. users who should only have access to Snowflake for a limited time period). In general, you should not set this property for [account administrators](https://docs.snowflake.com/en/user-guide/security-access-control-considerations.html#label-accountadmin-users) (i.e. users with the `ACCOUNTADMIN` role) because Snowflake locks them out when they become `Expired`. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#days_to_expiry User#days_to_expiry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#days_to_expiry | User#days_to_expiry}
 
 ---
 
@@ -5461,7 +5463,7 @@ Specifies the namespace (database only or database and schema) that is active by
 
 Note that the CREATE USER operation does not verify that the namespace exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_namespace User#default_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_namespace | User#default_namespace}
 
 ---
 
@@ -5477,7 +5479,7 @@ Specifies the role that is active by default for the user’s session upon login
 
 Note that specifying a default role for a user does **not** grant the role to the user. The role must be granted explicitly to the user using the [GRANT ROLE](https://docs.snowflake.com/en/sql-reference/sql/grant-role) command. In addition, the CREATE USER operation does not verify that the role exists. For more information about this resource, see [docs](./account_role).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_role User#default_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_role | User#default_role}
 
 ---
 
@@ -5493,7 +5495,7 @@ public java.lang.String getDefaultSecondaryRolesOption();
 
 Valid values are (case-insensitive): `DEFAULT` | `NONE` | `ALL`. More information can be found in [doc](https://docs.snowflake.com/en/sql-reference/sql/create-user#optional-object-properties-objectproperties).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_secondary_roles_option User#default_secondary_roles_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_secondary_roles_option | User#default_secondary_roles_option}
 
 ---
 
@@ -5509,7 +5511,7 @@ Specifies the virtual warehouse that is active by default for the user’s sessi
 
 Note that the CREATE USER operation does not verify that the warehouse exists. For more information about this resource, see [docs](./warehouse).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_warehouse User#default_warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#default_warehouse | User#default_warehouse}
 
 ---
 
@@ -5525,7 +5527,7 @@ public java.lang.String getDisabled();
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disabled User#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disabled | User#disabled}
 
 ---
 
@@ -5539,7 +5541,7 @@ public java.lang.String getDisableMfa();
 
 (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Allows enabling or disabling [multi-factor authentication](https://docs.snowflake.com/en/user-guide/security-mfa). Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disable_mfa User#disable_mfa}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#disable_mfa | User#disable_mfa}
 
 ---
 
@@ -5553,7 +5555,7 @@ public java.lang.String getDisplayName();
 
 Name displayed for the user in the Snowflake web interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#display_name User#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#display_name | User#display_name}
 
 ---
 
@@ -5567,7 +5569,7 @@ public java.lang.String getEmail();
 
 Email address for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#email User#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#email | User#email}
 
 ---
 
@@ -5583,7 +5585,7 @@ Specifies whether the output returned by the GET_DDL function contains data type
 
 Data type synonyms are also called data type aliases. For more information, check [ENABLE_GET_DDL_USE_DATA_TYPE_ALIAS docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-get-ddl-use-data-type-alias).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_get_ddl_use_data_type_alias User#enable_get_ddl_use_data_type_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_get_ddl_use_data_type_alias | User#enable_get_ddl_use_data_type_alias}
 
 ---
 
@@ -5597,7 +5599,7 @@ public java.lang.Boolean|IResolvable getEnableUnloadPhysicalTypeOptimization();
 
 Specifies whether to set the schema for unloaded Parquet files based on the logical column data types (i.e. the types in the unload SQL query or source table) or on the unloaded column values (i.e. the smallest data types and precision that support the values in the output columns of the unload SQL statement or source table). For more information, check [ENABLE_UNLOAD_PHYSICAL_TYPE_OPTIMIZATION docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unload-physical-type-optimization).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unload_physical_type_optimization User#enable_unload_physical_type_optimization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unload_physical_type_optimization | User#enable_unload_physical_type_optimization}
 
 ---
 
@@ -5613,7 +5615,7 @@ Controls whether query text is redacted if a SQL query fails due to a syntax or 
 
 If FALSE, the content of a failed query is redacted in the views, pages, and functions that provide a query history. Only users with a role that is granted or inherits the AUDIT privilege can set the ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR parameter. When using the ALTER USER command to set the parameter to TRUE for a particular user, modify the user that you want to see the query text, not the user who executed the query (if those are different users). For more information, check [ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unredacted-query-syntax-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unredacted_query_syntax_error User#enable_unredacted_query_syntax_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#enable_unredacted_query_syntax_error | User#enable_unredacted_query_syntax_error}
 
 ---
 
@@ -5627,7 +5629,7 @@ public java.lang.Boolean|IResolvable getErrorOnNondeterministicMerge();
 
 Specifies whether to return an error when the [MERGE](https://docs.snowflake.com/en/sql-reference/sql/merge) command is used to update or delete a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_MERGE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-merge).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_merge User#error_on_nondeterministic_merge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_merge | User#error_on_nondeterministic_merge}
 
 ---
 
@@ -5641,7 +5643,7 @@ public java.lang.Boolean|IResolvable getErrorOnNondeterministicUpdate();
 
 Specifies whether to return an error when the [UPDATE](https://docs.snowflake.com/en/sql-reference/sql/update) command is used to update a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_UPDATE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-update).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_update User#error_on_nondeterministic_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#error_on_nondeterministic_update | User#error_on_nondeterministic_update}
 
 ---
 
@@ -5655,7 +5657,7 @@ public java.lang.String getFirstName();
 
 First name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#first_name User#first_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#first_name | User#first_name}
 
 ---
 
@@ -5669,7 +5671,7 @@ public java.lang.String getGeographyOutputFormat();
 
 Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geography_output_format User#geography_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geography_output_format | User#geography_output_format}
 
 ---
 
@@ -5683,7 +5685,7 @@ public java.lang.String getGeometryOutputFormat();
 
 Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geometry_output_format User#geometry_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#geometry_output_format | User#geometry_output_format}
 
 ---
 
@@ -5699,7 +5701,7 @@ Number of seconds to wait while trying to acquire row-level locks on a hybrid ta
 
 For more information, check [HYBRID_TABLE_LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#hybrid-table-lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#hybrid_table_lock_timeout User#hybrid_table_lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#hybrid_table_lock_timeout | User#hybrid_table_lock_timeout}
 
 ---
 
@@ -5711,7 +5713,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id User#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#id | User#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -5728,7 +5730,7 @@ public java.lang.Boolean|IResolvable getJdbcTreatDecimalAsInt();
 
 Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_decimal_as_int User#jdbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_decimal_as_int | User#jdbc_treat_decimal_as_int}
 
 ---
 
@@ -5742,7 +5744,7 @@ public java.lang.Boolean|IResolvable getJdbcTreatTimestampNtzAsUtc();
 
 Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_timestamp_ntz_as_utc User#jdbc_treat_timestamp_ntz_as_utc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_treat_timestamp_ntz_as_utc | User#jdbc_treat_timestamp_ntz_as_utc}
 
 ---
 
@@ -5756,7 +5758,7 @@ public java.lang.Boolean|IResolvable getJdbcUseSessionTimezone();
 
 Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_use_session_timezone User#jdbc_use_session_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#jdbc_use_session_timezone | User#jdbc_use_session_timezone}
 
 ---
 
@@ -5772,7 +5774,7 @@ Specifies the number of blank spaces to indent each new element in JSON output i
 
 Also specifies whether to insert newline characters after each element. For more information, check [JSON_INDENT docs](https://docs.snowflake.com/en/sql-reference/parameters#json-indent).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#json_indent User#json_indent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#json_indent | User#json_indent}
 
 ---
 
@@ -5786,7 +5788,7 @@ public java.lang.Boolean|IResolvable getJsTreatIntegerAsBigint();
 
 Specifies how the Snowflake Node.js Driver processes numeric columns that have a scale of zero (0), for example INTEGER or NUMBER(p, 0). For more information, check [JS_TREAT_INTEGER_AS_BIGINT docs](https://docs.snowflake.com/en/sql-reference/parameters#js-treat-integer-as-bigint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#js_treat_integer_as_bigint User#js_treat_integer_as_bigint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#js_treat_integer_as_bigint | User#js_treat_integer_as_bigint}
 
 ---
 
@@ -5800,7 +5802,7 @@ public java.lang.String getLastName();
 
 Last name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#last_name User#last_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#last_name | User#last_name}
 
 ---
 
@@ -5816,7 +5818,7 @@ Number of seconds to wait while trying to lock a resource, before timing out and
 
 For more information, check [LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#lock_timeout User#lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#lock_timeout | User#lock_timeout}
 
 ---
 
@@ -5832,7 +5834,7 @@ Specifies the severity level of log events (rows with record type EVENT) that sh
 
 Log events at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_EVENT_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-event-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_event_level User#log_event_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_event_level | User#log_event_level}
 
 ---
 
@@ -5848,7 +5850,7 @@ The name users use to log in.
 
 If not supplied, snowflake will use name instead. Login names are always case-insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#login_name User#login_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#login_name | User#login_name}
 
 ---
 
@@ -5864,7 +5866,7 @@ Specifies the severity level of messages that should be ingested and made availa
 
 Messages at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_level User#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#log_level | User#log_level}
 
 ---
 
@@ -5878,7 +5880,7 @@ public java.lang.String getMiddleName();
 
 Middle name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#middle_name User#middle_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#middle_name | User#middle_name}
 
 ---
 
@@ -5894,7 +5896,7 @@ public java.lang.Number getMinsToBypassMfa();
 
 This property can be used to allow a MFA-enrolled user to temporarily bypass MFA during login in the event that their MFA device is not available. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_bypass_mfa User#mins_to_bypass_mfa}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_bypass_mfa | User#mins_to_bypass_mfa}
 
 ---
 
@@ -5910,7 +5912,7 @@ public java.lang.Number getMinsToUnlock();
 
 To protect against unauthorized user login, Snowflake places a temporary lock on a user after five consecutive unsuccessful login attempts. When creating a user, this property can be set to prevent them from logging in until the specified amount of time passes. To remove a lock immediately for a user, specify a value of 0 for this parameter. **Note** because this value changes continuously after setting it, the provider is currently NOT handling the external changes to it. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_unlock User#mins_to_unlock}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#mins_to_unlock | User#mins_to_unlock}
 
 ---
 
@@ -5924,7 +5926,7 @@ public java.lang.Number getMultiStatementCount();
 
 Number of statements to execute when using the multi-statement capability. For more information, check [MULTI_STATEMENT_COUNT docs](https://docs.snowflake.com/en/sql-reference/parameters#multi-statement-count).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#multi_statement_count User#multi_statement_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#multi_statement_count | User#multi_statement_count}
 
 ---
 
@@ -5940,7 +5942,7 @@ public java.lang.String getMustChangePassword();
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#must_change_password User#must_change_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#must_change_password | User#must_change_password}
 
 ---
 
@@ -5956,7 +5958,7 @@ Specifies the network policy to enforce for your account.
 
 Network policies enable restricting access to your account based on users’ IP address. For more details, see [Controlling network traffic with network policies](https://docs.snowflake.com/en/user-guide/network-policies). For more information, check [NETWORK_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#network-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#network_policy User#network_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#network_policy | User#network_policy}
 
 ---
 
@@ -5972,7 +5974,7 @@ Specifies whether the ORDER or NOORDER property is set by default when you creat
 
 The ORDER and NOORDER properties determine whether or not the values are generated for the sequence or auto-incremented column in [increasing or decreasing order](https://docs.snowflake.com/en/user-guide/querying-sequences.html#label-querying-sequences-increasing-values). For more information, check [NOORDER_SEQUENCE_AS_DEFAULT docs](https://docs.snowflake.com/en/sql-reference/parameters#noorder-sequence-as-default).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#noorder_sequence_as_default User#noorder_sequence_as_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#noorder_sequence_as_default | User#noorder_sequence_as_default}
 
 ---
 
@@ -5986,7 +5988,7 @@ public java.lang.Boolean|IResolvable getOdbcTreatDecimalAsInt();
 
 Specifies how ODBC processes columns that have a scale of zero (0). For more information, check [ODBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#odbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#odbc_treat_decimal_as_int User#odbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#odbc_treat_decimal_as_int | User#odbc_treat_decimal_as_int}
 
 ---
 
@@ -6002,7 +6004,7 @@ Password for the user.
 
 **WARNING:** this will put the password in the terraform state file. Use carefully. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#password User#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#password | User#password}
 
 ---
 
@@ -6016,7 +6018,7 @@ public java.lang.Boolean|IResolvable getPreventUnloadToInternalStages();
 
 Specifies whether to prevent data unload operations to internal (Snowflake) stages using [COPY INTO location](https://docs.snowflake.com/en/sql-reference/sql/copy-into-location) statements. For more information, check [PREVENT_UNLOAD_TO_INTERNAL_STAGES docs](https://docs.snowflake.com/en/sql-reference/parameters#prevent-unload-to-internal-stages).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#prevent_unload_to_internal_stages User#prevent_unload_to_internal_stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#prevent_unload_to_internal_stages | User#prevent_unload_to_internal_stages}
 
 ---
 
@@ -6030,7 +6032,7 @@ public java.lang.String getPythonProfilerModules();
 
 Specifies the list of Python modules to include in a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_MODULES docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-modules).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_modules User#python_profiler_modules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_modules | User#python_profiler_modules}
 
 ---
 
@@ -6044,7 +6046,7 @@ public java.lang.String getPythonProfilerTargetStage();
 
 Specifies the fully-qualified name of the stage in which to save a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_TARGET_STAGE docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-target-stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_target_stage User#python_profiler_target_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#python_profiler_target_stage | User#python_profiler_target_stage}
 
 ---
 
@@ -6060,7 +6062,7 @@ Optional string that can be used to tag queries and other SQL statements execute
 
 The tags are displayed in the output of the [QUERY_HISTORY, QUERY_HISTORY_BY_*](https://docs.snowflake.com/en/sql-reference/functions/query_history) functions. For more information, check [QUERY_TAG docs](https://docs.snowflake.com/en/sql-reference/parameters#query-tag).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#query_tag User#query_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#query_tag | User#query_tag}
 
 ---
 
@@ -6074,7 +6076,7 @@ public java.lang.Boolean|IResolvable getQuotedIdentifiersIgnoreCase();
 
 If true, the case of quoted identifiers is ignored. For more information, check [QUOTED_IDENTIFIERS_IGNORE_CASE docs](https://docs.snowflake.com/en/sql-reference/parameters#quoted-identifiers-ignore-case).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#quoted_identifiers_ignore_case User#quoted_identifiers_ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#quoted_identifiers_ignore_case | User#quoted_identifiers_ignore_case}
 
 ---
 
@@ -6090,7 +6092,7 @@ Specifies the maximum number of rows returned in a result set.
 
 A value of 0 specifies no maximum. For more information, check [ROWS_PER_RESULTSET docs](https://docs.snowflake.com/en/sql-reference/parameters#rows-per-resultset).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rows_per_resultset User#rows_per_resultset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rows_per_resultset | User#rows_per_resultset}
 
 ---
 
@@ -6104,7 +6106,7 @@ public java.lang.String getRsaPublicKey();
 
 Specifies the user’s RSA public key; used for key-pair authentication. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key User#rsa_public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key | User#rsa_public_key}
 
 ---
 
@@ -6120,7 +6122,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2 User#rsa_public_key_2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2 | User#rsa_public_key_2}
 
 ---
 
@@ -6136,7 +6138,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_2_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_2_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo User#rsa_public_key_2_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo | User#rsa_public_key_2_wo}
 
 ---
 
@@ -6152,7 +6154,7 @@ Version counter for `rsa_public_key_2_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_2_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo_version User#rsa_public_key_2_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_2_wo_version | User#rsa_public_key_2_wo_version}
 
 ---
 
@@ -6168,7 +6170,7 @@ Specifies the user’s RSA public key;
 
 used for key-pair authentication. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo User#rsa_public_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo | User#rsa_public_key_wo}
 
 ---
 
@@ -6184,7 +6186,7 @@ Version counter for `rsa_public_key_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo_version User#rsa_public_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#rsa_public_key_wo_version | User#rsa_public_key_wo_version}
 
 ---
 
@@ -6200,7 +6202,7 @@ Specifies the DNS name of an Amazon S3 interface endpoint.
 
 Requests sent to the internal stage of an account via [AWS PrivateLink for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/privatelink-interface-endpoints.html) use this endpoint to connect. For more information, see [Accessing Internal stages with dedicated interface endpoints](https://docs.snowflake.com/en/user-guide/private-internal-stages-aws.html#label-aws-privatelink-internal-stage-network-isolation). For more information, check [S3_STAGE_VPCE_DNS_NAME docs](https://docs.snowflake.com/en/sql-reference/parameters#s3-stage-vpce-dns-name).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#s3_stage_vpce_dns_name User#s3_stage_vpce_dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#s3_stage_vpce_dns_name | User#s3_stage_vpce_dns_name}
 
 ---
 
@@ -6216,7 +6218,7 @@ Specifies the path to search to resolve unqualified object names in queries.
 
 For more information, see [Name resolution in queries](https://docs.snowflake.com/en/sql-reference/name-resolution.html#label-object-name-resolution-search-path). Comma-separated list of identifiers. An identifier can be a fully or partially qualified schema name. For more information, check [SEARCH_PATH docs](https://docs.snowflake.com/en/sql-reference/parameters#search-path).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#search_path User#search_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#search_path | User#search_path}
 
 ---
 
@@ -6232,7 +6234,7 @@ Specifies the name of a consumer account to simulate for testing/validating shar
 
 When this parameter is set in a session, shared views return rows as if executed in the specified consumer account rather than the provider account. For more information, check [SIMULATED_DATA_SHARING_CONSUMER docs](https://docs.snowflake.com/en/sql-reference/parameters#simulated-data-sharing-consumer).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#simulated_data_sharing_consumer User#simulated_data_sharing_consumer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#simulated_data_sharing_consumer | User#simulated_data_sharing_consumer}
 
 ---
 
@@ -6246,7 +6248,7 @@ public java.lang.Number getStatementQueuedTimeoutInSeconds();
 
 Amount of time, in seconds, a SQL statement (query, DDL, DML, etc.) remains queued for a warehouse before it is canceled by the system. This parameter can be used in conjunction with the [MAX_CONCURRENCY_LEVEL](https://docs.snowflake.com/en/sql-reference/parameters#label-max-concurrency-level) parameter to ensure a warehouse is never backlogged. For more information, check [STATEMENT_QUEUED_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-queued-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_queued_timeout_in_seconds User#statement_queued_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_queued_timeout_in_seconds | User#statement_queued_timeout_in_seconds}
 
 ---
 
@@ -6260,7 +6262,7 @@ public java.lang.Number getStatementTimeoutInSeconds();
 
 Amount of time, in seconds, after which a running SQL statement (query, DDL, DML, etc.) is canceled by the system. For more information, check [STATEMENT_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_timeout_in_seconds User#statement_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#statement_timeout_in_seconds | User#statement_timeout_in_seconds}
 
 ---
 
@@ -6274,7 +6276,7 @@ public java.lang.Boolean|IResolvable getStrictJsonOutput();
 
 This parameter specifies whether JSON output in a session is compatible with the general standard (as described by [http://json.org](http://json.org)). By design, Snowflake allows JSON input that contains non-standard values; however, these non-standard values might result in Snowflake outputting JSON that is incompatible with other platforms and languages. This parameter, when enabled, ensures that Snowflake outputs valid/compatible JSON. For more information, check [STRICT_JSON_OUTPUT docs](https://docs.snowflake.com/en/sql-reference/parameters#strict-json-output).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#strict_json_output User#strict_json_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#strict_json_output | User#strict_json_output}
 
 ---
 
@@ -6290,7 +6292,7 @@ Specifies the input format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported time format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of times stored in the system during the session). For more information, check [TIME_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_input_format User#time_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_input_format | User#time_input_format}
 
 ---
 
@@ -6306,7 +6308,7 @@ Specifies the display format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIME_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_output_format User#time_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#time_output_format | User#time_output_format}
 
 ---
 
@@ -6320,7 +6322,7 @@ public UserTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timeouts User#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timeouts | User#timeouts}
 
 ---
 
@@ -6334,7 +6336,7 @@ public java.lang.Boolean|IResolvable getTimestampDayIsAlways24H();
 
 Specifies whether the [DATEADD](https://docs.snowflake.com/en/sql-reference/functions/dateadd) function (and its aliases) always consider a day to be exactly 24 hours for expressions that span multiple days. For more information, check [TIMESTAMP_DAY_IS_ALWAYS_24H docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-day-is-always-24h).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_day_is_always_24h User#timestamp_day_is_always_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_day_is_always_24h | User#timestamp_day_is_always_24h}
 
 ---
 
@@ -6350,7 +6352,7 @@ Specifies the input format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported timestamp format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of timestamps stored in the system during the session). For more information, check [TIMESTAMP_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_input_format User#timestamp_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_input_format | User#timestamp_input_format}
 
 ---
 
@@ -6366,7 +6368,7 @@ Specifies the display format for the TIMESTAMP_LTZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_LTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ltz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ltz_output_format User#timestamp_ltz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ltz_output_format | User#timestamp_ltz_output_format}
 
 ---
 
@@ -6380,7 +6382,7 @@ public java.lang.String getTimestampNtzOutputFormat();
 
 Specifies the display format for the TIMESTAMP_NTZ data type. For more information, check [TIMESTAMP_NTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ntz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ntz_output_format User#timestamp_ntz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_ntz_output_format | User#timestamp_ntz_output_format}
 
 ---
 
@@ -6396,7 +6398,7 @@ Specifies the display format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_output_format User#timestamp_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_output_format | User#timestamp_output_format}
 
 ---
 
@@ -6412,7 +6414,7 @@ Specifies the TIMESTAMP_* variation that the TIMESTAMP data type alias maps to.
 
 Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ` | `TIMESTAMP_TZ`. For more information, check [TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_type_mapping User#timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_type_mapping | User#timestamp_type_mapping}
 
 ---
 
@@ -6428,7 +6430,7 @@ Specifies the display format for the TIMESTAMP_TZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_TZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-tz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_tz_output_format User#timestamp_tz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timestamp_tz_output_format | User#timestamp_tz_output_format}
 
 ---
 
@@ -6444,7 +6446,7 @@ Specifies the time zone for the session.
 
 You can specify a [time zone name](https://data.iana.org/time-zones/tzdb-2021a/zone1970.tab) or a [link name](https://data.iana.org/time-zones/tzdb-2021a/backward) from release 2021a of the [IANA Time Zone Database](https://www.iana.org/time-zones) (e.g. America/Los_Angeles, Europe/London, UTC, Etc/GMT, etc.). For more information, check [TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timezone User#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#timezone | User#timezone}
 
 ---
 
@@ -6460,7 +6462,7 @@ Controls how trace events are ingested into the event table.
 
 Valid values are (case-insensitive): `ALWAYS` | `ON_EVENT` | `PROPAGATE` | `OFF`. For more information, check [TRACE_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#trace-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#trace_level User#trace_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#trace_level | User#trace_level}
 
 ---
 
@@ -6476,7 +6478,7 @@ Specifies the action to perform when a statement issued within a non-autocommit 
 
 For more information, check [TRANSACTION_ABORT_ON_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-abort-on-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_abort_on_error User#transaction_abort_on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_abort_on_error | User#transaction_abort_on_error}
 
 ---
 
@@ -6492,7 +6494,7 @@ Specifies the isolation level for transactions in the user session.
 
 Valid values are (case-insensitive): `READ COMMITTED`. For more information, check [TRANSACTION_DEFAULT_ISOLATION_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-default-isolation-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_default_isolation_level User#transaction_default_isolation_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#transaction_default_isolation_level | User#transaction_default_isolation_level}
 
 ---
 
@@ -6506,7 +6508,7 @@ public java.lang.Number getTwoDigitCenturyStart();
 
 Specifies the “century start” year for 2-digit years (i.e. the earliest year such dates can represent). This parameter prevents ambiguous dates when importing or converting data with the `YY` date format component (i.e. years represented as 2 digits). For more information, check [TWO_DIGIT_CENTURY_START docs](https://docs.snowflake.com/en/sql-reference/parameters#two-digit-century-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#two_digit_century_start User#two_digit_century_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#two_digit_century_start | User#two_digit_century_start}
 
 ---
 
@@ -6520,7 +6522,7 @@ public java.lang.String getUnsupportedDdlAction();
 
 Determines if an unsupported (i.e. non-default) value specified for a constraint property returns an error. Valid values are (case-insensitive): `IGNORE` | `FAIL`. For more information, check [UNSUPPORTED_DDL_ACTION docs](https://docs.snowflake.com/en/sql-reference/parameters#unsupported-ddl-action).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#unsupported_ddl_action User#unsupported_ddl_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#unsupported_ddl_action | User#unsupported_ddl_action}
 
 ---
 
@@ -6536,7 +6538,7 @@ Specifies whether to reuse persisted query results, if available, when a matchin
 
 For more information, check [USE_CACHED_RESULT docs](https://docs.snowflake.com/en/sql-reference/parameters#use-cached-result).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#use_cached_result User#use_cached_result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#use_cached_result | User#use_cached_result}
 
 ---
 
@@ -6552,7 +6554,7 @@ Specifies how the weeks in a given year are computed.
 
 `0`: The semantics used are equivalent to the ISO semantics, in which a week belongs to a given year if at least 4 days of that week are in that year. `1`: January 1 is included in the first week of the year and December 31 is included in the last week of the year. For more information, check [WEEK_OF_YEAR_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#week-of-year-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_of_year_policy User#week_of_year_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_of_year_policy | User#week_of_year_policy}
 
 ---
 
@@ -6568,7 +6570,7 @@ Specifies the first day of the week (used by week-related date functions).
 
 `0`: Legacy Snowflake behavior is used (i.e. ISO-like semantics). `1` (Monday) to `7` (Sunday): All the week-related functions use weeks that start on the specified day of the week. For more information, check [WEEK_START docs](https://docs.snowflake.com/en/sql-reference/parameters#week-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_start User#week_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#week_start | User#week_start}
 
 ---
 
@@ -7431,10 +7433,10 @@ UserTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#create User#create}. |
-| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#delete User#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#read User#read}. |
-| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#update User#update}. |
+| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#create \| User#create}. |
+| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#delete \| User#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#read \| User#read}. |
+| <code><a href="#@cdktn/provider-snowflake.user.UserTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#update \| User#update}. |
 
 ---
 
@@ -7446,7 +7448,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#create User#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#create | User#create}.
 
 ---
 
@@ -7458,7 +7460,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#delete User#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#delete | User#delete}.
 
 ---
 
@@ -7470,7 +7472,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#read User#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#read | User#read}.
 
 ---
 
@@ -7482,13 +7484,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#update User#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/user#update | User#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### UserParametersAbortDetachedQueryList <a name="UserParametersAbortDetachedQueryList" id="@cdktn/provider-snowflake.user.UserParametersAbortDetachedQueryList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersAbortDetachedQueryList.Initializer"></a>
 
@@ -7638,6 +7642,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersAbortDetachedQueryOutputReference <a name="UserParametersAbortDetachedQueryOutputReference" id="@cdktn/provider-snowflake.user.UserParametersAbortDetachedQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersAbortDetachedQueryOutputReference.Initializer"></a>
 
@@ -7961,6 +7967,8 @@ public UserParametersAbortDetachedQuery getInternalValue();
 
 ### UserParametersActivePythonProfilerList <a name="UserParametersActivePythonProfilerList" id="@cdktn/provider-snowflake.user.UserParametersActivePythonProfilerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersActivePythonProfilerList.Initializer"></a>
 
 ```java
@@ -8109,6 +8117,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersActivePythonProfilerOutputReference <a name="UserParametersActivePythonProfilerOutputReference" id="@cdktn/provider-snowflake.user.UserParametersActivePythonProfilerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersActivePythonProfilerOutputReference.Initializer"></a>
 
@@ -8432,6 +8442,8 @@ public UserParametersActivePythonProfiler getInternalValue();
 
 ### UserParametersAutocommitList <a name="UserParametersAutocommitList" id="@cdktn/provider-snowflake.user.UserParametersAutocommitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersAutocommitList.Initializer"></a>
 
 ```java
@@ -8580,6 +8592,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersAutocommitOutputReference <a name="UserParametersAutocommitOutputReference" id="@cdktn/provider-snowflake.user.UserParametersAutocommitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersAutocommitOutputReference.Initializer"></a>
 
@@ -8903,6 +8917,8 @@ public UserParametersAutocommit getInternalValue();
 
 ### UserParametersBinaryInputFormatList <a name="UserParametersBinaryInputFormatList" id="@cdktn/provider-snowflake.user.UserParametersBinaryInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersBinaryInputFormatList.Initializer"></a>
 
 ```java
@@ -9051,6 +9067,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersBinaryInputFormatOutputReference <a name="UserParametersBinaryInputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersBinaryInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersBinaryInputFormatOutputReference.Initializer"></a>
 
@@ -9374,6 +9392,8 @@ public UserParametersBinaryInputFormat getInternalValue();
 
 ### UserParametersBinaryOutputFormatList <a name="UserParametersBinaryOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersBinaryOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersBinaryOutputFormatList.Initializer"></a>
 
 ```java
@@ -9522,6 +9542,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersBinaryOutputFormatOutputReference <a name="UserParametersBinaryOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersBinaryOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersBinaryOutputFormatOutputReference.Initializer"></a>
 
@@ -9845,6 +9867,8 @@ public UserParametersBinaryOutputFormat getInternalValue();
 
 ### UserParametersClientEnableLogInfoStatementParametersList <a name="UserParametersClientEnableLogInfoStatementParametersList" id="@cdktn/provider-snowflake.user.UserParametersClientEnableLogInfoStatementParametersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientEnableLogInfoStatementParametersList.Initializer"></a>
 
 ```java
@@ -9993,6 +10017,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientEnableLogInfoStatementParametersOutputReference <a name="UserParametersClientEnableLogInfoStatementParametersOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientEnableLogInfoStatementParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientEnableLogInfoStatementParametersOutputReference.Initializer"></a>
 
@@ -10316,6 +10342,8 @@ public UserParametersClientEnableLogInfoStatementParameters getInternalValue();
 
 ### UserParametersClientMemoryLimitList <a name="UserParametersClientMemoryLimitList" id="@cdktn/provider-snowflake.user.UserParametersClientMemoryLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMemoryLimitList.Initializer"></a>
 
 ```java
@@ -10464,6 +10492,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientMemoryLimitOutputReference <a name="UserParametersClientMemoryLimitOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientMemoryLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMemoryLimitOutputReference.Initializer"></a>
 
@@ -10787,6 +10817,8 @@ public UserParametersClientMemoryLimit getInternalValue();
 
 ### UserParametersClientMetadataRequestUseConnectionCtxList <a name="UserParametersClientMetadataRequestUseConnectionCtxList" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataRequestUseConnectionCtxList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataRequestUseConnectionCtxList.Initializer"></a>
 
 ```java
@@ -10935,6 +10967,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientMetadataRequestUseConnectionCtxOutputReference <a name="UserParametersClientMetadataRequestUseConnectionCtxOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataRequestUseConnectionCtxOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataRequestUseConnectionCtxOutputReference.Initializer"></a>
 
@@ -11258,6 +11292,8 @@ public UserParametersClientMetadataRequestUseConnectionCtx getInternalValue();
 
 ### UserParametersClientMetadataUseSessionDatabaseList <a name="UserParametersClientMetadataUseSessionDatabaseList" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataUseSessionDatabaseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataUseSessionDatabaseList.Initializer"></a>
 
 ```java
@@ -11406,6 +11442,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientMetadataUseSessionDatabaseOutputReference <a name="UserParametersClientMetadataUseSessionDatabaseOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataUseSessionDatabaseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientMetadataUseSessionDatabaseOutputReference.Initializer"></a>
 
@@ -11729,6 +11767,8 @@ public UserParametersClientMetadataUseSessionDatabase getInternalValue();
 
 ### UserParametersClientPrefetchThreadsList <a name="UserParametersClientPrefetchThreadsList" id="@cdktn/provider-snowflake.user.UserParametersClientPrefetchThreadsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientPrefetchThreadsList.Initializer"></a>
 
 ```java
@@ -11877,6 +11917,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientPrefetchThreadsOutputReference <a name="UserParametersClientPrefetchThreadsOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientPrefetchThreadsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientPrefetchThreadsOutputReference.Initializer"></a>
 
@@ -12200,6 +12242,8 @@ public UserParametersClientPrefetchThreads getInternalValue();
 
 ### UserParametersClientResultChunkSizeList <a name="UserParametersClientResultChunkSizeList" id="@cdktn/provider-snowflake.user.UserParametersClientResultChunkSizeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientResultChunkSizeList.Initializer"></a>
 
 ```java
@@ -12348,6 +12392,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientResultChunkSizeOutputReference <a name="UserParametersClientResultChunkSizeOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientResultChunkSizeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientResultChunkSizeOutputReference.Initializer"></a>
 
@@ -12671,6 +12717,8 @@ public UserParametersClientResultChunkSize getInternalValue();
 
 ### UserParametersClientResultColumnCaseInsensitiveList <a name="UserParametersClientResultColumnCaseInsensitiveList" id="@cdktn/provider-snowflake.user.UserParametersClientResultColumnCaseInsensitiveList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientResultColumnCaseInsensitiveList.Initializer"></a>
 
 ```java
@@ -12819,6 +12867,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientResultColumnCaseInsensitiveOutputReference <a name="UserParametersClientResultColumnCaseInsensitiveOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientResultColumnCaseInsensitiveOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientResultColumnCaseInsensitiveOutputReference.Initializer"></a>
 
@@ -13142,6 +13192,8 @@ public UserParametersClientResultColumnCaseInsensitive getInternalValue();
 
 ### UserParametersClientSessionKeepAliveHeartbeatFrequencyList <a name="UserParametersClientSessionKeepAliveHeartbeatFrequencyList" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveHeartbeatFrequencyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveHeartbeatFrequencyList.Initializer"></a>
 
 ```java
@@ -13290,6 +13342,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference <a name="UserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference.Initializer"></a>
 
@@ -13613,6 +13667,8 @@ public UserParametersClientSessionKeepAliveHeartbeatFrequency getInternalValue()
 
 ### UserParametersClientSessionKeepAliveList <a name="UserParametersClientSessionKeepAliveList" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveList.Initializer"></a>
 
 ```java
@@ -13761,6 +13817,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientSessionKeepAliveOutputReference <a name="UserParametersClientSessionKeepAliveOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientSessionKeepAliveOutputReference.Initializer"></a>
 
@@ -14084,6 +14142,8 @@ public UserParametersClientSessionKeepAlive getInternalValue();
 
 ### UserParametersClientTimestampTypeMappingList <a name="UserParametersClientTimestampTypeMappingList" id="@cdktn/provider-snowflake.user.UserParametersClientTimestampTypeMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientTimestampTypeMappingList.Initializer"></a>
 
 ```java
@@ -14232,6 +14292,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersClientTimestampTypeMappingOutputReference <a name="UserParametersClientTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.user.UserParametersClientTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersClientTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -14555,6 +14617,8 @@ public UserParametersClientTimestampTypeMapping getInternalValue();
 
 ### UserParametersCsvTimestampFormatList <a name="UserParametersCsvTimestampFormatList" id="@cdktn/provider-snowflake.user.UserParametersCsvTimestampFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersCsvTimestampFormatList.Initializer"></a>
 
 ```java
@@ -14703,6 +14767,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersCsvTimestampFormatOutputReference <a name="UserParametersCsvTimestampFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersCsvTimestampFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersCsvTimestampFormatOutputReference.Initializer"></a>
 
@@ -15026,6 +15092,8 @@ public UserParametersCsvTimestampFormat getInternalValue();
 
 ### UserParametersDateInputFormatList <a name="UserParametersDateInputFormatList" id="@cdktn/provider-snowflake.user.UserParametersDateInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersDateInputFormatList.Initializer"></a>
 
 ```java
@@ -15174,6 +15242,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersDateInputFormatOutputReference <a name="UserParametersDateInputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersDateInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersDateInputFormatOutputReference.Initializer"></a>
 
@@ -15497,6 +15567,8 @@ public UserParametersDateInputFormat getInternalValue();
 
 ### UserParametersDateOutputFormatList <a name="UserParametersDateOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersDateOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersDateOutputFormatList.Initializer"></a>
 
 ```java
@@ -15645,6 +15717,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersDateOutputFormatOutputReference <a name="UserParametersDateOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersDateOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersDateOutputFormatOutputReference.Initializer"></a>
 
@@ -15968,6 +16042,8 @@ public UserParametersDateOutputFormat getInternalValue();
 
 ### UserParametersEnableGetDdlUseDataTypeAliasList <a name="UserParametersEnableGetDdlUseDataTypeAliasList" id="@cdktn/provider-snowflake.user.UserParametersEnableGetDdlUseDataTypeAliasList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableGetDdlUseDataTypeAliasList.Initializer"></a>
 
 ```java
@@ -16116,6 +16192,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersEnableGetDdlUseDataTypeAliasOutputReference <a name="UserParametersEnableGetDdlUseDataTypeAliasOutputReference" id="@cdktn/provider-snowflake.user.UserParametersEnableGetDdlUseDataTypeAliasOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableGetDdlUseDataTypeAliasOutputReference.Initializer"></a>
 
@@ -16439,6 +16517,8 @@ public UserParametersEnableGetDdlUseDataTypeAlias getInternalValue();
 
 ### UserParametersEnableUnloadPhysicalTypeOptimizationList <a name="UserParametersEnableUnloadPhysicalTypeOptimizationList" id="@cdktn/provider-snowflake.user.UserParametersEnableUnloadPhysicalTypeOptimizationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableUnloadPhysicalTypeOptimizationList.Initializer"></a>
 
 ```java
@@ -16587,6 +16667,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersEnableUnloadPhysicalTypeOptimizationOutputReference <a name="UserParametersEnableUnloadPhysicalTypeOptimizationOutputReference" id="@cdktn/provider-snowflake.user.UserParametersEnableUnloadPhysicalTypeOptimizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableUnloadPhysicalTypeOptimizationOutputReference.Initializer"></a>
 
@@ -16910,6 +16992,8 @@ public UserParametersEnableUnloadPhysicalTypeOptimization getInternalValue();
 
 ### UserParametersEnableUnredactedQuerySyntaxErrorList <a name="UserParametersEnableUnredactedQuerySyntaxErrorList" id="@cdktn/provider-snowflake.user.UserParametersEnableUnredactedQuerySyntaxErrorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableUnredactedQuerySyntaxErrorList.Initializer"></a>
 
 ```java
@@ -17058,6 +17142,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersEnableUnredactedQuerySyntaxErrorOutputReference <a name="UserParametersEnableUnredactedQuerySyntaxErrorOutputReference" id="@cdktn/provider-snowflake.user.UserParametersEnableUnredactedQuerySyntaxErrorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersEnableUnredactedQuerySyntaxErrorOutputReference.Initializer"></a>
 
@@ -17381,6 +17467,8 @@ public UserParametersEnableUnredactedQuerySyntaxError getInternalValue();
 
 ### UserParametersErrorOnNondeterministicMergeList <a name="UserParametersErrorOnNondeterministicMergeList" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicMergeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicMergeList.Initializer"></a>
 
 ```java
@@ -17529,6 +17617,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersErrorOnNondeterministicMergeOutputReference <a name="UserParametersErrorOnNondeterministicMergeOutputReference" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicMergeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicMergeOutputReference.Initializer"></a>
 
@@ -17852,6 +17942,8 @@ public UserParametersErrorOnNondeterministicMerge getInternalValue();
 
 ### UserParametersErrorOnNondeterministicUpdateList <a name="UserParametersErrorOnNondeterministicUpdateList" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicUpdateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicUpdateList.Initializer"></a>
 
 ```java
@@ -18000,6 +18092,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersErrorOnNondeterministicUpdateOutputReference <a name="UserParametersErrorOnNondeterministicUpdateOutputReference" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicUpdateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersErrorOnNondeterministicUpdateOutputReference.Initializer"></a>
 
@@ -18323,6 +18417,8 @@ public UserParametersErrorOnNondeterministicUpdate getInternalValue();
 
 ### UserParametersGeographyOutputFormatList <a name="UserParametersGeographyOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersGeographyOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersGeographyOutputFormatList.Initializer"></a>
 
 ```java
@@ -18471,6 +18567,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersGeographyOutputFormatOutputReference <a name="UserParametersGeographyOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersGeographyOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersGeographyOutputFormatOutputReference.Initializer"></a>
 
@@ -18794,6 +18892,8 @@ public UserParametersGeographyOutputFormat getInternalValue();
 
 ### UserParametersGeometryOutputFormatList <a name="UserParametersGeometryOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersGeometryOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersGeometryOutputFormatList.Initializer"></a>
 
 ```java
@@ -18942,6 +19042,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersGeometryOutputFormatOutputReference <a name="UserParametersGeometryOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersGeometryOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersGeometryOutputFormatOutputReference.Initializer"></a>
 
@@ -19265,6 +19367,8 @@ public UserParametersGeometryOutputFormat getInternalValue();
 
 ### UserParametersHybridTableLockTimeoutList <a name="UserParametersHybridTableLockTimeoutList" id="@cdktn/provider-snowflake.user.UserParametersHybridTableLockTimeoutList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersHybridTableLockTimeoutList.Initializer"></a>
 
 ```java
@@ -19413,6 +19517,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersHybridTableLockTimeoutOutputReference <a name="UserParametersHybridTableLockTimeoutOutputReference" id="@cdktn/provider-snowflake.user.UserParametersHybridTableLockTimeoutOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersHybridTableLockTimeoutOutputReference.Initializer"></a>
 
@@ -19736,6 +19842,8 @@ public UserParametersHybridTableLockTimeout getInternalValue();
 
 ### UserParametersJdbcTreatDecimalAsIntList <a name="UserParametersJdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```java
@@ -19884,6 +19992,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersJdbcTreatDecimalAsIntOutputReference <a name="UserParametersJdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -20207,6 +20317,8 @@ public UserParametersJdbcTreatDecimalAsInt getInternalValue();
 
 ### UserParametersJdbcTreatTimestampNtzAsUtcList <a name="UserParametersJdbcTreatTimestampNtzAsUtcList" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatTimestampNtzAsUtcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatTimestampNtzAsUtcList.Initializer"></a>
 
 ```java
@@ -20355,6 +20467,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersJdbcTreatTimestampNtzAsUtcOutputReference <a name="UserParametersJdbcTreatTimestampNtzAsUtcOutputReference" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatTimestampNtzAsUtcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcTreatTimestampNtzAsUtcOutputReference.Initializer"></a>
 
@@ -20678,6 +20792,8 @@ public UserParametersJdbcTreatTimestampNtzAsUtc getInternalValue();
 
 ### UserParametersJdbcUseSessionTimezoneList <a name="UserParametersJdbcUseSessionTimezoneList" id="@cdktn/provider-snowflake.user.UserParametersJdbcUseSessionTimezoneList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcUseSessionTimezoneList.Initializer"></a>
 
 ```java
@@ -20826,6 +20942,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersJdbcUseSessionTimezoneOutputReference <a name="UserParametersJdbcUseSessionTimezoneOutputReference" id="@cdktn/provider-snowflake.user.UserParametersJdbcUseSessionTimezoneOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJdbcUseSessionTimezoneOutputReference.Initializer"></a>
 
@@ -21149,6 +21267,8 @@ public UserParametersJdbcUseSessionTimezone getInternalValue();
 
 ### UserParametersJsonIndentList <a name="UserParametersJsonIndentList" id="@cdktn/provider-snowflake.user.UserParametersJsonIndentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJsonIndentList.Initializer"></a>
 
 ```java
@@ -21297,6 +21417,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersJsonIndentOutputReference <a name="UserParametersJsonIndentOutputReference" id="@cdktn/provider-snowflake.user.UserParametersJsonIndentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJsonIndentOutputReference.Initializer"></a>
 
@@ -21620,6 +21742,8 @@ public UserParametersJsonIndent getInternalValue();
 
 ### UserParametersJsTreatIntegerAsBigintList <a name="UserParametersJsTreatIntegerAsBigintList" id="@cdktn/provider-snowflake.user.UserParametersJsTreatIntegerAsBigintList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJsTreatIntegerAsBigintList.Initializer"></a>
 
 ```java
@@ -21768,6 +21892,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersJsTreatIntegerAsBigintOutputReference <a name="UserParametersJsTreatIntegerAsBigintOutputReference" id="@cdktn/provider-snowflake.user.UserParametersJsTreatIntegerAsBigintOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersJsTreatIntegerAsBigintOutputReference.Initializer"></a>
 
@@ -22091,6 +22217,8 @@ public UserParametersJsTreatIntegerAsBigint getInternalValue();
 
 ### UserParametersList <a name="UserParametersList" id="@cdktn/provider-snowflake.user.UserParametersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersList.Initializer"></a>
 
 ```java
@@ -22240,6 +22368,8 @@ public java.lang.String getFqn();
 
 ### UserParametersLockTimeoutList <a name="UserParametersLockTimeoutList" id="@cdktn/provider-snowflake.user.UserParametersLockTimeoutList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLockTimeoutList.Initializer"></a>
 
 ```java
@@ -22388,6 +22518,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersLockTimeoutOutputReference <a name="UserParametersLockTimeoutOutputReference" id="@cdktn/provider-snowflake.user.UserParametersLockTimeoutOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLockTimeoutOutputReference.Initializer"></a>
 
@@ -22711,6 +22843,8 @@ public UserParametersLockTimeout getInternalValue();
 
 ### UserParametersLogEventLevelList <a name="UserParametersLogEventLevelList" id="@cdktn/provider-snowflake.user.UserParametersLogEventLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLogEventLevelList.Initializer"></a>
 
 ```java
@@ -22859,6 +22993,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersLogEventLevelOutputReference <a name="UserParametersLogEventLevelOutputReference" id="@cdktn/provider-snowflake.user.UserParametersLogEventLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLogEventLevelOutputReference.Initializer"></a>
 
@@ -23182,6 +23318,8 @@ public UserParametersLogEventLevel getInternalValue();
 
 ### UserParametersLogLevelList <a name="UserParametersLogLevelList" id="@cdktn/provider-snowflake.user.UserParametersLogLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLogLevelList.Initializer"></a>
 
 ```java
@@ -23330,6 +23468,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersLogLevelOutputReference <a name="UserParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.user.UserParametersLogLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersLogLevelOutputReference.Initializer"></a>
 
@@ -23653,6 +23793,8 @@ public UserParametersLogLevel getInternalValue();
 
 ### UserParametersMultiStatementCountList <a name="UserParametersMultiStatementCountList" id="@cdktn/provider-snowflake.user.UserParametersMultiStatementCountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersMultiStatementCountList.Initializer"></a>
 
 ```java
@@ -23801,6 +23943,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersMultiStatementCountOutputReference <a name="UserParametersMultiStatementCountOutputReference" id="@cdktn/provider-snowflake.user.UserParametersMultiStatementCountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersMultiStatementCountOutputReference.Initializer"></a>
 
@@ -24124,6 +24268,8 @@ public UserParametersMultiStatementCount getInternalValue();
 
 ### UserParametersNetworkPolicyList <a name="UserParametersNetworkPolicyList" id="@cdktn/provider-snowflake.user.UserParametersNetworkPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersNetworkPolicyList.Initializer"></a>
 
 ```java
@@ -24272,6 +24418,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersNetworkPolicyOutputReference <a name="UserParametersNetworkPolicyOutputReference" id="@cdktn/provider-snowflake.user.UserParametersNetworkPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersNetworkPolicyOutputReference.Initializer"></a>
 
@@ -24595,6 +24743,8 @@ public UserParametersNetworkPolicy getInternalValue();
 
 ### UserParametersNoorderSequenceAsDefaultList <a name="UserParametersNoorderSequenceAsDefaultList" id="@cdktn/provider-snowflake.user.UserParametersNoorderSequenceAsDefaultList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersNoorderSequenceAsDefaultList.Initializer"></a>
 
 ```java
@@ -24743,6 +24893,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersNoorderSequenceAsDefaultOutputReference <a name="UserParametersNoorderSequenceAsDefaultOutputReference" id="@cdktn/provider-snowflake.user.UserParametersNoorderSequenceAsDefaultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersNoorderSequenceAsDefaultOutputReference.Initializer"></a>
 
@@ -25066,6 +25218,8 @@ public UserParametersNoorderSequenceAsDefault getInternalValue();
 
 ### UserParametersOdbcTreatDecimalAsIntList <a name="UserParametersOdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.user.UserParametersOdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersOdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```java
@@ -25214,6 +25368,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersOdbcTreatDecimalAsIntOutputReference <a name="UserParametersOdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.user.UserParametersOdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersOdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -25536,6 +25692,8 @@ public UserParametersOdbcTreatDecimalAsInt getInternalValue();
 
 
 ### UserParametersOutputReference <a name="UserParametersOutputReference" id="@cdktn/provider-snowflake.user.UserParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersOutputReference.Initializer"></a>
 
@@ -26552,6 +26710,8 @@ public UserParameters getInternalValue();
 
 ### UserParametersPreventUnloadToInternalStagesList <a name="UserParametersPreventUnloadToInternalStagesList" id="@cdktn/provider-snowflake.user.UserParametersPreventUnloadToInternalStagesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPreventUnloadToInternalStagesList.Initializer"></a>
 
 ```java
@@ -26700,6 +26860,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersPreventUnloadToInternalStagesOutputReference <a name="UserParametersPreventUnloadToInternalStagesOutputReference" id="@cdktn/provider-snowflake.user.UserParametersPreventUnloadToInternalStagesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPreventUnloadToInternalStagesOutputReference.Initializer"></a>
 
@@ -27023,6 +27185,8 @@ public UserParametersPreventUnloadToInternalStages getInternalValue();
 
 ### UserParametersPythonProfilerModulesList <a name="UserParametersPythonProfilerModulesList" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerModulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerModulesList.Initializer"></a>
 
 ```java
@@ -27171,6 +27335,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersPythonProfilerModulesOutputReference <a name="UserParametersPythonProfilerModulesOutputReference" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerModulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerModulesOutputReference.Initializer"></a>
 
@@ -27494,6 +27660,8 @@ public UserParametersPythonProfilerModules getInternalValue();
 
 ### UserParametersPythonProfilerTargetStageList <a name="UserParametersPythonProfilerTargetStageList" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerTargetStageList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerTargetStageList.Initializer"></a>
 
 ```java
@@ -27642,6 +27810,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersPythonProfilerTargetStageOutputReference <a name="UserParametersPythonProfilerTargetStageOutputReference" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerTargetStageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersPythonProfilerTargetStageOutputReference.Initializer"></a>
 
@@ -27965,6 +28135,8 @@ public UserParametersPythonProfilerTargetStage getInternalValue();
 
 ### UserParametersQueryTagList <a name="UserParametersQueryTagList" id="@cdktn/provider-snowflake.user.UserParametersQueryTagList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersQueryTagList.Initializer"></a>
 
 ```java
@@ -28113,6 +28285,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersQueryTagOutputReference <a name="UserParametersQueryTagOutputReference" id="@cdktn/provider-snowflake.user.UserParametersQueryTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersQueryTagOutputReference.Initializer"></a>
 
@@ -28436,6 +28610,8 @@ public UserParametersQueryTag getInternalValue();
 
 ### UserParametersQuotedIdentifiersIgnoreCaseList <a name="UserParametersQuotedIdentifiersIgnoreCaseList" id="@cdktn/provider-snowflake.user.UserParametersQuotedIdentifiersIgnoreCaseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersQuotedIdentifiersIgnoreCaseList.Initializer"></a>
 
 ```java
@@ -28584,6 +28760,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersQuotedIdentifiersIgnoreCaseOutputReference <a name="UserParametersQuotedIdentifiersIgnoreCaseOutputReference" id="@cdktn/provider-snowflake.user.UserParametersQuotedIdentifiersIgnoreCaseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersQuotedIdentifiersIgnoreCaseOutputReference.Initializer"></a>
 
@@ -28907,6 +29085,8 @@ public UserParametersQuotedIdentifiersIgnoreCase getInternalValue();
 
 ### UserParametersRowsPerResultsetList <a name="UserParametersRowsPerResultsetList" id="@cdktn/provider-snowflake.user.UserParametersRowsPerResultsetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersRowsPerResultsetList.Initializer"></a>
 
 ```java
@@ -29055,6 +29235,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersRowsPerResultsetOutputReference <a name="UserParametersRowsPerResultsetOutputReference" id="@cdktn/provider-snowflake.user.UserParametersRowsPerResultsetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersRowsPerResultsetOutputReference.Initializer"></a>
 
@@ -29378,6 +29560,8 @@ public UserParametersRowsPerResultset getInternalValue();
 
 ### UserParametersS3StageVpceDnsNameList <a name="UserParametersS3StageVpceDnsNameList" id="@cdktn/provider-snowflake.user.UserParametersS3StageVpceDnsNameList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersS3StageVpceDnsNameList.Initializer"></a>
 
 ```java
@@ -29526,6 +29710,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersS3StageVpceDnsNameOutputReference <a name="UserParametersS3StageVpceDnsNameOutputReference" id="@cdktn/provider-snowflake.user.UserParametersS3StageVpceDnsNameOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersS3StageVpceDnsNameOutputReference.Initializer"></a>
 
@@ -29849,6 +30035,8 @@ public UserParametersS3StageVpceDnsName getInternalValue();
 
 ### UserParametersSearchPathList <a name="UserParametersSearchPathList" id="@cdktn/provider-snowflake.user.UserParametersSearchPathList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersSearchPathList.Initializer"></a>
 
 ```java
@@ -29997,6 +30185,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersSearchPathOutputReference <a name="UserParametersSearchPathOutputReference" id="@cdktn/provider-snowflake.user.UserParametersSearchPathOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersSearchPathOutputReference.Initializer"></a>
 
@@ -30320,6 +30510,8 @@ public UserParametersSearchPath getInternalValue();
 
 ### UserParametersSimulatedDataSharingConsumerList <a name="UserParametersSimulatedDataSharingConsumerList" id="@cdktn/provider-snowflake.user.UserParametersSimulatedDataSharingConsumerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersSimulatedDataSharingConsumerList.Initializer"></a>
 
 ```java
@@ -30468,6 +30660,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersSimulatedDataSharingConsumerOutputReference <a name="UserParametersSimulatedDataSharingConsumerOutputReference" id="@cdktn/provider-snowflake.user.UserParametersSimulatedDataSharingConsumerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersSimulatedDataSharingConsumerOutputReference.Initializer"></a>
 
@@ -30791,6 +30985,8 @@ public UserParametersSimulatedDataSharingConsumer getInternalValue();
 
 ### UserParametersStatementQueuedTimeoutInSecondsList <a name="UserParametersStatementQueuedTimeoutInSecondsList" id="@cdktn/provider-snowflake.user.UserParametersStatementQueuedTimeoutInSecondsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStatementQueuedTimeoutInSecondsList.Initializer"></a>
 
 ```java
@@ -30939,6 +31135,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersStatementQueuedTimeoutInSecondsOutputReference <a name="UserParametersStatementQueuedTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.user.UserParametersStatementQueuedTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStatementQueuedTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -31262,6 +31460,8 @@ public UserParametersStatementQueuedTimeoutInSeconds getInternalValue();
 
 ### UserParametersStatementTimeoutInSecondsList <a name="UserParametersStatementTimeoutInSecondsList" id="@cdktn/provider-snowflake.user.UserParametersStatementTimeoutInSecondsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStatementTimeoutInSecondsList.Initializer"></a>
 
 ```java
@@ -31410,6 +31610,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersStatementTimeoutInSecondsOutputReference <a name="UserParametersStatementTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.user.UserParametersStatementTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStatementTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -31733,6 +31935,8 @@ public UserParametersStatementTimeoutInSeconds getInternalValue();
 
 ### UserParametersStrictJsonOutputList <a name="UserParametersStrictJsonOutputList" id="@cdktn/provider-snowflake.user.UserParametersStrictJsonOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStrictJsonOutputList.Initializer"></a>
 
 ```java
@@ -31881,6 +32085,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersStrictJsonOutputOutputReference <a name="UserParametersStrictJsonOutputOutputReference" id="@cdktn/provider-snowflake.user.UserParametersStrictJsonOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersStrictJsonOutputOutputReference.Initializer"></a>
 
@@ -32204,6 +32410,8 @@ public UserParametersStrictJsonOutput getInternalValue();
 
 ### UserParametersTimeInputFormatList <a name="UserParametersTimeInputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimeInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimeInputFormatList.Initializer"></a>
 
 ```java
@@ -32352,6 +32560,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimeInputFormatOutputReference <a name="UserParametersTimeInputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimeInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimeInputFormatOutputReference.Initializer"></a>
 
@@ -32675,6 +32885,8 @@ public UserParametersTimeInputFormat getInternalValue();
 
 ### UserParametersTimeOutputFormatList <a name="UserParametersTimeOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimeOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimeOutputFormatList.Initializer"></a>
 
 ```java
@@ -32823,6 +33035,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimeOutputFormatOutputReference <a name="UserParametersTimeOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimeOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimeOutputFormatOutputReference.Initializer"></a>
 
@@ -33146,6 +33360,8 @@ public UserParametersTimeOutputFormat getInternalValue();
 
 ### UserParametersTimestampDayIsAlways24HList <a name="UserParametersTimestampDayIsAlways24HList" id="@cdktn/provider-snowflake.user.UserParametersTimestampDayIsAlways24HList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampDayIsAlways24HList.Initializer"></a>
 
 ```java
@@ -33294,6 +33510,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampDayIsAlways24HOutputReference <a name="UserParametersTimestampDayIsAlways24HOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampDayIsAlways24HOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampDayIsAlways24HOutputReference.Initializer"></a>
 
@@ -33617,6 +33835,8 @@ public UserParametersTimestampDayIsAlways24H getInternalValue();
 
 ### UserParametersTimestampInputFormatList <a name="UserParametersTimestampInputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimestampInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampInputFormatList.Initializer"></a>
 
 ```java
@@ -33765,6 +33985,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampInputFormatOutputReference <a name="UserParametersTimestampInputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampInputFormatOutputReference.Initializer"></a>
 
@@ -34088,6 +34310,8 @@ public UserParametersTimestampInputFormat getInternalValue();
 
 ### UserParametersTimestampLtzOutputFormatList <a name="UserParametersTimestampLtzOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimestampLtzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampLtzOutputFormatList.Initializer"></a>
 
 ```java
@@ -34236,6 +34460,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampLtzOutputFormatOutputReference <a name="UserParametersTimestampLtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampLtzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampLtzOutputFormatOutputReference.Initializer"></a>
 
@@ -34559,6 +34785,8 @@ public UserParametersTimestampLtzOutputFormat getInternalValue();
 
 ### UserParametersTimestampNtzOutputFormatList <a name="UserParametersTimestampNtzOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimestampNtzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampNtzOutputFormatList.Initializer"></a>
 
 ```java
@@ -34707,6 +34935,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampNtzOutputFormatOutputReference <a name="UserParametersTimestampNtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampNtzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampNtzOutputFormatOutputReference.Initializer"></a>
 
@@ -35030,6 +35260,8 @@ public UserParametersTimestampNtzOutputFormat getInternalValue();
 
 ### UserParametersTimestampOutputFormatList <a name="UserParametersTimestampOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimestampOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampOutputFormatList.Initializer"></a>
 
 ```java
@@ -35178,6 +35410,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampOutputFormatOutputReference <a name="UserParametersTimestampOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampOutputFormatOutputReference.Initializer"></a>
 
@@ -35501,6 +35735,8 @@ public UserParametersTimestampOutputFormat getInternalValue();
 
 ### UserParametersTimestampTypeMappingList <a name="UserParametersTimestampTypeMappingList" id="@cdktn/provider-snowflake.user.UserParametersTimestampTypeMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampTypeMappingList.Initializer"></a>
 
 ```java
@@ -35649,6 +35885,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampTypeMappingOutputReference <a name="UserParametersTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -35972,6 +36210,8 @@ public UserParametersTimestampTypeMapping getInternalValue();
 
 ### UserParametersTimestampTzOutputFormatList <a name="UserParametersTimestampTzOutputFormatList" id="@cdktn/provider-snowflake.user.UserParametersTimestampTzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampTzOutputFormatList.Initializer"></a>
 
 ```java
@@ -36120,6 +36360,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimestampTzOutputFormatOutputReference <a name="UserParametersTimestampTzOutputFormatOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimestampTzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimestampTzOutputFormatOutputReference.Initializer"></a>
 
@@ -36443,6 +36685,8 @@ public UserParametersTimestampTzOutputFormat getInternalValue();
 
 ### UserParametersTimezoneList <a name="UserParametersTimezoneList" id="@cdktn/provider-snowflake.user.UserParametersTimezoneList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimezoneList.Initializer"></a>
 
 ```java
@@ -36591,6 +36835,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTimezoneOutputReference <a name="UserParametersTimezoneOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTimezoneOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTimezoneOutputReference.Initializer"></a>
 
@@ -36914,6 +37160,8 @@ public UserParametersTimezone getInternalValue();
 
 ### UserParametersTraceLevelList <a name="UserParametersTraceLevelList" id="@cdktn/provider-snowflake.user.UserParametersTraceLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTraceLevelList.Initializer"></a>
 
 ```java
@@ -37062,6 +37310,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTraceLevelOutputReference <a name="UserParametersTraceLevelOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTraceLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTraceLevelOutputReference.Initializer"></a>
 
@@ -37385,6 +37635,8 @@ public UserParametersTraceLevel getInternalValue();
 
 ### UserParametersTransactionAbortOnErrorList <a name="UserParametersTransactionAbortOnErrorList" id="@cdktn/provider-snowflake.user.UserParametersTransactionAbortOnErrorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTransactionAbortOnErrorList.Initializer"></a>
 
 ```java
@@ -37533,6 +37785,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTransactionAbortOnErrorOutputReference <a name="UserParametersTransactionAbortOnErrorOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTransactionAbortOnErrorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTransactionAbortOnErrorOutputReference.Initializer"></a>
 
@@ -37856,6 +38110,8 @@ public UserParametersTransactionAbortOnError getInternalValue();
 
 ### UserParametersTransactionDefaultIsolationLevelList <a name="UserParametersTransactionDefaultIsolationLevelList" id="@cdktn/provider-snowflake.user.UserParametersTransactionDefaultIsolationLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTransactionDefaultIsolationLevelList.Initializer"></a>
 
 ```java
@@ -38004,6 +38260,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTransactionDefaultIsolationLevelOutputReference <a name="UserParametersTransactionDefaultIsolationLevelOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTransactionDefaultIsolationLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTransactionDefaultIsolationLevelOutputReference.Initializer"></a>
 
@@ -38327,6 +38585,8 @@ public UserParametersTransactionDefaultIsolationLevel getInternalValue();
 
 ### UserParametersTwoDigitCenturyStartList <a name="UserParametersTwoDigitCenturyStartList" id="@cdktn/provider-snowflake.user.UserParametersTwoDigitCenturyStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTwoDigitCenturyStartList.Initializer"></a>
 
 ```java
@@ -38475,6 +38735,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersTwoDigitCenturyStartOutputReference <a name="UserParametersTwoDigitCenturyStartOutputReference" id="@cdktn/provider-snowflake.user.UserParametersTwoDigitCenturyStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersTwoDigitCenturyStartOutputReference.Initializer"></a>
 
@@ -38798,6 +39060,8 @@ public UserParametersTwoDigitCenturyStart getInternalValue();
 
 ### UserParametersUnsupportedDdlActionList <a name="UserParametersUnsupportedDdlActionList" id="@cdktn/provider-snowflake.user.UserParametersUnsupportedDdlActionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersUnsupportedDdlActionList.Initializer"></a>
 
 ```java
@@ -38946,6 +39210,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersUnsupportedDdlActionOutputReference <a name="UserParametersUnsupportedDdlActionOutputReference" id="@cdktn/provider-snowflake.user.UserParametersUnsupportedDdlActionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersUnsupportedDdlActionOutputReference.Initializer"></a>
 
@@ -39269,6 +39535,8 @@ public UserParametersUnsupportedDdlAction getInternalValue();
 
 ### UserParametersUseCachedResultList <a name="UserParametersUseCachedResultList" id="@cdktn/provider-snowflake.user.UserParametersUseCachedResultList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersUseCachedResultList.Initializer"></a>
 
 ```java
@@ -39417,6 +39685,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersUseCachedResultOutputReference <a name="UserParametersUseCachedResultOutputReference" id="@cdktn/provider-snowflake.user.UserParametersUseCachedResultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersUseCachedResultOutputReference.Initializer"></a>
 
@@ -39740,6 +40010,8 @@ public UserParametersUseCachedResult getInternalValue();
 
 ### UserParametersWeekOfYearPolicyList <a name="UserParametersWeekOfYearPolicyList" id="@cdktn/provider-snowflake.user.UserParametersWeekOfYearPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersWeekOfYearPolicyList.Initializer"></a>
 
 ```java
@@ -39888,6 +40160,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersWeekOfYearPolicyOutputReference <a name="UserParametersWeekOfYearPolicyOutputReference" id="@cdktn/provider-snowflake.user.UserParametersWeekOfYearPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersWeekOfYearPolicyOutputReference.Initializer"></a>
 
@@ -40211,6 +40485,8 @@ public UserParametersWeekOfYearPolicy getInternalValue();
 
 ### UserParametersWeekStartList <a name="UserParametersWeekStartList" id="@cdktn/provider-snowflake.user.UserParametersWeekStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersWeekStartList.Initializer"></a>
 
 ```java
@@ -40359,6 +40635,8 @@ public java.lang.String getFqn();
 
 
 ### UserParametersWeekStartOutputReference <a name="UserParametersWeekStartOutputReference" id="@cdktn/provider-snowflake.user.UserParametersWeekStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserParametersWeekStartOutputReference.Initializer"></a>
 
@@ -40682,6 +40960,8 @@ public UserParametersWeekStart getInternalValue();
 
 ### UserShowOutputList <a name="UserShowOutputList" id="@cdktn/provider-snowflake.user.UserShowOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserShowOutputList.Initializer"></a>
 
 ```java
@@ -40830,6 +41110,8 @@ public java.lang.String getFqn();
 
 
 ### UserShowOutputOutputReference <a name="UserShowOutputOutputReference" id="@cdktn/provider-snowflake.user.UserShowOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserShowOutputOutputReference.Initializer"></a>
 
@@ -41416,6 +41698,8 @@ public UserShowOutput getInternalValue();
 
 
 ### UserTimeoutsOutputReference <a name="UserTimeoutsOutputReference" id="@cdktn/provider-snowflake.user.UserTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.user.UserTimeoutsOutputReference.Initializer"></a>
 

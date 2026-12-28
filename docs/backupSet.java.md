@@ -4,7 +4,9 @@
 
 ### BackupSet <a name="BackupSet" id="@cdktn/provider-snowflake.backupSet.BackupSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set snowflake_backup_set}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set | snowflake_backup_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSet.Initializer"></a>
 
@@ -53,7 +55,7 @@ BackupSet.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.forDynamicTable">forDynamicTable</a></code> | <code>java.lang.String</code> | Specifies the dynamic table this backup set backs up (`FOR DYNAMIC TABLE`). |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.forSchema">forSchema</a></code> | <code>java.lang.String</code> | Specifies the schema this backup set backs up (`FOR SCHEMA`). |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.forTable">forTable</a></code> | <code>java.lang.String</code> | Specifies the table this backup set backs up (`FOR TABLE`). |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id BackupSet#id}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id \| BackupSet#id}. |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSet.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts">BackupSetTimeouts</a></code> | timeouts block. |
 
 ---
@@ -126,7 +128,7 @@ The database in which to create the backup set.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#database BackupSet#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#database | BackupSet#database}
 
 ---
 
@@ -138,7 +140,7 @@ Specifies the identifier for the backup set;
 
 must be unique for the schema in which the backup set is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#name BackupSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#name | BackupSet#name}
 
 ---
 
@@ -150,7 +152,7 @@ The schema in which to create the backup set.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#schema BackupSet#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#schema | BackupSet#schema}
 
 ---
 
@@ -162,7 +164,7 @@ Specifies the backup policy for the set.
 
 It can be omitted at creation and attached later. FORCE overwrites an existing policy only when that policy has no retention lock. An attached policy cannot be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#backup_policy BackupSet#backup_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#backup_policy | BackupSet#backup_policy}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the backup set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#comment BackupSet#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#comment | BackupSet#comment}
 
 ---
 
@@ -184,7 +186,7 @@ Specifies the database this backup set backs up (`FOR DATABASE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_database BackupSet#for_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_database | BackupSet#for_database}
 
 ---
 
@@ -196,7 +198,7 @@ Specifies the dynamic table this backup set backs up (`FOR DYNAMIC TABLE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_dynamic_table BackupSet#for_dynamic_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_dynamic_table | BackupSet#for_dynamic_table}
 
 ---
 
@@ -208,7 +210,7 @@ Specifies the schema this backup set backs up (`FOR SCHEMA`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_schema BackupSet#for_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_schema | BackupSet#for_schema}
 
 ---
 
@@ -220,7 +222,7 @@ Specifies the table this backup set backs up (`FOR TABLE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_table BackupSet#for_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_table | BackupSet#for_table}
 
 ---
 
@@ -228,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id BackupSet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id | BackupSet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -241,7 +243,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#timeouts BackupSet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#timeouts | BackupSet#timeouts}
 
 ---
 
@@ -794,7 +796,7 @@ The construct id used in the generated config for the BackupSet to import.
 
 The id of the existing BackupSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1313,7 +1315,7 @@ BackupSetConfig.builder()
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.forDynamicTable">forDynamicTable</a></code> | <code>java.lang.String</code> | Specifies the dynamic table this backup set backs up (`FOR DYNAMIC TABLE`). |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.forSchema">forSchema</a></code> | <code>java.lang.String</code> | Specifies the schema this backup set backs up (`FOR SCHEMA`). |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.forTable">forTable</a></code> | <code>java.lang.String</code> | Specifies the table this backup set backs up (`FOR TABLE`). |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id BackupSet#id}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id \| BackupSet#id}. |
 | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts">BackupSetTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1400,7 +1402,7 @@ The database in which to create the backup set.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#database BackupSet#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#database | BackupSet#database}
 
 ---
 
@@ -1416,7 +1418,7 @@ Specifies the identifier for the backup set;
 
 must be unique for the schema in which the backup set is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#name BackupSet#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#name | BackupSet#name}
 
 ---
 
@@ -1432,7 +1434,7 @@ The schema in which to create the backup set.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#schema BackupSet#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#schema | BackupSet#schema}
 
 ---
 
@@ -1448,7 +1450,7 @@ Specifies the backup policy for the set.
 
 It can be omitted at creation and attached later. FORCE overwrites an existing policy only when that policy has no retention lock. An attached policy cannot be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#backup_policy BackupSet#backup_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#backup_policy | BackupSet#backup_policy}
 
 ---
 
@@ -1462,7 +1464,7 @@ public java.lang.String getComment();
 
 Specifies a comment for the backup set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#comment BackupSet#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#comment | BackupSet#comment}
 
 ---
 
@@ -1478,7 +1480,7 @@ Specifies the database this backup set backs up (`FOR DATABASE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_database BackupSet#for_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_database | BackupSet#for_database}
 
 ---
 
@@ -1494,7 +1496,7 @@ Specifies the dynamic table this backup set backs up (`FOR DYNAMIC TABLE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_dynamic_table BackupSet#for_dynamic_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_dynamic_table | BackupSet#for_dynamic_table}
 
 ---
 
@@ -1510,7 +1512,7 @@ Specifies the schema this backup set backs up (`FOR SCHEMA`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_schema BackupSet#for_schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_schema | BackupSet#for_schema}
 
 ---
 
@@ -1526,7 +1528,7 @@ Specifies the table this backup set backs up (`FOR TABLE`).
 
 Exactly one of the four targets is set, and the target cannot be changed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_table BackupSet#for_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#for_table | BackupSet#for_table}
 
 ---
 
@@ -1538,7 +1540,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id BackupSet#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#id | BackupSet#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1555,7 +1557,7 @@ public BackupSetTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#timeouts BackupSet#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#timeouts | BackupSet#timeouts}
 
 ---
 
@@ -1602,10 +1604,10 @@ BackupSetTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#create BackupSet#create}. |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#delete BackupSet#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#read BackupSet#read}. |
-| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#update BackupSet#update}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#create \| BackupSet#create}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#delete \| BackupSet#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#read \| BackupSet#read}. |
+| <code><a href="#@cdktn/provider-snowflake.backupSet.BackupSetTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#update \| BackupSet#update}. |
 
 ---
 
@@ -1617,7 +1619,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#create BackupSet#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#create | BackupSet#create}.
 
 ---
 
@@ -1629,7 +1631,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#delete BackupSet#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#delete | BackupSet#delete}.
 
 ---
 
@@ -1641,7 +1643,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#read BackupSet#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#read | BackupSet#read}.
 
 ---
 
@@ -1653,13 +1655,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#update BackupSet#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_set#update | BackupSet#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BackupSetDescribeOutputList <a name="BackupSetDescribeOutputList" id="@cdktn/provider-snowflake.backupSet.BackupSetDescribeOutputList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSetDescribeOutputList.Initializer"></a>
 
@@ -1809,6 +1813,8 @@ public java.lang.String getFqn();
 
 
 ### BackupSetDescribeOutputOutputReference <a name="BackupSetDescribeOutputOutputReference" id="@cdktn/provider-snowflake.backupSet.BackupSetDescribeOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSetDescribeOutputOutputReference.Initializer"></a>
 
@@ -2242,6 +2248,8 @@ public BackupSetDescribeOutput getInternalValue();
 
 ### BackupSetShowOutputList <a name="BackupSetShowOutputList" id="@cdktn/provider-snowflake.backupSet.BackupSetShowOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSetShowOutputList.Initializer"></a>
 
 ```java
@@ -2390,6 +2398,8 @@ public java.lang.String getFqn();
 
 
 ### BackupSetShowOutputOutputReference <a name="BackupSetShowOutputOutputReference" id="@cdktn/provider-snowflake.backupSet.BackupSetShowOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSetShowOutputOutputReference.Initializer"></a>
 
@@ -2822,6 +2832,8 @@ public BackupSetShowOutput getInternalValue();
 
 
 ### BackupSetTimeoutsOutputReference <a name="BackupSetTimeoutsOutputReference" id="@cdktn/provider-snowflake.backupSet.BackupSetTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupSet.BackupSetTimeoutsOutputReference.Initializer"></a>
 

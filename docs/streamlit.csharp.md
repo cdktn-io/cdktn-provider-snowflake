@@ -4,7 +4,9 @@
 
 ### Streamlit <a name="Streamlit" id="@cdktn/provider-snowflake.streamlit.Streamlit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit snowflake_streamlit}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit | snowflake_streamlit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.Streamlit.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the Streamlit to import.
 
 The id of the existing Streamlit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1127,7 +1129,7 @@ new StreamlitConfig {
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the streamlit. |
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.directoryLocation">DirectoryLocation</a></code> | <code>string</code> | Specifies the full path to the named stage containing the Streamlit Python files, media files, and the environment.yml file. |
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.externalAccessIntegrations">ExternalAccessIntegrations</a></code> | <code>string[]</code> | External access integrations connected to the Streamlit. |
-| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#id Streamlit#id}. |
+| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#id \| Streamlit#id}. |
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.queryWarehouse">QueryWarehouse</a></code> | <code>string</code> | Specifies the warehouse where SQL queries issued by the Streamlit application are run. |
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts">StreamlitTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitConfig.property.title">Title</a></code> | <code>string</code> | Specifies a title for the Streamlit app to display in Snowsight. |
@@ -1214,7 +1216,7 @@ public string Database { get; set; }
 
 The database in which to create the streamlit Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#database Streamlit#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#database | Streamlit#database}
 
 ---
 
@@ -1228,7 +1230,7 @@ public string MainFile { get; set; }
 
 Specifies the filename of the Streamlit Python application. This filename is relative to the value of `directory_location`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#main_file Streamlit#main_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#main_file | Streamlit#main_file}
 
 ---
 
@@ -1242,7 +1244,7 @@ public string Name { get; set; }
 
 String that specifies the identifier (i.e. name) for the streamlit; must be unique in your account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#name Streamlit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#name | Streamlit#name}
 
 ---
 
@@ -1258,7 +1260,7 @@ The schema in which to create the streamlit.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#schema Streamlit#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#schema | Streamlit#schema}
 
 ---
 
@@ -1272,7 +1274,7 @@ public string Stage { get; set; }
 
 The stage in which streamlit files are located. For more information about this resource, see [docs](./stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#stage Streamlit#stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#stage | Streamlit#stage}
 
 ---
 
@@ -1286,7 +1288,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the streamlit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#comment Streamlit#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#comment | Streamlit#comment}
 
 ---
 
@@ -1300,7 +1302,7 @@ public string DirectoryLocation { get; set; }
 
 Specifies the full path to the named stage containing the Streamlit Python files, media files, and the environment.yml file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#directory_location Streamlit#directory_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#directory_location | Streamlit#directory_location}
 
 ---
 
@@ -1314,7 +1316,7 @@ public string[] ExternalAccessIntegrations { get; set; }
 
 External access integrations connected to the Streamlit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#external_access_integrations Streamlit#external_access_integrations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#external_access_integrations | Streamlit#external_access_integrations}
 
 ---
 
@@ -1326,7 +1328,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#id Streamlit#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#id | Streamlit#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1345,7 +1347,7 @@ Specifies the warehouse where SQL queries issued by the Streamlit application ar
 
 Due to Snowflake limitations warehouse identifier can consist of only upper-cased letters. For more information about this resource, see [docs](./warehouse).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#query_warehouse Streamlit#query_warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#query_warehouse | Streamlit#query_warehouse}
 
 ---
 
@@ -1359,7 +1361,7 @@ public StreamlitTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#timeouts Streamlit#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#timeouts | Streamlit#timeouts}
 
 ---
 
@@ -1373,7 +1375,7 @@ public string Title { get; set; }
 
 Specifies a title for the Streamlit app to display in Snowsight.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#title Streamlit#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#title | Streamlit#title}
 
 ---
 
@@ -1422,10 +1424,10 @@ new StreamlitTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#create Streamlit#create}. |
-| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#delete Streamlit#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#read Streamlit#read}. |
-| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#update Streamlit#update}. |
+| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#create \| Streamlit#create}. |
+| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#delete \| Streamlit#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#read \| Streamlit#read}. |
+| <code><a href="#@cdktn/provider-snowflake.streamlit.StreamlitTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#update \| Streamlit#update}. |
 
 ---
 
@@ -1437,7 +1439,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#create Streamlit#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#create | Streamlit#create}.
 
 ---
 
@@ -1449,7 +1451,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#delete Streamlit#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#delete | Streamlit#delete}.
 
 ---
 
@@ -1461,7 +1463,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#read Streamlit#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#read | Streamlit#read}.
 
 ---
 
@@ -1473,13 +1475,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#update Streamlit#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/streamlit#update | Streamlit#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StreamlitDescribeOutputList <a name="StreamlitDescribeOutputList" id="@cdktn/provider-snowflake.streamlit.StreamlitDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.StreamlitDescribeOutputList.Initializer"></a>
 
@@ -1629,6 +1633,8 @@ public string Fqn { get; }
 
 
 ### StreamlitDescribeOutputOutputReference <a name="StreamlitDescribeOutputOutputReference" id="@cdktn/provider-snowflake.streamlit.StreamlitDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.StreamlitDescribeOutputOutputReference.Initializer"></a>
 
@@ -2018,6 +2024,8 @@ public StreamlitDescribeOutput InternalValue { get; }
 
 ### StreamlitShowOutputList <a name="StreamlitShowOutputList" id="@cdktn/provider-snowflake.streamlit.StreamlitShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.StreamlitShowOutputList.Initializer"></a>
 
 ```csharp
@@ -2166,6 +2174,8 @@ public string Fqn { get; }
 
 
 ### StreamlitShowOutputOutputReference <a name="StreamlitShowOutputOutputReference" id="@cdktn/provider-snowflake.streamlit.StreamlitShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.StreamlitShowOutputOutputReference.Initializer"></a>
 
@@ -2543,6 +2553,8 @@ public StreamlitShowOutput InternalValue { get; }
 
 
 ### StreamlitTimeoutsOutputReference <a name="StreamlitTimeoutsOutputReference" id="@cdktn/provider-snowflake.streamlit.StreamlitTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.streamlit.StreamlitTimeoutsOutputReference.Initializer"></a>
 

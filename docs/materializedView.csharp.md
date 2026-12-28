@@ -4,7 +4,9 @@
 
 ### MaterializedView <a name="MaterializedView" id="@cdktn/provider-snowflake.materializedView.MaterializedView"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view snowflake_materialized_view}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view | snowflake_materialized_view}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.materializedView.MaterializedView.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the MaterializedView to import
 
 The id of the existing MaterializedView that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1086,7 +1088,7 @@ new MaterializedViewConfig {
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.statement">Statement</a></code> | <code>string</code> | Specifies the query used to create the view. |
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.warehouse">Warehouse</a></code> | <code>string</code> | The warehouse name. |
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the view. |
-| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#id MaterializedView#id}. |
+| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#id \| MaterializedView#id}. |
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.isSecure">IsSecure</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | (Default: `false`) Specifies that the view is secure. |
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.orReplace">OrReplace</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | (Default: `false`) Specifies whether to use CREATE OR REPLACE when creating the materialized view. |
 | <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewConfig.property.tag">Tag</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTag">MaterializedViewTag</a>[]</code> | tag block. |
@@ -1174,7 +1176,7 @@ public string Database { get; set; }
 
 The database in which to create the view. Don't use the | character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#database MaterializedView#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#database | MaterializedView#database}
 
 ---
 
@@ -1188,7 +1190,7 @@ public string Name { get; set; }
 
 Specifies the identifier for the view; must be unique for the schema in which the view is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#name MaterializedView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#name | MaterializedView#name}
 
 ---
 
@@ -1202,7 +1204,7 @@ public string Schema { get; set; }
 
 The schema in which to create the view. Don't use the | character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#schema MaterializedView#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#schema | MaterializedView#schema}
 
 ---
 
@@ -1218,7 +1220,7 @@ Specifies the query used to create the view.
 
 Changing this value will trigger a drop and recreate of the materialized view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#statement MaterializedView#statement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#statement | MaterializedView#statement}
 
 ---
 
@@ -1232,7 +1234,7 @@ public string Warehouse { get; set; }
 
 The warehouse name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#warehouse MaterializedView#warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#warehouse | MaterializedView#warehouse}
 
 ---
 
@@ -1246,7 +1248,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the view.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#comment MaterializedView#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#comment | MaterializedView#comment}
 
 ---
 
@@ -1258,7 +1260,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#id MaterializedView#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#id | MaterializedView#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1275,7 +1277,7 @@ public bool|IResolvable IsSecure { get; set; }
 
 (Default: `false`) Specifies that the view is secure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#is_secure MaterializedView#is_secure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#is_secure | MaterializedView#is_secure}
 
 ---
 
@@ -1291,7 +1293,7 @@ public bool|IResolvable OrReplace { get; set; }
 
 Note: this does not enable in-place updates when other fields forcing object recreation change; such fields always trigger delete and create operations in Terraform plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#or_replace MaterializedView#or_replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#or_replace | MaterializedView#or_replace}
 
 ---
 
@@ -1305,7 +1307,7 @@ public IResolvable|MaterializedViewTag[] Tag { get; set; }
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#tag MaterializedView#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#tag | MaterializedView#tag}
 
 ---
 
@@ -1319,7 +1321,7 @@ public MaterializedViewTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#timeouts MaterializedView#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#timeouts | MaterializedView#timeouts}
 
 ---
 
@@ -1359,7 +1361,7 @@ public string Name { get; set; }
 
 Tag name, e.g. department.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#name MaterializedView#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#name | MaterializedView#name}
 
 ---
 
@@ -1373,7 +1375,7 @@ public string Value { get; set; }
 
 Tag value, e.g. marketing_info.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#value MaterializedView#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#value | MaterializedView#value}
 
 ---
 
@@ -1387,7 +1389,7 @@ public string Database { get; set; }
 
 Name of the database that the tag was created in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#database MaterializedView#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#database | MaterializedView#database}
 
 ---
 
@@ -1401,7 +1403,7 @@ public string Schema { get; set; }
 
 Name of the schema that the tag was created in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#schema MaterializedView#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#schema | MaterializedView#schema}
 
 ---
 
@@ -1424,10 +1426,10 @@ new MaterializedViewTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#create MaterializedView#create}. |
-| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#delete MaterializedView#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#read MaterializedView#read}. |
-| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#update MaterializedView#update}. |
+| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#create \| MaterializedView#create}. |
+| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#delete \| MaterializedView#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#read \| MaterializedView#read}. |
+| <code><a href="#@cdktn/provider-snowflake.materializedView.MaterializedViewTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#update \| MaterializedView#update}. |
 
 ---
 
@@ -1439,7 +1441,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#create MaterializedView#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#create | MaterializedView#create}.
 
 ---
 
@@ -1451,7 +1453,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#delete MaterializedView#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#delete | MaterializedView#delete}.
 
 ---
 
@@ -1463,7 +1465,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#read MaterializedView#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#read | MaterializedView#read}.
 
 ---
 
@@ -1475,13 +1477,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#update MaterializedView#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/materialized_view#update | MaterializedView#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MaterializedViewTagList <a name="MaterializedViewTagList" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTagList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTagList.Initializer"></a>
 
@@ -1642,6 +1646,8 @@ public IResolvable|MaterializedViewTag[] InternalValue { get; }
 
 
 ### MaterializedViewTagOutputReference <a name="MaterializedViewTagOutputReference" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTagOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTagOutputReference.Initializer"></a>
 
@@ -2011,6 +2017,8 @@ public IResolvable|MaterializedViewTag InternalValue { get; }
 
 
 ### MaterializedViewTimeoutsOutputReference <a name="MaterializedViewTimeoutsOutputReference" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.materializedView.MaterializedViewTimeoutsOutputReference.Initializer"></a>
 
