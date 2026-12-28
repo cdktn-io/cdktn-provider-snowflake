@@ -4,7 +4,9 @@
 
 ### PrimaryConnection <a name="PrimaryConnection" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection snowflake_primary_connection}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection | snowflake_primary_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnection.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the PrimaryConnection to impor
 
 The id of the existing PrimaryConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -940,7 +942,7 @@ new PrimaryConnectionConfig {
 | <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.name">Name</a></code> | <code>string</code> | String that specifies the identifier (i.e. name) for the connection. Must start with an alphabetic character and may only contain letters, decimal digits (0-9), and underscores (_). For a primary connection, the name must be unique across connection names and account names in the organization.  Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `\|`, `.`, `"`. |
 | <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the connection. |
 | <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.enableFailoverToAccounts">EnableFailoverToAccounts</a></code> | <code>string[]</code> | Enables failover for given connection to provided accounts. |
-| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#id PrimaryConnection#id}. |
+| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#id \| PrimaryConnection#id}. |
 | <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts">PrimaryConnectionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1025,7 +1027,7 @@ public string Name { get; set; }
 
 String that specifies the identifier (i.e. name) for the connection. Must start with an alphabetic character and may only contain letters, decimal digits (0-9), and underscores (_). For a primary connection, the name must be unique across connection names and account names in the organization.  Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#name PrimaryConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#name | PrimaryConnection#name}
 
 ---
 
@@ -1039,7 +1041,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#comment PrimaryConnection#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#comment | PrimaryConnection#comment}
 
 ---
 
@@ -1055,7 +1057,7 @@ Enables failover for given connection to provided accounts.
 
 Specifies a list of accounts in your organization where a secondary connection for this primary connection can be promoted to serve as the primary connection. Include your organization name for each account in the list. For more information about this resource, see [docs](./account).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#enable_failover_to_accounts PrimaryConnection#enable_failover_to_accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#enable_failover_to_accounts | PrimaryConnection#enable_failover_to_accounts}
 
 ---
 
@@ -1067,7 +1069,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#id PrimaryConnection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#id | PrimaryConnection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1084,7 +1086,7 @@ public PrimaryConnectionTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#timeouts PrimaryConnection#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#timeouts | PrimaryConnection#timeouts}
 
 ---
 
@@ -1120,10 +1122,10 @@ new PrimaryConnectionTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#create PrimaryConnection#create}. |
-| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#delete PrimaryConnection#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#read PrimaryConnection#read}. |
-| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#update PrimaryConnection#update}. |
+| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#create \| PrimaryConnection#create}. |
+| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#delete \| PrimaryConnection#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#read \| PrimaryConnection#read}. |
+| <code><a href="#@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#update \| PrimaryConnection#update}. |
 
 ---
 
@@ -1135,7 +1137,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#create PrimaryConnection#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#create | PrimaryConnection#create}.
 
 ---
 
@@ -1147,7 +1149,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#delete PrimaryConnection#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#delete | PrimaryConnection#delete}.
 
 ---
 
@@ -1159,7 +1161,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#read PrimaryConnection#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#read | PrimaryConnection#read}.
 
 ---
 
@@ -1171,13 +1173,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#update PrimaryConnection#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/primary_connection#update | PrimaryConnection#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PrimaryConnectionShowOutputList <a name="PrimaryConnectionShowOutputList" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionShowOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionShowOutputList.Initializer"></a>
 
@@ -1327,6 +1331,8 @@ public string Fqn { get; }
 
 
 ### PrimaryConnectionShowOutputOutputReference <a name="PrimaryConnectionShowOutputOutputReference" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionShowOutputOutputReference.Initializer"></a>
 
@@ -1726,6 +1732,8 @@ public PrimaryConnectionShowOutput InternalValue { get; }
 
 
 ### PrimaryConnectionTimeoutsOutputReference <a name="PrimaryConnectionTimeoutsOutputReference" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.primaryConnection.PrimaryConnectionTimeoutsOutputReference.Initializer"></a>
 

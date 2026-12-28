@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationInboundAzureStorageQueue <a name="NotificationIntegrationInboundAzureStorageQueue" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue snowflake_notification_integration_inbound_azure_storage_queue}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue | snowflake_notification_integration_inbound_azure_storage_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer"></a>
 
@@ -48,7 +50,7 @@ notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAz
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether the notification integration is enabled. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.name">name</a></code> | <code>str</code> | Specifies the identifier for the notification integration inbound azure storage queue; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.comment">comment</a></code> | <code>str</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id NotificationIntegrationInboundAzureStorageQueue#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id \| NotificationIntegrationInboundAzureStorageQueue#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts">NotificationIntegrationInboundAzureStorageQueueTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueue.Initializer.parameter.usePrivatelinkEndpoint">use_privatelink_endpoint</a></code> | <code>str</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to use private connectivity to the queue. |
 
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 Specifies the URL of the Azure Queue Storage queue that receives the Event Grid notifications, in the format `https://<storage_queue_account>.queue.core.windows.net/<storage_queue_name>`. One integration supports one queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_storage_queue_primary_uri NotificationIntegrationInboundAzureStorageQueue#azure_storage_queue_primary_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_storage_queue_primary_uri | NotificationIntegrationInboundAzureStorageQueue#azure_storage_queue_primary_uri}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the ID of the Azure Active Directory tenant that Snowflake uses to generate the consent URL for the Event Grid subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_tenant_id NotificationIntegrationInboundAzureStorageQueue#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_tenant_id | NotificationIntegrationInboundAzureStorageQueue#azure_tenant_id}
 
 ---
 
@@ -142,7 +144,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#enabled NotificationIntegrationInboundAzureStorageQueue#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#enabled | NotificationIntegrationInboundAzureStorageQueue#enabled}
 
 ---
 
@@ -154,7 +156,7 @@ Specifies the identifier for the notification integration inbound azure storage 
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#name NotificationIntegrationInboundAzureStorageQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#name | NotificationIntegrationInboundAzureStorageQueue#name}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#comment NotificationIntegrationInboundAzureStorageQueue#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#comment | NotificationIntegrationInboundAzureStorageQueue#comment}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id NotificationIntegrationInboundAzureStorageQueue#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id | NotificationIntegrationInboundAzureStorageQueue#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -185,7 +187,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#timeouts NotificationIntegrationInboundAzureStorageQueue#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#timeouts | NotificationIntegrationInboundAzureStorageQueue#timeouts}
 
 ---
 
@@ -197,7 +199,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#use_privatelink_endpoint NotificationIntegrationInboundAzureStorageQueue#use_privatelink_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#use_privatelink_endpoint | NotificationIntegrationInboundAzureStorageQueue#use_privatelink_endpoint}
 
 ---
 
@@ -639,7 +641,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create NotificationIntegrationInboundAzureStorageQueue#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create | NotificationIntegrationInboundAzureStorageQueue#create}.
 
 ---
 
@@ -647,7 +649,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete NotificationIntegrationInboundAzureStorageQueue#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete | NotificationIntegrationInboundAzureStorageQueue#delete}.
 
 ---
 
@@ -655,7 +657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read NotificationIntegrationInboundAzureStorageQueue#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read | NotificationIntegrationInboundAzureStorageQueue#read}.
 
 ---
 
@@ -663,7 +665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update NotificationIntegrationInboundAzureStorageQueue#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update | NotificationIntegrationInboundAzureStorageQueue#update}.
 
 ---
 
@@ -805,7 +807,7 @@ The construct id used in the generated config for the NotificationIntegrationInb
 
 The id of the existing NotificationIntegrationInboundAzureStorageQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1262,7 +1264,7 @@ notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAz
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.enabled">enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Specifies whether the notification integration is enabled. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.name">name</a></code> | <code>str</code> | Specifies the identifier for the notification integration inbound azure storage queue; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.comment">comment</a></code> | <code>str</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id NotificationIntegrationInboundAzureStorageQueue#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id \| NotificationIntegrationInboundAzureStorageQueue#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts">NotificationIntegrationInboundAzureStorageQueueTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueConfig.property.usePrivatelinkEndpoint">use_privatelink_endpoint</a></code> | <code>str</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether to use private connectivity to the queue. |
 
@@ -1348,7 +1350,7 @@ azure_storage_queue_primary_uri: str
 
 Specifies the URL of the Azure Queue Storage queue that receives the Event Grid notifications, in the format `https://<storage_queue_account>.queue.core.windows.net/<storage_queue_name>`. One integration supports one queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_storage_queue_primary_uri NotificationIntegrationInboundAzureStorageQueue#azure_storage_queue_primary_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_storage_queue_primary_uri | NotificationIntegrationInboundAzureStorageQueue#azure_storage_queue_primary_uri}
 
 ---
 
@@ -1362,7 +1364,7 @@ azure_tenant_id: str
 
 Specifies the ID of the Azure Active Directory tenant that Snowflake uses to generate the consent URL for the Event Grid subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_tenant_id NotificationIntegrationInboundAzureStorageQueue#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#azure_tenant_id | NotificationIntegrationInboundAzureStorageQueue#azure_tenant_id}
 
 ---
 
@@ -1378,7 +1380,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#enabled NotificationIntegrationInboundAzureStorageQueue#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#enabled | NotificationIntegrationInboundAzureStorageQueue#enabled}
 
 ---
 
@@ -1394,7 +1396,7 @@ Specifies the identifier for the notification integration inbound azure storage 
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#name NotificationIntegrationInboundAzureStorageQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#name | NotificationIntegrationInboundAzureStorageQueue#name}
 
 ---
 
@@ -1408,7 +1410,7 @@ comment: str
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#comment NotificationIntegrationInboundAzureStorageQueue#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#comment | NotificationIntegrationInboundAzureStorageQueue#comment}
 
 ---
 
@@ -1420,7 +1422,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id NotificationIntegrationInboundAzureStorageQueue#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#id | NotificationIntegrationInboundAzureStorageQueue#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1437,7 +1439,7 @@ timeouts: NotificationIntegrationInboundAzureStorageQueueTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#timeouts NotificationIntegrationInboundAzureStorageQueue#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#timeouts | NotificationIntegrationInboundAzureStorageQueue#timeouts}
 
 ---
 
@@ -1453,7 +1455,7 @@ use_privatelink_endpoint: str
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#use_privatelink_endpoint NotificationIntegrationInboundAzureStorageQueue#use_privatelink_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#use_privatelink_endpoint | NotificationIntegrationInboundAzureStorageQueue#use_privatelink_endpoint}
 
 ---
 
@@ -1498,10 +1500,10 @@ notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAz
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create NotificationIntegrationInboundAzureStorageQueue#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete NotificationIntegrationInboundAzureStorageQueue#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read NotificationIntegrationInboundAzureStorageQueue#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update NotificationIntegrationInboundAzureStorageQueue#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create \| NotificationIntegrationInboundAzureStorageQueue#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete \| NotificationIntegrationInboundAzureStorageQueue#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.read">read</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read \| NotificationIntegrationInboundAzureStorageQueue#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update \| NotificationIntegrationInboundAzureStorageQueue#update}. |
 
 ---
 
@@ -1513,7 +1515,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create NotificationIntegrationInboundAzureStorageQueue#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#create | NotificationIntegrationInboundAzureStorageQueue#create}.
 
 ---
 
@@ -1525,7 +1527,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete NotificationIntegrationInboundAzureStorageQueue#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#delete | NotificationIntegrationInboundAzureStorageQueue#delete}.
 
 ---
 
@@ -1537,7 +1539,7 @@ read: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read NotificationIntegrationInboundAzureStorageQueue#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#read | NotificationIntegrationInboundAzureStorageQueue#read}.
 
 ---
 
@@ -1549,13 +1551,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update NotificationIntegrationInboundAzureStorageQueue#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_azure_storage_queue#update | NotificationIntegrationInboundAzureStorageQueue#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationInboundAzureStorageQueueDescribeOutputList <a name="NotificationIntegrationInboundAzureStorageQueueDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueDescribeOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueDescribeOutputList.Initializer"></a>
 
@@ -1715,6 +1719,8 @@ fqn: str
 
 
 ### NotificationIntegrationInboundAzureStorageQueueDescribeOutputOutputReference <a name="NotificationIntegrationInboundAzureStorageQueueDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueDescribeOutputOutputReference.Initializer"></a>
 
@@ -2109,6 +2115,8 @@ internal_value: NotificationIntegrationInboundAzureStorageQueueDescribeOutput
 
 ### NotificationIntegrationInboundAzureStorageQueueShowOutputList <a name="NotificationIntegrationInboundAzureStorageQueueShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueShowOutputList.Initializer"></a>
 
 ```python
@@ -2267,6 +2275,8 @@ fqn: str
 
 
 ### NotificationIntegrationInboundAzureStorageQueueShowOutputOutputReference <a name="NotificationIntegrationInboundAzureStorageQueueShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueShowOutputOutputReference.Initializer"></a>
 
@@ -2638,6 +2648,8 @@ internal_value: NotificationIntegrationInboundAzureStorageQueueShowOutput
 
 
 ### NotificationIntegrationInboundAzureStorageQueueTimeoutsOutputReference <a name="NotificationIntegrationInboundAzureStorageQueueTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundAzureStorageQueue.NotificationIntegrationInboundAzureStorageQueueTimeoutsOutputReference.Initializer"></a>
 

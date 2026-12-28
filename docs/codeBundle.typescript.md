@@ -4,7 +4,9 @@
 
 ### CodeBundle <a name="CodeBundle" id="@cdktn/provider-snowflake.codeBundle.CodeBundle"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle snowflake_code_bundle}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle | snowflake_code_bundle}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundle.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the CodeBundle to import.
 
 The id of the existing CodeBundle that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,7 +968,7 @@ const codeBundleConfig: codeBundle.CodeBundleConfig = { ... }
 | <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.name">name</a></code> | <code>string</code> | Specifies the identifier for the code bundle; |
 | <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.schema">schema</a></code> | <code>string</code> | The schema in which to create the code bundle. |
 | <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.comment">comment</a></code> | <code>string</code> | Specifies a comment for the code bundle. |
-| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#id CodeBundle#id}. |
+| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#id \| CodeBundle#id}. |
 | <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts">CodeBundleTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1053,7 +1055,7 @@ The database in which to create the code bundle.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#database CodeBundle#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#database | CodeBundle#database}
 
 ---
 
@@ -1067,7 +1069,7 @@ public readonly from: string;
 
 Specifies the source that backs this code bundle: a snow://workspace/... URL, or an internal or temporary stage reference. External stages are not supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#from CodeBundle#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#from | CodeBundle#from}
 
 ---
 
@@ -1083,7 +1085,7 @@ Specifies the identifier for the code bundle;
 
 must be unique for the schema in which the code bundle is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#name CodeBundle#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#name | CodeBundle#name}
 
 ---
 
@@ -1099,7 +1101,7 @@ The schema in which to create the code bundle.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#schema CodeBundle#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#schema | CodeBundle#schema}
 
 ---
 
@@ -1113,7 +1115,7 @@ public readonly comment: string;
 
 Specifies a comment for the code bundle.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#comment CodeBundle#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#comment | CodeBundle#comment}
 
 ---
 
@@ -1125,7 +1127,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#id CodeBundle#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#id | CodeBundle#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1142,7 +1144,7 @@ public readonly timeouts: CodeBundleTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#timeouts CodeBundle#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#timeouts | CodeBundle#timeouts}
 
 ---
 
@@ -1182,10 +1184,10 @@ const codeBundleTimeouts: codeBundle.CodeBundleTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#create CodeBundle#create}. |
-| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#delete CodeBundle#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#read CodeBundle#read}. |
-| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#update CodeBundle#update}. |
+| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#create \| CodeBundle#create}. |
+| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#delete \| CodeBundle#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#read \| CodeBundle#read}. |
+| <code><a href="#@cdktn/provider-snowflake.codeBundle.CodeBundleTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#update \| CodeBundle#update}. |
 
 ---
 
@@ -1197,7 +1199,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#create CodeBundle#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#create | CodeBundle#create}.
 
 ---
 
@@ -1209,7 +1211,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#delete CodeBundle#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#delete | CodeBundle#delete}.
 
 ---
 
@@ -1221,7 +1223,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#read CodeBundle#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#read | CodeBundle#read}.
 
 ---
 
@@ -1233,13 +1235,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#update CodeBundle#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/code_bundle#update | CodeBundle#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CodeBundleDescribeOutputList <a name="CodeBundleDescribeOutputList" id="@cdktn/provider-snowflake.codeBundle.CodeBundleDescribeOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundleDescribeOutputList.Initializer"></a>
 
@@ -1389,6 +1393,8 @@ public readonly fqn: string;
 
 
 ### CodeBundleDescribeOutputOutputReference <a name="CodeBundleDescribeOutputOutputReference" id="@cdktn/provider-snowflake.codeBundle.CodeBundleDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundleDescribeOutputOutputReference.Initializer"></a>
 
@@ -1888,6 +1894,8 @@ public readonly internalValue: CodeBundleDescribeOutput;
 
 ### CodeBundleShowOutputList <a name="CodeBundleShowOutputList" id="@cdktn/provider-snowflake.codeBundle.CodeBundleShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundleShowOutputList.Initializer"></a>
 
 ```typescript
@@ -2036,6 +2044,8 @@ public readonly fqn: string;
 
 
 ### CodeBundleShowOutputOutputReference <a name="CodeBundleShowOutputOutputReference" id="@cdktn/provider-snowflake.codeBundle.CodeBundleShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundleShowOutputOutputReference.Initializer"></a>
 
@@ -2369,6 +2379,8 @@ public readonly internalValue: CodeBundleShowOutput;
 
 
 ### CodeBundleTimeoutsOutputReference <a name="CodeBundleTimeoutsOutputReference" id="@cdktn/provider-snowflake.codeBundle.CodeBundleTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.codeBundle.CodeBundleTimeoutsOutputReference.Initializer"></a>
 

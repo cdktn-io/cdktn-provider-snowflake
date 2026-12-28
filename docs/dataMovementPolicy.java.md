@@ -4,7 +4,9 @@
 
 ### DataMovementPolicy <a name="DataMovementPolicy" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy snowflake_data_movement_policy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy | snowflake_data_movement_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer"></a>
 
@@ -47,7 +49,7 @@ DataMovementPolicy.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.alertRules">alertRules</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the fully qualified names of the data movement rules that allow a data movement operation and generate an alert when the operation matches a rule. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.comment">comment</a></code> | <code>java.lang.String</code> | Specifies a comment for the data movement policy. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.enforceRules">enforceRules</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the fully qualified names of the data movement rules that block a data movement operation when the operation matches a rule. |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id DataMovementPolicy#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id \| DataMovementPolicy#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicy.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts">DataMovementPolicyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -120,7 +122,7 @@ The database in which to create the data movement policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#database DataMovementPolicy#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#database | DataMovementPolicy#database}
 
 ---
 
@@ -132,7 +134,7 @@ Specifies the identifier for the data movement policy;
 
 must be unique for the schema in which the data movement policy is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#name DataMovementPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#name | DataMovementPolicy#name}
 
 ---
 
@@ -144,7 +146,7 @@ The schema in which to create the data movement policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#schema DataMovementPolicy#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#schema | DataMovementPolicy#schema}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the fully qualified names of the data movement rules that allow a data movement operation and generate an alert when the operation matches a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#alert_rules DataMovementPolicy#alert_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#alert_rules | DataMovementPolicy#alert_rules}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the data movement policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#comment DataMovementPolicy#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#comment | DataMovementPolicy#comment}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the fully qualified names of the data movement rules that block a data movement operation when the operation matches a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#enforce_rules DataMovementPolicy#enforce_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#enforce_rules | DataMovementPolicy#enforce_rules}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id DataMovementPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id | DataMovementPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -195,7 +197,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#timeouts DataMovementPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#timeouts | DataMovementPolicy#timeouts}
 
 ---
 
@@ -727,7 +729,7 @@ The construct id used in the generated config for the DataMovementPolicy to impo
 
 The id of the existing DataMovementPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1174,7 +1176,7 @@ DataMovementPolicyConfig.builder()
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.alertRules">alertRules</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the fully qualified names of the data movement rules that allow a data movement operation and generate an alert when the operation matches a rule. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.comment">comment</a></code> | <code>java.lang.String</code> | Specifies a comment for the data movement policy. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.enforceRules">enforceRules</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the fully qualified names of the data movement rules that block a data movement operation when the operation matches a rule. |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id DataMovementPolicy#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id \| DataMovementPolicy#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts">DataMovementPolicyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1261,7 +1263,7 @@ The database in which to create the data movement policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#database DataMovementPolicy#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#database | DataMovementPolicy#database}
 
 ---
 
@@ -1277,7 +1279,7 @@ Specifies the identifier for the data movement policy;
 
 must be unique for the schema in which the data movement policy is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#name DataMovementPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#name | DataMovementPolicy#name}
 
 ---
 
@@ -1293,7 +1295,7 @@ The schema in which to create the data movement policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#schema DataMovementPolicy#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#schema | DataMovementPolicy#schema}
 
 ---
 
@@ -1307,7 +1309,7 @@ public java.util.List<java.lang.String> getAlertRules();
 
 Specifies the fully qualified names of the data movement rules that allow a data movement operation and generate an alert when the operation matches a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#alert_rules DataMovementPolicy#alert_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#alert_rules | DataMovementPolicy#alert_rules}
 
 ---
 
@@ -1321,7 +1323,7 @@ public java.lang.String getComment();
 
 Specifies a comment for the data movement policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#comment DataMovementPolicy#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#comment | DataMovementPolicy#comment}
 
 ---
 
@@ -1335,7 +1337,7 @@ public java.util.List<java.lang.String> getEnforceRules();
 
 Specifies the fully qualified names of the data movement rules that block a data movement operation when the operation matches a rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#enforce_rules DataMovementPolicy#enforce_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#enforce_rules | DataMovementPolicy#enforce_rules}
 
 ---
 
@@ -1347,7 +1349,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id DataMovementPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#id | DataMovementPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1364,7 +1366,7 @@ public DataMovementPolicyTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#timeouts DataMovementPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#timeouts | DataMovementPolicy#timeouts}
 
 ---
 
@@ -1411,10 +1413,10 @@ DataMovementPolicyTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#create DataMovementPolicy#create}. |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#delete DataMovementPolicy#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#read DataMovementPolicy#read}. |
-| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#update DataMovementPolicy#update}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#create \| DataMovementPolicy#create}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#delete \| DataMovementPolicy#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#read \| DataMovementPolicy#read}. |
+| <code><a href="#@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#update \| DataMovementPolicy#update}. |
 
 ---
 
@@ -1426,7 +1428,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#create DataMovementPolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#create | DataMovementPolicy#create}.
 
 ---
 
@@ -1438,7 +1440,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#delete DataMovementPolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#delete | DataMovementPolicy#delete}.
 
 ---
 
@@ -1450,7 +1452,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#read DataMovementPolicy#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#read | DataMovementPolicy#read}.
 
 ---
 
@@ -1462,13 +1464,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#update DataMovementPolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/data_movement_policy#update | DataMovementPolicy#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataMovementPolicyDescribeOutputList <a name="DataMovementPolicyDescribeOutputList" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyDescribeOutputList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyDescribeOutputList.Initializer"></a>
 
@@ -1618,6 +1622,8 @@ public java.lang.String getFqn();
 
 
 ### DataMovementPolicyDescribeOutputOutputReference <a name="DataMovementPolicyDescribeOutputOutputReference" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyDescribeOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyDescribeOutputOutputReference.Initializer"></a>
 
@@ -1919,6 +1925,8 @@ public DataMovementPolicyDescribeOutput getInternalValue();
 
 ### DataMovementPolicyShowOutputList <a name="DataMovementPolicyShowOutputList" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyShowOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyShowOutputList.Initializer"></a>
 
 ```java
@@ -2067,6 +2075,8 @@ public java.lang.String getFqn();
 
 
 ### DataMovementPolicyShowOutputOutputReference <a name="DataMovementPolicyShowOutputOutputReference" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyShowOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyShowOutputOutputReference.Initializer"></a>
 
@@ -2433,6 +2443,8 @@ public DataMovementPolicyShowOutput getInternalValue();
 
 
 ### DataMovementPolicyTimeoutsOutputReference <a name="DataMovementPolicyTimeoutsOutputReference" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataMovementPolicy.DataMovementPolicyTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### TableStorageLifecyclePolicyAttachment <a name="TableStorageLifecyclePolicyAttachment" id="@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment snowflake_table_storage_lifecycle_policy_attachment}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment | snowflake_table_storage_lifecycle_policy_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachment.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the TableStorageLifecyclePolic
 
 The id of the existing TableStorageLifecyclePolicyAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/tablestora
 | <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.storageLifecyclePolicyName">StorageLifecyclePolicyName</a></code> | <code>*string</code> | Fully qualified name of the storage lifecycle policy to attach to the table. |
 | <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.tableName">TableName</a></code> | <code>*string</code> | Fully qualified name of the table (or dynamic table) the storage lifecycle policy is attached to. |
 | <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.tableType">TableType</a></code> | <code>*string</code> | Specifies the type of the table referenced in `table_name`. Valid values are (case-insensitive): `TABLE` \| `DYNAMIC_TABLE`. |
-| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#id TableStorageLifecyclePolicyAttachment#id}. |
+| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#id \| TableStorageLifecyclePolicyAttachment#id}. |
 | <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts">TableStorageLifecyclePolicyAttachmentTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1002,7 +1004,7 @@ On *[]*string
 
 List of the columns the storage lifecycle policy applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#on TableStorageLifecyclePolicyAttachment#on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#on | TableStorageLifecyclePolicyAttachment#on}
 
 ---
 
@@ -1018,7 +1020,7 @@ Fully qualified name of the storage lifecycle policy to attach to the table.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using pipes (`|`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#storage_lifecycle_policy_name TableStorageLifecyclePolicyAttachment#storage_lifecycle_policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#storage_lifecycle_policy_name | TableStorageLifecyclePolicyAttachment#storage_lifecycle_policy_name}
 
 ---
 
@@ -1034,7 +1036,7 @@ Fully qualified name of the table (or dynamic table) the storage lifecycle polic
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using pipes (`|`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#table_name TableStorageLifecyclePolicyAttachment#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#table_name | TableStorageLifecyclePolicyAttachment#table_name}
 
 ---
 
@@ -1048,7 +1050,7 @@ TableType *string
 
 Specifies the type of the table referenced in `table_name`. Valid values are (case-insensitive): `TABLE` | `DYNAMIC_TABLE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#table_type TableStorageLifecyclePolicyAttachment#table_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#table_type | TableStorageLifecyclePolicyAttachment#table_type}
 
 ---
 
@@ -1060,7 +1062,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#id TableStorageLifecyclePolicyAttachment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#id | TableStorageLifecyclePolicyAttachment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1077,7 +1079,7 @@ Timeouts TableStorageLifecyclePolicyAttachmentTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#timeouts TableStorageLifecyclePolicyAttachment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#timeouts | TableStorageLifecyclePolicyAttachment#timeouts}
 
 ---
 
@@ -1100,10 +1102,10 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/tablestora
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#create TableStorageLifecyclePolicyAttachment#create}. |
-| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#delete TableStorageLifecyclePolicyAttachment#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#read TableStorageLifecyclePolicyAttachment#read}. |
-| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#update TableStorageLifecyclePolicyAttachment#update}. |
+| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#create \| TableStorageLifecyclePolicyAttachment#create}. |
+| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#delete \| TableStorageLifecyclePolicyAttachment#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.read">Read</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#read \| TableStorageLifecyclePolicyAttachment#read}. |
+| <code><a href="#@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#update \| TableStorageLifecyclePolicyAttachment#update}. |
 
 ---
 
@@ -1115,7 +1117,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#create TableStorageLifecyclePolicyAttachment#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#create | TableStorageLifecyclePolicyAttachment#create}.
 
 ---
 
@@ -1127,7 +1129,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#delete TableStorageLifecyclePolicyAttachment#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#delete | TableStorageLifecyclePolicyAttachment#delete}.
 
 ---
 
@@ -1139,7 +1141,7 @@ Read *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#read TableStorageLifecyclePolicyAttachment#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#read | TableStorageLifecyclePolicyAttachment#read}.
 
 ---
 
@@ -1151,13 +1153,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#update TableStorageLifecyclePolicyAttachment#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/table_storage_lifecycle_policy_attachment#update | TableStorageLifecyclePolicyAttachment#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TableStorageLifecyclePolicyAttachmentTimeoutsOutputReference <a name="TableStorageLifecyclePolicyAttachmentTimeoutsOutputReference" id="@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.tableStorageLifecyclePolicyAttachment.TableStorageLifecyclePolicyAttachmentTimeoutsOutputReference.Initializer"></a>
 

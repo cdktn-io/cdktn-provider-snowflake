@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationInboundMultiQueue <a name="NotificationIntegrationInboundMultiQueue" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue snowflake_notification_integration_inbound_multi_queue}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue | snowflake_notification_integration_inbound_multi_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueue.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the NotificationIntegrationInb
 
 The id of the existing NotificationIntegrationInboundMultiQueue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -990,7 +992,7 @@ const notificationIntegrationInboundMultiQueueConfig: notificationIntegrationInb
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.name">name</a></code> | <code>string</code> | Specifies the identifier for the notification integration inbound multi queue; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.queues">queues</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueQueues">NotificationIntegrationInboundMultiQueueQueues</a>[]</code> | queues block. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.comment">comment</a></code> | <code>string</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#id NotificationIntegrationInboundMultiQueue#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#id \| NotificationIntegrationInboundMultiQueue#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts">NotificationIntegrationInboundMultiQueueTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1077,7 +1079,7 @@ Specifies the name of the queue that is active in the current account.
 
 It has to match the name of one of the `queues`, including the case. Changing it rebinds every auto-ingest pipe that uses the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#active NotificationIntegrationInboundMultiQueue#active}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#active | NotificationIntegrationInboundMultiQueue#active}
 
 ---
 
@@ -1093,7 +1095,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#enabled NotificationIntegrationInboundMultiQueue#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#enabled | NotificationIntegrationInboundMultiQueue#enabled}
 
 ---
 
@@ -1109,7 +1111,7 @@ Specifies the identifier for the notification integration inbound multi queue;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#name NotificationIntegrationInboundMultiQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#name | NotificationIntegrationInboundMultiQueue#name}
 
 ---
 
@@ -1123,7 +1125,7 @@ public readonly queues: IResolvable | NotificationIntegrationInboundMultiQueueQu
 
 queues block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#queues NotificationIntegrationInboundMultiQueue#queues}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#queues | NotificationIntegrationInboundMultiQueue#queues}
 
 ---
 
@@ -1137,7 +1139,7 @@ public readonly comment: string;
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#comment NotificationIntegrationInboundMultiQueue#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#comment | NotificationIntegrationInboundMultiQueue#comment}
 
 ---
 
@@ -1149,7 +1151,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#id NotificationIntegrationInboundMultiQueue#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#id | NotificationIntegrationInboundMultiQueue#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1166,7 +1168,7 @@ public readonly timeouts: NotificationIntegrationInboundMultiQueueTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#timeouts NotificationIntegrationInboundMultiQueue#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#timeouts | NotificationIntegrationInboundMultiQueue#timeouts}
 
 ---
 
@@ -1224,7 +1226,7 @@ public readonly name: string;
 
 Specifies the name of the queue. `active` refers to it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#name NotificationIntegrationInboundMultiQueue#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#name | NotificationIntegrationInboundMultiQueue#name}
 
 ---
 
@@ -1238,7 +1240,7 @@ public readonly awsSnsTopicArn: string;
 
 Specifies the ARN of the Amazon SNS topic that receives the S3 event notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#aws_sns_topic_arn NotificationIntegrationInboundMultiQueue#aws_sns_topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#aws_sns_topic_arn | NotificationIntegrationInboundMultiQueue#aws_sns_topic_arn}
 
 ---
 
@@ -1252,7 +1254,7 @@ public readonly azureStorageQueuePrimaryUri: string;
 
 Specifies the URL of the Azure Queue Storage queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#azure_storage_queue_primary_uri NotificationIntegrationInboundMultiQueue#azure_storage_queue_primary_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#azure_storage_queue_primary_uri | NotificationIntegrationInboundMultiQueue#azure_storage_queue_primary_uri}
 
 ---
 
@@ -1266,7 +1268,7 @@ public readonly azureTenantId: string;
 
 Specifies the ID of the Microsoft Entra ID tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#azure_tenant_id NotificationIntegrationInboundMultiQueue#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#azure_tenant_id | NotificationIntegrationInboundMultiQueue#azure_tenant_id}
 
 ---
 
@@ -1280,7 +1282,7 @@ public readonly gcpPubsubSubscriptionName: string;
 
 Specifies the ID of the Pub/Sub subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#gcp_pubsub_subscription_name NotificationIntegrationInboundMultiQueue#gcp_pubsub_subscription_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#gcp_pubsub_subscription_name | NotificationIntegrationInboundMultiQueue#gcp_pubsub_subscription_name}
 
 ---
 
@@ -1309,10 +1311,10 @@ const notificationIntegrationInboundMultiQueueTimeouts: notificationIntegrationI
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#create NotificationIntegrationInboundMultiQueue#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#delete NotificationIntegrationInboundMultiQueue#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#read NotificationIntegrationInboundMultiQueue#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#update NotificationIntegrationInboundMultiQueue#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#create \| NotificationIntegrationInboundMultiQueue#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#delete \| NotificationIntegrationInboundMultiQueue#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#read \| NotificationIntegrationInboundMultiQueue#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#update \| NotificationIntegrationInboundMultiQueue#update}. |
 
 ---
 
@@ -1324,7 +1326,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#create NotificationIntegrationInboundMultiQueue#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#create | NotificationIntegrationInboundMultiQueue#create}.
 
 ---
 
@@ -1336,7 +1338,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#delete NotificationIntegrationInboundMultiQueue#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#delete | NotificationIntegrationInboundMultiQueue#delete}.
 
 ---
 
@@ -1348,7 +1350,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#read NotificationIntegrationInboundMultiQueue#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#read | NotificationIntegrationInboundMultiQueue#read}.
 
 ---
 
@@ -1360,13 +1362,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#update NotificationIntegrationInboundMultiQueue#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_inbound_multi_queue#update | NotificationIntegrationInboundMultiQueue#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationInboundMultiQueueDescribeOutputList <a name="NotificationIntegrationInboundMultiQueueDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputList.Initializer"></a>
 
@@ -1516,6 +1520,8 @@ public readonly fqn: string;
 
 
 ### NotificationIntegrationInboundMultiQueueDescribeOutputOutputReference <a name="NotificationIntegrationInboundMultiQueueDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputOutputReference.Initializer"></a>
 
@@ -1850,6 +1856,8 @@ public readonly internalValue: NotificationIntegrationInboundMultiQueueDescribeO
 
 ### NotificationIntegrationInboundMultiQueueDescribeOutputQueuesList <a name="NotificationIntegrationInboundMultiQueueDescribeOutputQueuesList" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputQueuesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputQueuesList.Initializer"></a>
 
 ```typescript
@@ -1998,6 +2006,8 @@ public readonly fqn: string;
 
 
 ### NotificationIntegrationInboundMultiQueueDescribeOutputQueuesOutputReference <a name="NotificationIntegrationInboundMultiQueueDescribeOutputQueuesOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputQueuesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueDescribeOutputQueuesOutputReference.Initializer"></a>
 
@@ -2376,6 +2386,8 @@ public readonly internalValue: NotificationIntegrationInboundMultiQueueDescribeO
 
 ### NotificationIntegrationInboundMultiQueueQueuesList <a name="NotificationIntegrationInboundMultiQueueQueuesList" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueQueuesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueQueuesList.Initializer"></a>
 
 ```typescript
@@ -2535,6 +2547,8 @@ public readonly internalValue: IResolvable | NotificationIntegrationInboundMulti
 
 
 ### NotificationIntegrationInboundMultiQueueQueuesOutputReference <a name="NotificationIntegrationInboundMultiQueueQueuesOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueQueuesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueQueuesOutputReference.Initializer"></a>
 
@@ -2941,6 +2955,8 @@ public readonly internalValue: IResolvable | NotificationIntegrationInboundMulti
 
 ### NotificationIntegrationInboundMultiQueueShowOutputList <a name="NotificationIntegrationInboundMultiQueueShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueShowOutputList.Initializer"></a>
 
 ```typescript
@@ -3089,6 +3105,8 @@ public readonly fqn: string;
 
 
 ### NotificationIntegrationInboundMultiQueueShowOutputOutputReference <a name="NotificationIntegrationInboundMultiQueueShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueShowOutputOutputReference.Initializer"></a>
 
@@ -3433,6 +3451,8 @@ public readonly internalValue: NotificationIntegrationInboundMultiQueueShowOutpu
 
 
 ### NotificationIntegrationInboundMultiQueueTimeoutsOutputReference <a name="NotificationIntegrationInboundMultiQueueTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationInboundMultiQueue.NotificationIntegrationInboundMultiQueueTimeoutsOutputReference.Initializer"></a>
 

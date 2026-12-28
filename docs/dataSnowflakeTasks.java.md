@@ -4,7 +4,9 @@
 
 ### DataSnowflakeTasks <a name="DataSnowflakeTasks" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks snowflake_tasks}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks | snowflake_tasks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer"></a>
 
@@ -40,7 +42,7 @@ DataSnowflakeTasks.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id DataSnowflakeTasks#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id \| DataSnowflakeTasks#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.in">in</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksIn">DataSnowflakeTasksIn</a></code> | in block. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.like">like</a></code> | <code>java.lang.String</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasks.Initializer.parameter.limit">limit</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksLimit">DataSnowflakeTasksLimit</a></code> | limit block. |
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id DataSnowflakeTasks#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id | DataSnowflakeTasks#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -127,7 +129,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 in block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#in DataSnowflakeTasks#in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#in | DataSnowflakeTasks#in}
 
 ---
 
@@ -137,7 +139,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#like DataSnowflakeTasks#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#like | DataSnowflakeTasks#like}
 
 ---
 
@@ -147,7 +149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#limit DataSnowflakeTasks#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#limit | DataSnowflakeTasks#limit}
 
 ---
 
@@ -157,7 +159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Filters the command output to return only root tasks (tasks with no predecessors).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#root_only DataSnowflakeTasks#root_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#root_only | DataSnowflakeTasks#root_only}
 
 ---
 
@@ -167,7 +169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Filters the output with **case-sensitive** characters indicating the beginning of the object name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#starts_with DataSnowflakeTasks#starts_with}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#starts_with | DataSnowflakeTasks#starts_with}
 
 ---
 
@@ -179,7 +181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#with_parameters DataSnowflakeTasks#with_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#with_parameters | DataSnowflakeTasks#with_parameters}
 
 ---
 
@@ -634,7 +636,7 @@ The construct id used in the generated config for the DataSnowflakeTasks to impo
 
 The id of the existing DataSnowflakeTasks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1008,7 +1010,7 @@ DataSnowflakeTasksConfig.builder()
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id DataSnowflakeTasks#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id \| DataSnowflakeTasks#id}. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.in">in</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksIn">DataSnowflakeTasksIn</a></code> | in block. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.like">like</a></code> | <code>java.lang.String</code> | Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`). |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksConfig.property.limit">limit</a></code> | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksLimit">DataSnowflakeTasksLimit</a></code> | limit block. |
@@ -1096,7 +1098,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id DataSnowflakeTasks#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#id | DataSnowflakeTasks#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1113,7 +1115,7 @@ public DataSnowflakeTasksIn getIn();
 
 in block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#in DataSnowflakeTasks#in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#in | DataSnowflakeTasks#in}
 
 ---
 
@@ -1127,7 +1129,7 @@ public java.lang.String getLike();
 
 Filters the output with **case-insensitive** pattern, with support for SQL wildcard characters (`%` and `_`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#like DataSnowflakeTasks#like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#like | DataSnowflakeTasks#like}
 
 ---
 
@@ -1141,7 +1143,7 @@ public DataSnowflakeTasksLimit getLimit();
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#limit DataSnowflakeTasks#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#limit | DataSnowflakeTasks#limit}
 
 ---
 
@@ -1155,7 +1157,7 @@ public java.lang.Boolean|IResolvable getRootOnly();
 
 Filters the command output to return only root tasks (tasks with no predecessors).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#root_only DataSnowflakeTasks#root_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#root_only | DataSnowflakeTasks#root_only}
 
 ---
 
@@ -1169,7 +1171,7 @@ public java.lang.String getStartsWith();
 
 Filters the output with **case-sensitive** characters indicating the beginning of the object name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#starts_with DataSnowflakeTasks#starts_with}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#starts_with | DataSnowflakeTasks#starts_with}
 
 ---
 
@@ -1185,7 +1187,7 @@ public java.lang.Boolean|IResolvable getWithParameters();
 
 By default this value is set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#with_parameters DataSnowflakeTasks#with_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#with_parameters | DataSnowflakeTasks#with_parameters}
 
 ---
 
@@ -1227,7 +1229,7 @@ public java.lang.Boolean|IResolvable getAccount();
 
 Returns records for the entire account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#account DataSnowflakeTasks#account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#account | DataSnowflakeTasks#account}
 
 ---
 
@@ -1241,7 +1243,7 @@ public java.lang.String getApplication();
 
 Returns records for the specified application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#application DataSnowflakeTasks#application}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#application | DataSnowflakeTasks#application}
 
 ---
 
@@ -1255,7 +1257,7 @@ public java.lang.String getApplicationPackage();
 
 Returns records for the specified application package.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#application_package DataSnowflakeTasks#application_package}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#application_package | DataSnowflakeTasks#application_package}
 
 ---
 
@@ -1269,7 +1271,7 @@ public java.lang.String getDatabase();
 
 Returns records for the current database in use or for a specified database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#database DataSnowflakeTasks#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#database | DataSnowflakeTasks#database}
 
 ---
 
@@ -1283,7 +1285,7 @@ public java.lang.String getSchema();
 
 Returns records for the current schema in use or a specified schema. Use fully qualified name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#schema DataSnowflakeTasks#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#schema | DataSnowflakeTasks#schema}
 
 ---
 
@@ -1319,7 +1321,7 @@ public java.lang.Number getRows();
 
 The maximum number of rows to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#rows DataSnowflakeTasks#rows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#rows | DataSnowflakeTasks#rows}
 
 ---
 
@@ -1335,7 +1337,7 @@ Specifies a **case-sensitive** pattern that is used to match object name.
 
 After the first match, the limit on the number of rows will be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#from DataSnowflakeTasks#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/tasks#from | DataSnowflakeTasks#from}
 
 ---
 
@@ -2135,6 +2137,8 @@ DataSnowflakeTasksTasksShowOutputTaskRelations.builder()
 
 ### DataSnowflakeTasksInOutputReference <a name="DataSnowflakeTasksInOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksInOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksInOutputReference.Initializer"></a>
 
 ```java
@@ -2529,6 +2533,8 @@ public DataSnowflakeTasksIn getInternalValue();
 
 ### DataSnowflakeTasksLimitOutputReference <a name="DataSnowflakeTasksLimitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksLimitOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksLimitOutputReference.Initializer"></a>
 
 ```java
@@ -2829,6 +2835,8 @@ public DataSnowflakeTasksLimit getInternalValue();
 
 ### DataSnowflakeTasksTasksList <a name="DataSnowflakeTasksTasksList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksList.Initializer"></a>
 
 ```java
@@ -2977,6 +2985,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksOutputReference <a name="DataSnowflakeTasksTasksOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksOutputReference.Initializer"></a>
 
@@ -3267,6 +3277,8 @@ public DataSnowflakeTasksTasks getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersAbortDetachedQueryList <a name="DataSnowflakeTasksTasksParametersAbortDetachedQueryList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAbortDetachedQueryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAbortDetachedQueryList.Initializer"></a>
 
 ```java
@@ -3415,6 +3427,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersAbortDetachedQueryOutputReference <a name="DataSnowflakeTasksTasksParametersAbortDetachedQueryOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAbortDetachedQueryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAbortDetachedQueryOutputReference.Initializer"></a>
 
@@ -3738,6 +3752,8 @@ public DataSnowflakeTasksTasksParametersAbortDetachedQuery getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersAutocommitList <a name="DataSnowflakeTasksTasksParametersAutocommitList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAutocommitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAutocommitList.Initializer"></a>
 
 ```java
@@ -3886,6 +3902,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersAutocommitOutputReference <a name="DataSnowflakeTasksTasksParametersAutocommitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAutocommitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersAutocommitOutputReference.Initializer"></a>
 
@@ -4209,6 +4227,8 @@ public DataSnowflakeTasksTasksParametersAutocommit getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersBinaryInputFormatList <a name="DataSnowflakeTasksTasksParametersBinaryInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryInputFormatList.Initializer"></a>
 
 ```java
@@ -4357,6 +4377,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersBinaryInputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersBinaryInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryInputFormatOutputReference.Initializer"></a>
 
@@ -4680,6 +4702,8 @@ public DataSnowflakeTasksTasksParametersBinaryInputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersBinaryOutputFormatList <a name="DataSnowflakeTasksTasksParametersBinaryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryOutputFormatList.Initializer"></a>
 
 ```java
@@ -4828,6 +4852,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersBinaryOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersBinaryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersBinaryOutputFormatOutputReference.Initializer"></a>
 
@@ -5151,6 +5177,8 @@ public DataSnowflakeTasksTasksParametersBinaryOutputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersClientMemoryLimitList <a name="DataSnowflakeTasksTasksParametersClientMemoryLimitList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMemoryLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMemoryLimitList.Initializer"></a>
 
 ```java
@@ -5299,6 +5327,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientMemoryLimitOutputReference <a name="DataSnowflakeTasksTasksParametersClientMemoryLimitOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMemoryLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMemoryLimitOutputReference.Initializer"></a>
 
@@ -5622,6 +5652,8 @@ public DataSnowflakeTasksTasksParametersClientMemoryLimit getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxList <a name="DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxList.Initializer"></a>
 
 ```java
@@ -5770,6 +5802,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxOutputReference <a name="DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtxOutputReference.Initializer"></a>
 
@@ -6093,6 +6127,8 @@ public DataSnowflakeTasksTasksParametersClientMetadataRequestUseConnectionCtx ge
 
 ### DataSnowflakeTasksTasksParametersClientPrefetchThreadsList <a name="DataSnowflakeTasksTasksParametersClientPrefetchThreadsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientPrefetchThreadsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientPrefetchThreadsList.Initializer"></a>
 
 ```java
@@ -6241,6 +6277,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientPrefetchThreadsOutputReference <a name="DataSnowflakeTasksTasksParametersClientPrefetchThreadsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientPrefetchThreadsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientPrefetchThreadsOutputReference.Initializer"></a>
 
@@ -6564,6 +6602,8 @@ public DataSnowflakeTasksTasksParametersClientPrefetchThreads getInternalValue()
 
 ### DataSnowflakeTasksTasksParametersClientResultChunkSizeList <a name="DataSnowflakeTasksTasksParametersClientResultChunkSizeList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultChunkSizeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultChunkSizeList.Initializer"></a>
 
 ```java
@@ -6712,6 +6752,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientResultChunkSizeOutputReference <a name="DataSnowflakeTasksTasksParametersClientResultChunkSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultChunkSizeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultChunkSizeOutputReference.Initializer"></a>
 
@@ -7035,6 +7077,8 @@ public DataSnowflakeTasksTasksParametersClientResultChunkSize getInternalValue()
 
 ### DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveList <a name="DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveList.Initializer"></a>
 
 ```java
@@ -7183,6 +7227,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveOutputReference <a name="DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitiveOutputReference.Initializer"></a>
 
@@ -7506,6 +7552,8 @@ public DataSnowflakeTasksTasksParametersClientResultColumnCaseInsensitive getInt
 
 ### DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyList <a name="DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyList.Initializer"></a>
 
 ```java
@@ -7654,6 +7702,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference <a name="DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference.Initializer"></a>
 
@@ -7977,6 +8027,8 @@ public DataSnowflakeTasksTasksParametersClientSessionKeepAliveHeartbeatFrequency
 
 ### DataSnowflakeTasksTasksParametersClientSessionKeepAliveList <a name="DataSnowflakeTasksTasksParametersClientSessionKeepAliveList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveList.Initializer"></a>
 
 ```java
@@ -8125,6 +8177,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientSessionKeepAliveOutputReference <a name="DataSnowflakeTasksTasksParametersClientSessionKeepAliveOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientSessionKeepAliveOutputReference.Initializer"></a>
 
@@ -8448,6 +8502,8 @@ public DataSnowflakeTasksTasksParametersClientSessionKeepAlive getInternalValue(
 
 ### DataSnowflakeTasksTasksParametersClientTimestampTypeMappingList <a name="DataSnowflakeTasksTasksParametersClientTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientTimestampTypeMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientTimestampTypeMappingList.Initializer"></a>
 
 ```java
@@ -8596,6 +8652,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersClientTimestampTypeMappingOutputReference <a name="DataSnowflakeTasksTasksParametersClientTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersClientTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -8919,6 +8977,8 @@ public DataSnowflakeTasksTasksParametersClientTimestampTypeMapping getInternalVa
 
 ### DataSnowflakeTasksTasksParametersDateInputFormatList <a name="DataSnowflakeTasksTasksParametersDateInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateInputFormatList.Initializer"></a>
 
 ```java
@@ -9067,6 +9127,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersDateInputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersDateInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateInputFormatOutputReference.Initializer"></a>
 
@@ -9390,6 +9452,8 @@ public DataSnowflakeTasksTasksParametersDateInputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersDateOutputFormatList <a name="DataSnowflakeTasksTasksParametersDateOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateOutputFormatList.Initializer"></a>
 
 ```java
@@ -9538,6 +9602,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersDateOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersDateOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersDateOutputFormatOutputReference.Initializer"></a>
 
@@ -9861,6 +9927,8 @@ public DataSnowflakeTasksTasksParametersDateOutputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationList <a name="DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationList.Initializer"></a>
 
 ```java
@@ -10009,6 +10077,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationOutputReference <a name="DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimizationOutputReference.Initializer"></a>
 
@@ -10332,6 +10402,8 @@ public DataSnowflakeTasksTasksParametersEnableUnloadPhysicalTypeOptimization get
 
 ### DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeList <a name="DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeList.Initializer"></a>
 
 ```java
@@ -10480,6 +10552,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeOutputReference <a name="DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicMergeOutputReference.Initializer"></a>
 
@@ -10803,6 +10877,8 @@ public DataSnowflakeTasksTasksParametersErrorOnNondeterministicMerge getInternal
 
 ### DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateList <a name="DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateList.Initializer"></a>
 
 ```java
@@ -10951,6 +11027,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateOutputReference <a name="DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdateOutputReference.Initializer"></a>
 
@@ -11274,6 +11352,8 @@ public DataSnowflakeTasksTasksParametersErrorOnNondeterministicUpdate getInterna
 
 ### DataSnowflakeTasksTasksParametersGeographyOutputFormatList <a name="DataSnowflakeTasksTasksParametersGeographyOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeographyOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeographyOutputFormatList.Initializer"></a>
 
 ```java
@@ -11422,6 +11502,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersGeographyOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersGeographyOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeographyOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeographyOutputFormatOutputReference.Initializer"></a>
 
@@ -11745,6 +11827,8 @@ public DataSnowflakeTasksTasksParametersGeographyOutputFormat getInternalValue()
 
 ### DataSnowflakeTasksTasksParametersGeometryOutputFormatList <a name="DataSnowflakeTasksTasksParametersGeometryOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeometryOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeometryOutputFormatList.Initializer"></a>
 
 ```java
@@ -11893,6 +11977,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersGeometryOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersGeometryOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeometryOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersGeometryOutputFormatOutputReference.Initializer"></a>
 
@@ -12216,6 +12302,8 @@ public DataSnowflakeTasksTasksParametersGeometryOutputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcList <a name="DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcList.Initializer"></a>
 
 ```java
@@ -12364,6 +12452,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcOutputReference <a name="DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtcOutputReference.Initializer"></a>
 
@@ -12687,6 +12777,8 @@ public DataSnowflakeTasksTasksParametersJdbcTreatTimestampNtzAsUtc getInternalVa
 
 ### DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneList <a name="DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneList.Initializer"></a>
 
 ```java
@@ -12835,6 +12927,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneOutputReference <a name="DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJdbcUseSessionTimezoneOutputReference.Initializer"></a>
 
@@ -13158,6 +13252,8 @@ public DataSnowflakeTasksTasksParametersJdbcUseSessionTimezone getInternalValue(
 
 ### DataSnowflakeTasksTasksParametersJsonIndentList <a name="DataSnowflakeTasksTasksParametersJsonIndentList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJsonIndentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJsonIndentList.Initializer"></a>
 
 ```java
@@ -13306,6 +13402,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersJsonIndentOutputReference <a name="DataSnowflakeTasksTasksParametersJsonIndentOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJsonIndentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersJsonIndentOutputReference.Initializer"></a>
 
@@ -13629,6 +13727,8 @@ public DataSnowflakeTasksTasksParametersJsonIndent getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersList <a name="DataSnowflakeTasksTasksParametersList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersList.Initializer"></a>
 
 ```java
@@ -13778,6 +13878,8 @@ public java.lang.String getFqn();
 
 ### DataSnowflakeTasksTasksParametersLockTimeoutList <a name="DataSnowflakeTasksTasksParametersLockTimeoutList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLockTimeoutList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLockTimeoutList.Initializer"></a>
 
 ```java
@@ -13926,6 +14028,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersLockTimeoutOutputReference <a name="DataSnowflakeTasksTasksParametersLockTimeoutOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLockTimeoutOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLockTimeoutOutputReference.Initializer"></a>
 
@@ -14249,6 +14353,8 @@ public DataSnowflakeTasksTasksParametersLockTimeout getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersLogEventLevelList <a name="DataSnowflakeTasksTasksParametersLogEventLevelList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogEventLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogEventLevelList.Initializer"></a>
 
 ```java
@@ -14397,6 +14503,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersLogEventLevelOutputReference <a name="DataSnowflakeTasksTasksParametersLogEventLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogEventLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogEventLevelOutputReference.Initializer"></a>
 
@@ -14720,6 +14828,8 @@ public DataSnowflakeTasksTasksParametersLogEventLevel getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersLogLevelList <a name="DataSnowflakeTasksTasksParametersLogLevelList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogLevelList.Initializer"></a>
 
 ```java
@@ -14868,6 +14978,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersLogLevelOutputReference <a name="DataSnowflakeTasksTasksParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersLogLevelOutputReference.Initializer"></a>
 
@@ -15191,6 +15303,8 @@ public DataSnowflakeTasksTasksParametersLogLevel getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersMultiStatementCountList <a name="DataSnowflakeTasksTasksParametersMultiStatementCountList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersMultiStatementCountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersMultiStatementCountList.Initializer"></a>
 
 ```java
@@ -15339,6 +15453,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersMultiStatementCountOutputReference <a name="DataSnowflakeTasksTasksParametersMultiStatementCountOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersMultiStatementCountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersMultiStatementCountOutputReference.Initializer"></a>
 
@@ -15662,6 +15778,8 @@ public DataSnowflakeTasksTasksParametersMultiStatementCount getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultList <a name="DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultList.Initializer"></a>
 
 ```java
@@ -15810,6 +15928,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultOutputReference <a name="DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersNoorderSequenceAsDefaultOutputReference.Initializer"></a>
 
@@ -16133,6 +16253,8 @@ public DataSnowflakeTasksTasksParametersNoorderSequenceAsDefault getInternalValu
 
 ### DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntList <a name="DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```java
@@ -16281,6 +16403,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntOutputReference <a name="DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -16603,6 +16727,8 @@ public DataSnowflakeTasksTasksParametersOdbcTreatDecimalAsInt getInternalValue()
 
 
 ### DataSnowflakeTasksTasksParametersOutputReference <a name="DataSnowflakeTasksTasksParametersOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersOutputReference.Initializer"></a>
 
@@ -17542,6 +17668,8 @@ public DataSnowflakeTasksTasksParameters getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersQueryTagList <a name="DataSnowflakeTasksTasksParametersQueryTagList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQueryTagList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQueryTagList.Initializer"></a>
 
 ```java
@@ -17690,6 +17818,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersQueryTagOutputReference <a name="DataSnowflakeTasksTasksParametersQueryTagOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQueryTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQueryTagOutputReference.Initializer"></a>
 
@@ -18013,6 +18143,8 @@ public DataSnowflakeTasksTasksParametersQueryTag getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseList <a name="DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseList.Initializer"></a>
 
 ```java
@@ -18161,6 +18293,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseOutputReference <a name="DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCaseOutputReference.Initializer"></a>
 
@@ -18484,6 +18618,8 @@ public DataSnowflakeTasksTasksParametersQuotedIdentifiersIgnoreCase getInternalV
 
 ### DataSnowflakeTasksTasksParametersRowsPerResultsetList <a name="DataSnowflakeTasksTasksParametersRowsPerResultsetList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersRowsPerResultsetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersRowsPerResultsetList.Initializer"></a>
 
 ```java
@@ -18632,6 +18768,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersRowsPerResultsetOutputReference <a name="DataSnowflakeTasksTasksParametersRowsPerResultsetOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersRowsPerResultsetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersRowsPerResultsetOutputReference.Initializer"></a>
 
@@ -18955,6 +19093,8 @@ public DataSnowflakeTasksTasksParametersRowsPerResultset getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersS3StageVpceDnsNameList <a name="DataSnowflakeTasksTasksParametersS3StageVpceDnsNameList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersS3StageVpceDnsNameList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersS3StageVpceDnsNameList.Initializer"></a>
 
 ```java
@@ -19103,6 +19243,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersS3StageVpceDnsNameOutputReference <a name="DataSnowflakeTasksTasksParametersS3StageVpceDnsNameOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersS3StageVpceDnsNameOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersS3StageVpceDnsNameOutputReference.Initializer"></a>
 
@@ -19426,6 +19568,8 @@ public DataSnowflakeTasksTasksParametersS3StageVpceDnsName getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersSearchPathList <a name="DataSnowflakeTasksTasksParametersSearchPathList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSearchPathList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSearchPathList.Initializer"></a>
 
 ```java
@@ -19574,6 +19718,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersSearchPathOutputReference <a name="DataSnowflakeTasksTasksParametersSearchPathOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSearchPathOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSearchPathOutputReference.Initializer"></a>
 
@@ -19897,6 +20043,8 @@ public DataSnowflakeTasksTasksParametersSearchPath getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeList <a name="DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeList.Initializer"></a>
 
 ```java
@@ -20045,6 +20193,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeOutputReference <a name="DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSizeOutputReference.Initializer"></a>
 
@@ -20368,6 +20518,8 @@ public DataSnowflakeTasksTasksParametersServerlessTaskMaxStatementSize getIntern
 
 ### DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeList <a name="DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeList.Initializer"></a>
 
 ```java
@@ -20516,6 +20668,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeOutputReference <a name="DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSizeOutputReference.Initializer"></a>
 
@@ -20839,6 +20993,8 @@ public DataSnowflakeTasksTasksParametersServerlessTaskMinStatementSize getIntern
 
 ### DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsList <a name="DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsList.Initializer"></a>
 
 ```java
@@ -20987,6 +21143,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsOutputReference <a name="DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -21310,6 +21468,8 @@ public DataSnowflakeTasksTasksParametersStatementQueuedTimeoutInSeconds getInter
 
 ### DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsList <a name="DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsList.Initializer"></a>
 
 ```java
@@ -21458,6 +21618,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsOutputReference <a name="DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStatementTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -21781,6 +21943,8 @@ public DataSnowflakeTasksTasksParametersStatementTimeoutInSeconds getInternalVal
 
 ### DataSnowflakeTasksTasksParametersStrictJsonOutputList <a name="DataSnowflakeTasksTasksParametersStrictJsonOutputList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStrictJsonOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStrictJsonOutputList.Initializer"></a>
 
 ```java
@@ -21929,6 +22093,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersStrictJsonOutputOutputReference <a name="DataSnowflakeTasksTasksParametersStrictJsonOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStrictJsonOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersStrictJsonOutputOutputReference.Initializer"></a>
 
@@ -22252,6 +22418,8 @@ public DataSnowflakeTasksTasksParametersStrictJsonOutput getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresList <a name="DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresList.Initializer"></a>
 
 ```java
@@ -22400,6 +22568,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresOutputReference <a name="DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailuresOutputReference.Initializer"></a>
 
@@ -22723,6 +22893,8 @@ public DataSnowflakeTasksTasksParametersSuspendTaskAfterNumFailures getInternalV
 
 ### DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsList <a name="DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsList.Initializer"></a>
 
 ```java
@@ -22871,6 +23043,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsOutputReference <a name="DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTaskAutoRetryAttemptsOutputReference.Initializer"></a>
 
@@ -23194,6 +23368,8 @@ public DataSnowflakeTasksTasksParametersTaskAutoRetryAttempts getInternalValue()
 
 ### DataSnowflakeTasksTasksParametersTimeInputFormatList <a name="DataSnowflakeTasksTasksParametersTimeInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeInputFormatList.Initializer"></a>
 
 ```java
@@ -23342,6 +23518,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimeInputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimeInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeInputFormatOutputReference.Initializer"></a>
 
@@ -23665,6 +23843,8 @@ public DataSnowflakeTasksTasksParametersTimeInputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTimeOutputFormatList <a name="DataSnowflakeTasksTasksParametersTimeOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeOutputFormatList.Initializer"></a>
 
 ```java
@@ -23813,6 +23993,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimeOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimeOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimeOutputFormatOutputReference.Initializer"></a>
 
@@ -24136,6 +24318,8 @@ public DataSnowflakeTasksTasksParametersTimeOutputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HList <a name="DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HList.Initializer"></a>
 
 ```java
@@ -24284,6 +24468,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampDayIsAlways24HOutputReference.Initializer"></a>
 
@@ -24607,6 +24793,8 @@ public DataSnowflakeTasksTasksParametersTimestampDayIsAlways24H getInternalValue
 
 ### DataSnowflakeTasksTasksParametersTimestampInputFormatList <a name="DataSnowflakeTasksTasksParametersTimestampInputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampInputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampInputFormatList.Initializer"></a>
 
 ```java
@@ -24755,6 +24943,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampInputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampInputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampInputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampInputFormatOutputReference.Initializer"></a>
 
@@ -25078,6 +25268,8 @@ public DataSnowflakeTasksTasksParametersTimestampInputFormat getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatList <a name="DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatList.Initializer"></a>
 
 ```java
@@ -25226,6 +25418,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampLtzOutputFormatOutputReference.Initializer"></a>
 
@@ -25549,6 +25743,8 @@ public DataSnowflakeTasksTasksParametersTimestampLtzOutputFormat getInternalValu
 
 ### DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatList <a name="DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatList.Initializer"></a>
 
 ```java
@@ -25697,6 +25893,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampNtzOutputFormatOutputReference.Initializer"></a>
 
@@ -26020,6 +26218,8 @@ public DataSnowflakeTasksTasksParametersTimestampNtzOutputFormat getInternalValu
 
 ### DataSnowflakeTasksTasksParametersTimestampOutputFormatList <a name="DataSnowflakeTasksTasksParametersTimestampOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampOutputFormatList.Initializer"></a>
 
 ```java
@@ -26168,6 +26368,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampOutputFormatOutputReference.Initializer"></a>
 
@@ -26491,6 +26693,8 @@ public DataSnowflakeTasksTasksParametersTimestampOutputFormat getInternalValue()
 
 ### DataSnowflakeTasksTasksParametersTimestampTypeMappingList <a name="DataSnowflakeTasksTasksParametersTimestampTypeMappingList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTypeMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTypeMappingList.Initializer"></a>
 
 ```java
@@ -26639,6 +26843,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampTypeMappingOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -26962,6 +27168,8 @@ public DataSnowflakeTasksTasksParametersTimestampTypeMapping getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTimestampTzOutputFormatList <a name="DataSnowflakeTasksTasksParametersTimestampTzOutputFormatList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTzOutputFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTzOutputFormatList.Initializer"></a>
 
 ```java
@@ -27110,6 +27318,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimestampTzOutputFormatOutputReference <a name="DataSnowflakeTasksTasksParametersTimestampTzOutputFormatOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTzOutputFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimestampTzOutputFormatOutputReference.Initializer"></a>
 
@@ -27433,6 +27643,8 @@ public DataSnowflakeTasksTasksParametersTimestampTzOutputFormat getInternalValue
 
 ### DataSnowflakeTasksTasksParametersTimezoneList <a name="DataSnowflakeTasksTasksParametersTimezoneList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimezoneList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimezoneList.Initializer"></a>
 
 ```java
@@ -27581,6 +27793,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTimezoneOutputReference <a name="DataSnowflakeTasksTasksParametersTimezoneOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimezoneOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTimezoneOutputReference.Initializer"></a>
 
@@ -27904,6 +28118,8 @@ public DataSnowflakeTasksTasksParametersTimezone getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTraceLevelList <a name="DataSnowflakeTasksTasksParametersTraceLevelList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTraceLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTraceLevelList.Initializer"></a>
 
 ```java
@@ -28052,6 +28268,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTraceLevelOutputReference <a name="DataSnowflakeTasksTasksParametersTraceLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTraceLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTraceLevelOutputReference.Initializer"></a>
 
@@ -28375,6 +28593,8 @@ public DataSnowflakeTasksTasksParametersTraceLevel getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersTransactionAbortOnErrorList <a name="DataSnowflakeTasksTasksParametersTransactionAbortOnErrorList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionAbortOnErrorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionAbortOnErrorList.Initializer"></a>
 
 ```java
@@ -28523,6 +28743,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTransactionAbortOnErrorOutputReference <a name="DataSnowflakeTasksTasksParametersTransactionAbortOnErrorOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionAbortOnErrorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionAbortOnErrorOutputReference.Initializer"></a>
 
@@ -28846,6 +29068,8 @@ public DataSnowflakeTasksTasksParametersTransactionAbortOnError getInternalValue
 
 ### DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelList <a name="DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelList.Initializer"></a>
 
 ```java
@@ -28994,6 +29218,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelOutputReference <a name="DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevelOutputReference.Initializer"></a>
 
@@ -29317,6 +29543,8 @@ public DataSnowflakeTasksTasksParametersTransactionDefaultIsolationLevel getInte
 
 ### DataSnowflakeTasksTasksParametersTwoDigitCenturyStartList <a name="DataSnowflakeTasksTasksParametersTwoDigitCenturyStartList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTwoDigitCenturyStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTwoDigitCenturyStartList.Initializer"></a>
 
 ```java
@@ -29465,6 +29693,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersTwoDigitCenturyStartOutputReference <a name="DataSnowflakeTasksTasksParametersTwoDigitCenturyStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTwoDigitCenturyStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersTwoDigitCenturyStartOutputReference.Initializer"></a>
 
@@ -29788,6 +30018,8 @@ public DataSnowflakeTasksTasksParametersTwoDigitCenturyStart getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersUnsupportedDdlActionList <a name="DataSnowflakeTasksTasksParametersUnsupportedDdlActionList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUnsupportedDdlActionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUnsupportedDdlActionList.Initializer"></a>
 
 ```java
@@ -29936,6 +30168,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersUnsupportedDdlActionOutputReference <a name="DataSnowflakeTasksTasksParametersUnsupportedDdlActionOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUnsupportedDdlActionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUnsupportedDdlActionOutputReference.Initializer"></a>
 
@@ -30259,6 +30493,8 @@ public DataSnowflakeTasksTasksParametersUnsupportedDdlAction getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersUseCachedResultList <a name="DataSnowflakeTasksTasksParametersUseCachedResultList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUseCachedResultList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUseCachedResultList.Initializer"></a>
 
 ```java
@@ -30407,6 +30643,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersUseCachedResultOutputReference <a name="DataSnowflakeTasksTasksParametersUseCachedResultOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUseCachedResultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUseCachedResultOutputReference.Initializer"></a>
 
@@ -30730,6 +30968,8 @@ public DataSnowflakeTasksTasksParametersUseCachedResult getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeList <a name="DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeList.Initializer"></a>
 
 ```java
@@ -30878,6 +31118,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeOutputReference <a name="DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSizeOutputReference.Initializer"></a>
 
@@ -31201,6 +31443,8 @@ public DataSnowflakeTasksTasksParametersUserTaskManagedInitialWarehouseSize getI
 
 ### DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsList <a name="DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsList.Initializer"></a>
 
 ```java
@@ -31349,6 +31593,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference <a name="DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSecondsOutputReference.Initializer"></a>
 
@@ -31672,6 +31918,8 @@ public DataSnowflakeTasksTasksParametersUserTaskMinimumTriggerIntervalInSeconds 
 
 ### DataSnowflakeTasksTasksParametersUserTaskTimeoutMsList <a name="DataSnowflakeTasksTasksParametersUserTaskTimeoutMsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskTimeoutMsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskTimeoutMsList.Initializer"></a>
 
 ```java
@@ -31820,6 +32068,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersUserTaskTimeoutMsOutputReference <a name="DataSnowflakeTasksTasksParametersUserTaskTimeoutMsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskTimeoutMsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersUserTaskTimeoutMsOutputReference.Initializer"></a>
 
@@ -32143,6 +32393,8 @@ public DataSnowflakeTasksTasksParametersUserTaskTimeoutMs getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersWeekOfYearPolicyList <a name="DataSnowflakeTasksTasksParametersWeekOfYearPolicyList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekOfYearPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekOfYearPolicyList.Initializer"></a>
 
 ```java
@@ -32291,6 +32543,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersWeekOfYearPolicyOutputReference <a name="DataSnowflakeTasksTasksParametersWeekOfYearPolicyOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekOfYearPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekOfYearPolicyOutputReference.Initializer"></a>
 
@@ -32614,6 +32868,8 @@ public DataSnowflakeTasksTasksParametersWeekOfYearPolicy getInternalValue();
 
 ### DataSnowflakeTasksTasksParametersWeekStartList <a name="DataSnowflakeTasksTasksParametersWeekStartList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekStartList.Initializer"></a>
 
 ```java
@@ -32762,6 +33018,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksParametersWeekStartOutputReference <a name="DataSnowflakeTasksTasksParametersWeekStartOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksParametersWeekStartOutputReference.Initializer"></a>
 
@@ -33085,6 +33343,8 @@ public DataSnowflakeTasksTasksParametersWeekStart getInternalValue();
 
 ### DataSnowflakeTasksTasksShowOutputList <a name="DataSnowflakeTasksTasksShowOutputList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputList.Initializer"></a>
 
 ```java
@@ -33233,6 +33493,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksShowOutputOutputReference <a name="DataSnowflakeTasksTasksShowOutputOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputOutputReference.Initializer"></a>
 
@@ -33765,6 +34027,8 @@ public DataSnowflakeTasksTasksShowOutput getInternalValue();
 
 ### DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalList <a name="DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalList.Initializer"></a>
 
 ```java
@@ -33913,6 +34177,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalOutputReference <a name="DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTargetCompletionIntervalOutputReference.Initializer"></a>
 
@@ -34214,6 +34480,8 @@ public DataSnowflakeTasksTasksShowOutputTargetCompletionInterval getInternalValu
 
 ### DataSnowflakeTasksTasksShowOutputTaskRelationsList <a name="DataSnowflakeTasksTasksShowOutputTaskRelationsList" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTaskRelationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTaskRelationsList.Initializer"></a>
 
 ```java
@@ -34362,6 +34630,8 @@ public java.lang.String getFqn();
 
 
 ### DataSnowflakeTasksTasksShowOutputTaskRelationsOutputReference <a name="DataSnowflakeTasksTasksShowOutputTaskRelationsOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTaskRelationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeTasks.DataSnowflakeTasksTasksShowOutputTaskRelationsOutputReference.Initializer"></a>
 

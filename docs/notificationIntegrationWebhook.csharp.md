@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationWebhook <a name="NotificationIntegrationWebhook" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhook"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook snowflake_notification_integration_webhook}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook | snowflake_notification_integration_webhook}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhook.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the NotificationIntegrationWeb
 
 The id of the existing NotificationIntegrationWebhook that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1071,7 +1073,7 @@ new NotificationIntegrationWebhookConfig {
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.name">Name</a></code> | <code>string</code> | Specifies the identifier for the notification integration webhook; |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.webhookUrl">WebhookUrl</a></code> | <code>string</code> | Specifies the URL of the webhook. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.comment">Comment</a></code> | <code>string</code> | Specifies a comment for the notification integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#id NotificationIntegrationWebhook#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#id \| NotificationIntegrationWebhook#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts">NotificationIntegrationWebhookTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.webhookBodyTemplate">WebhookBodyTemplate</a></code> | <code>string</code> | Specifies the template of the HTTP request body. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookConfig.property.webhookHeaders">WebhookHeaders</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookWebhookHeaders">NotificationIntegrationWebhookWebhookHeaders</a>[]</code> | webhook_headers block. |
@@ -1161,7 +1163,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#enabled NotificationIntegrationWebhook#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#enabled | NotificationIntegrationWebhook#enabled}
 
 ---
 
@@ -1177,7 +1179,7 @@ Specifies the identifier for the notification integration webhook;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#name NotificationIntegrationWebhook#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#name | NotificationIntegrationWebhook#name}
 
 ---
 
@@ -1193,7 +1195,7 @@ Specifies the URL of the webhook.
 
 It has to use HTTPS and match one of the supported services (Slack, Microsoft Teams, PagerDuty, Jira automation, ServiceNow). A secret in the URL can be replaced with the `SNOWFLAKE_WEBHOOK_SECRET` placeholder.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_url NotificationIntegrationWebhook#webhook_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_url | NotificationIntegrationWebhook#webhook_url}
 
 ---
 
@@ -1207,7 +1209,7 @@ public string Comment { get; set; }
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#comment NotificationIntegrationWebhook#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#comment | NotificationIntegrationWebhook#comment}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#id NotificationIntegrationWebhook#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#id | NotificationIntegrationWebhook#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1236,7 +1238,7 @@ public NotificationIntegrationWebhookTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#timeouts NotificationIntegrationWebhook#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#timeouts | NotificationIntegrationWebhook#timeouts}
 
 ---
 
@@ -1252,7 +1254,7 @@ Specifies the template of the HTTP request body.
 
 `SNOWFLAKE_WEBHOOK_MESSAGE` is replaced with the text of the notification and `SNOWFLAKE_WEBHOOK_SECRET` with the secret. When it is set, `webhook_headers` has to set a matching `Content-Type`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_body_template NotificationIntegrationWebhook#webhook_body_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_body_template | NotificationIntegrationWebhook#webhook_body_template}
 
 ---
 
@@ -1266,7 +1268,7 @@ public IResolvable|NotificationIntegrationWebhookWebhookHeaders[] WebhookHeaders
 
 webhook_headers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_headers NotificationIntegrationWebhook#webhook_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_headers | NotificationIntegrationWebhook#webhook_headers}
 
 ---
 
@@ -1280,7 +1282,7 @@ public string WebhookSecret { get; set; }
 
 Specifies the secret that replaces the `SNOWFLAKE_WEBHOOK_SECRET` placeholder in the URL, the body template, and the headers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_secret NotificationIntegrationWebhook#webhook_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#webhook_secret | NotificationIntegrationWebhook#webhook_secret}
 
 ---
 
@@ -1329,10 +1331,10 @@ new NotificationIntegrationWebhookTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#create NotificationIntegrationWebhook#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#delete NotificationIntegrationWebhook#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#read NotificationIntegrationWebhook#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#update NotificationIntegrationWebhook#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#create \| NotificationIntegrationWebhook#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#delete \| NotificationIntegrationWebhook#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#read \| NotificationIntegrationWebhook#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#update \| NotificationIntegrationWebhook#update}. |
 
 ---
 
@@ -1344,7 +1346,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#create NotificationIntegrationWebhook#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#create | NotificationIntegrationWebhook#create}.
 
 ---
 
@@ -1356,7 +1358,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#delete NotificationIntegrationWebhook#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#delete | NotificationIntegrationWebhook#delete}.
 
 ---
 
@@ -1368,7 +1370,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#read NotificationIntegrationWebhook#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#read | NotificationIntegrationWebhook#read}.
 
 ---
 
@@ -1380,7 +1382,7 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#update NotificationIntegrationWebhook#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#update | NotificationIntegrationWebhook#update}.
 
 ---
 
@@ -1416,7 +1418,7 @@ public string Header { get; set; }
 
 Specifies the name of the header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#header NotificationIntegrationWebhook#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#header | NotificationIntegrationWebhook#header}
 
 ---
 
@@ -1430,13 +1432,15 @@ public string Value { get; set; }
 
 Specifies the value of the header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#value NotificationIntegrationWebhook#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_webhook#value | NotificationIntegrationWebhook#value}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationWebhookDescribeOutputList <a name="NotificationIntegrationWebhookDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookDescribeOutputList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookDescribeOutputList.Initializer"></a>
 
@@ -1586,6 +1590,8 @@ public string Fqn { get; }
 
 
 ### NotificationIntegrationWebhookDescribeOutputOutputReference <a name="NotificationIntegrationWebhookDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookDescribeOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookDescribeOutputOutputReference.Initializer"></a>
 
@@ -1920,6 +1926,8 @@ public NotificationIntegrationWebhookDescribeOutput InternalValue { get; }
 
 ### NotificationIntegrationWebhookShowOutputList <a name="NotificationIntegrationWebhookShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookShowOutputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookShowOutputList.Initializer"></a>
 
 ```csharp
@@ -2068,6 +2076,8 @@ public string Fqn { get; }
 
 
 ### NotificationIntegrationWebhookShowOutputOutputReference <a name="NotificationIntegrationWebhookShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookShowOutputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookShowOutputOutputReference.Initializer"></a>
 
@@ -2412,6 +2422,8 @@ public NotificationIntegrationWebhookShowOutput InternalValue { get; }
 
 
 ### NotificationIntegrationWebhookTimeoutsOutputReference <a name="NotificationIntegrationWebhookTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookTimeoutsOutputReference.Initializer"></a>
 
@@ -2778,6 +2790,8 @@ public IResolvable|NotificationIntegrationWebhookTimeouts InternalValue { get; }
 
 ### NotificationIntegrationWebhookWebhookHeadersList <a name="NotificationIntegrationWebhookWebhookHeadersList" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookWebhookHeadersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookWebhookHeadersList.Initializer"></a>
 
 ```csharp
@@ -2937,6 +2951,8 @@ public IResolvable|NotificationIntegrationWebhookWebhookHeaders[] InternalValue 
 
 
 ### NotificationIntegrationWebhookWebhookHeadersOutputReference <a name="NotificationIntegrationWebhookWebhookHeadersOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookWebhookHeadersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationWebhook.NotificationIntegrationWebhookWebhookHeadersOutputReference.Initializer"></a>
 

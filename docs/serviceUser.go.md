@@ -4,7 +4,9 @@
 
 ### ServiceUser <a name="ServiceUser" id="@cdktn/provider-snowflake.serviceUser.ServiceUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user snowflake_service_user}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user | snowflake_service_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUser.Initializer"></a>
 
@@ -1146,7 +1148,7 @@ The construct id used in the generated config for the ServiceUser to import.
 
 The id of the existing ServiceUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -3479,7 +3481,7 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/serviceuse
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.geographyOutputFormat">GeographyOutputFormat</a></code> | <code>*string</code> | Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.geometryOutputFormat">GeometryOutputFormat</a></code> | <code>*string</code> | Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` \| `WKT` \| `WKB` \| `EWKT` \| `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format). |
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.hybridTableLockTimeout">HybridTableLockTimeout</a></code> | <code>*f64</code> | Number of seconds to wait while trying to acquire row-level locks on a hybrid table, before timing out and aborting the statement. |
-| <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#id ServiceUser#id}. |
+| <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#id \| ServiceUser#id}. |
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.jdbcTreatDecimalAsInt">JdbcTreatDecimalAsInt</a></code> | <code>interface{}</code> | Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int). |
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.jdbcTreatTimestampNtzAsUtc">JdbcTreatTimestampNtzAsUtc</a></code> | <code>interface{}</code> | Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc). |
 | <code><a href="#@cdktn/provider-snowflake.serviceUser.ServiceUserConfig.property.jdbcUseSessionTimezone">JdbcUseSessionTimezone</a></code> | <code>interface{}</code> | Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone). |
@@ -3615,7 +3617,7 @@ Name of the user.
 
 Note that if you do not supply login_name this will be used as login_name. Check the [docs](https://docs.snowflake.net/manuals/sql-reference/sql/create-user.html#required-parameters). Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#name ServiceUser#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#name | ServiceUser#name}
 
 ---
 
@@ -3629,7 +3631,7 @@ AbortDetachedQuery interface{}
 
 Specifies the action that Snowflake performs for in-progress queries if connectivity is lost due to abrupt termination of a session (e.g. network outage, browser termination, service interruption). For more information, check [ABORT_DETACHED_QUERY docs](https://docs.snowflake.com/en/sql-reference/parameters#abort-detached-query).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#abort_detached_query ServiceUser#abort_detached_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#abort_detached_query | ServiceUser#abort_detached_query}
 
 ---
 
@@ -3643,7 +3645,7 @@ ActivePythonProfiler *string
 
 Sets the profiler to use for the session when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). Valid values are (case-insensitive): `LINE` | `MEMORY`. For more information, check [ACTIVE_PYTHON_PROFILER docs](https://docs.snowflake.com/en/sql-reference/parameters#active-python-profiler).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#active_python_profiler ServiceUser#active_python_profiler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#active_python_profiler | ServiceUser#active_python_profiler}
 
 ---
 
@@ -3659,7 +3661,7 @@ Specifies whether autocommit is enabled for the session.
 
 Autocommit determines whether a DML statement, when executed without an active transaction, is automatically committed after the statement successfully completes. For more information, see [Transactions](https://docs.snowflake.com/en/sql-reference/transactions). For more information, check [AUTOCOMMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#autocommit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#autocommit ServiceUser#autocommit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#autocommit | ServiceUser#autocommit}
 
 ---
 
@@ -3675,7 +3677,7 @@ The format of VARCHAR values passed as input to VARCHAR-to-BINARY conversion fun
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64` | `UTF8`. For more information, check [BINARY_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#binary_input_format ServiceUser#binary_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#binary_input_format | ServiceUser#binary_input_format}
 
 ---
 
@@ -3691,7 +3693,7 @@ The format for VARCHAR values returned as output by BINARY-to-VARCHAR conversion
 
 For more information, see [Binary input and output](https://docs.snowflake.com/en/sql-reference/binary-input-output). Valid values are (case-insensitive): `HEX` | `BASE64`. For more information, check [BINARY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#binary-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#binary_output_format ServiceUser#binary_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#binary_output_format | ServiceUser#binary_output_format}
 
 ---
 
@@ -3705,7 +3707,7 @@ ClientEnableLogInfoStatementParameters interface{}
 
 Enables users to log the data values bound to [PreparedStatements](https://docs.snowflake.com/en/developer-guide/jdbc/jdbc-api.html#label-jdbc-api-preparedstatement). For more information, check [CLIENT_ENABLE_LOG_INFO_STATEMENT_PARAMETERS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-enable-log-info-statement-parameters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_enable_log_info_statement_parameters ServiceUser#client_enable_log_info_statement_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_enable_log_info_statement_parameters | ServiceUser#client_enable_log_info_statement_parameters}
 
 ---
 
@@ -3721,7 +3723,7 @@ Parameter that specifies the maximum amount of memory the JDBC driver or ODBC dr
 
 For more information, check [CLIENT_MEMORY_LIMIT docs](https://docs.snowflake.com/en/sql-reference/parameters#client-memory-limit).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_memory_limit ServiceUser#client_memory_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_memory_limit | ServiceUser#client_memory_limit}
 
 ---
 
@@ -3737,7 +3739,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly. For more information, check [CLIENT_METADATA_REQUEST_USE_CONNECTION_CTX docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-request-use-connection-ctx).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_metadata_request_use_connection_ctx ServiceUser#client_metadata_request_use_connection_ctx}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_metadata_request_use_connection_ctx | ServiceUser#client_metadata_request_use_connection_ctx}
 
 ---
 
@@ -3753,7 +3755,7 @@ For specific ODBC functions and JDBC methods, this parameter can change the defa
 
 The narrower search typically returns fewer rows and executes more quickly ([more details on the usage](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database)). For more information, check [CLIENT_METADATA_USE_SESSION_DATABASE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-metadata-use-session-database).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_metadata_use_session_database ServiceUser#client_metadata_use_session_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_metadata_use_session_database | ServiceUser#client_metadata_use_session_database}
 
 ---
 
@@ -3769,7 +3771,7 @@ Parameter that specifies the number of threads used by the client to pre-fetch l
 
 The driver will attempt to honor the parameter value, but defines the minimum and maximum values (depending on your system’s resources) to improve performance. For more information, check [CLIENT_PREFETCH_THREADS docs](https://docs.snowflake.com/en/sql-reference/parameters#client-prefetch-threads).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_prefetch_threads ServiceUser#client_prefetch_threads}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_prefetch_threads | ServiceUser#client_prefetch_threads}
 
 ---
 
@@ -3785,7 +3787,7 @@ Parameter that specifies the maximum size of each set (or chunk) of query result
 
 The JDBC driver downloads query results in chunks. For more information, check [CLIENT_RESULT_CHUNK_SIZE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-chunk-size).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_result_chunk_size ServiceUser#client_result_chunk_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_result_chunk_size | ServiceUser#client_result_chunk_size}
 
 ---
 
@@ -3799,7 +3801,7 @@ ClientResultColumnCaseInsensitive interface{}
 
 Parameter that indicates whether to match column name case-insensitively in ResultSet.get* methods in JDBC. For more information, check [CLIENT_RESULT_COLUMN_CASE_INSENSITIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-result-column-case-insensitive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_result_column_case_insensitive ServiceUser#client_result_column_case_insensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_result_column_case_insensitive | ServiceUser#client_result_column_case_insensitive}
 
 ---
 
@@ -3815,7 +3817,7 @@ Parameter that indicates whether to force a user to log in again after a period 
 
 For more information, check [CLIENT_SESSION_KEEP_ALIVE docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_session_keep_alive ServiceUser#client_session_keep_alive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_session_keep_alive | ServiceUser#client_session_keep_alive}
 
 ---
 
@@ -3829,7 +3831,7 @@ ClientSessionKeepAliveHeartbeatFrequency *f64
 
 Number of seconds in-between client attempts to update the token for the session. For more information, check [CLIENT_SESSION_KEEP_ALIVE_HEARTBEAT_FREQUENCY docs](https://docs.snowflake.com/en/sql-reference/parameters#client-session-keep-alive-heartbeat-frequency).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_session_keep_alive_heartbeat_frequency ServiceUser#client_session_keep_alive_heartbeat_frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_session_keep_alive_heartbeat_frequency | ServiceUser#client_session_keep_alive_heartbeat_frequency}
 
 ---
 
@@ -3843,7 +3845,7 @@ ClientTimestampTypeMapping *string
 
 Specifies the [TIMESTAMP_* variation](https://docs.snowflake.com/en/sql-reference/data-types-datetime.html#label-datatypes-timestamp-variations) to use when binding timestamp variables for JDBC or ODBC applications that use the bind API to load data. Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ`. For more information, check [CLIENT_TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#client-timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_timestamp_type_mapping ServiceUser#client_timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#client_timestamp_type_mapping | ServiceUser#client_timestamp_type_mapping}
 
 ---
 
@@ -3857,7 +3859,7 @@ Comment *string
 
 Specifies a comment for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#comment ServiceUser#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#comment | ServiceUser#comment}
 
 ---
 
@@ -3873,7 +3875,7 @@ Specifies the format for TIMESTAMP values in CSV files downloaded from Snowsight
 
 If this parameter is not set, [TIMESTAMP_LTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ltz-output-format) will be used for TIMESTAMP_LTZ values, [TIMESTAMP_TZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-tz-output-format) will be used for TIMESTAMP_TZ and [TIMESTAMP_NTZ_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-ntz-output-format) for TIMESTAMP_NTZ values. For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output) or [Download your query results](https://docs.snowflake.com/en/user-guide/ui-snowsight-query.html#label-snowsight-download-query-results). For more information, check [CSV_TIMESTAMP_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#csv-timestamp-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#csv_timestamp_format ServiceUser#csv_timestamp_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#csv_timestamp_format | ServiceUser#csv_timestamp_format}
 
 ---
 
@@ -3889,7 +3891,7 @@ Specifies the input format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#date_input_format ServiceUser#date_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#date_input_format | ServiceUser#date_input_format}
 
 ---
 
@@ -3905,7 +3907,7 @@ Specifies the display format for the DATE data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [DATE_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#date-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#date_output_format ServiceUser#date_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#date_output_format | ServiceUser#date_output_format}
 
 ---
 
@@ -3921,7 +3923,7 @@ Specifies the number of days after which the user status is set to `Expired` and
 
 This is useful for defining temporary users (i.e. users who should only have access to Snowflake for a limited time period). In general, you should not set this property for [account administrators](https://docs.snowflake.com/en/user-guide/security-access-control-considerations.html#label-accountadmin-users) (i.e. users with the `ACCOUNTADMIN` role) because Snowflake locks them out when they become `Expired`. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#days_to_expiry ServiceUser#days_to_expiry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#days_to_expiry | ServiceUser#days_to_expiry}
 
 ---
 
@@ -3937,7 +3939,7 @@ Specifies the namespace (database only or database and schema) that is active by
 
 Note that the CREATE USER operation does not verify that the namespace exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_namespace ServiceUser#default_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_namespace | ServiceUser#default_namespace}
 
 ---
 
@@ -3953,7 +3955,7 @@ Specifies the role that is active by default for the user’s session upon login
 
 Note that specifying a default role for a user does **not** grant the role to the user. The role must be granted explicitly to the user using the [GRANT ROLE](https://docs.snowflake.com/en/sql-reference/sql/grant-role) command. In addition, the CREATE USER operation does not verify that the role exists. For more information about this resource, see [docs](./account_role).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_role ServiceUser#default_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_role | ServiceUser#default_role}
 
 ---
 
@@ -3969,7 +3971,7 @@ DefaultSecondaryRolesOption *string
 
 Valid values are (case-insensitive): `DEFAULT` | `NONE` | `ALL`. More information can be found in [doc](https://docs.snowflake.com/en/sql-reference/sql/create-user#optional-object-properties-objectproperties).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_secondary_roles_option ServiceUser#default_secondary_roles_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_secondary_roles_option | ServiceUser#default_secondary_roles_option}
 
 ---
 
@@ -3985,7 +3987,7 @@ Specifies the virtual warehouse that is active by default for the user’s sessi
 
 Note that the CREATE USER operation does not verify that the warehouse exists. For more information about this resource, see [docs](./warehouse).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_warehouse ServiceUser#default_warehouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_warehouse | ServiceUser#default_warehouse}
 
 ---
 
@@ -3999,7 +4001,7 @@ DefaultWorkloadIdentity ServiceUserDefaultWorkloadIdentity
 
 default_workload_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_workload_identity ServiceUser#default_workload_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#default_workload_identity | ServiceUser#default_workload_identity}
 
 ---
 
@@ -4015,7 +4017,7 @@ Disabled *string
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#disabled ServiceUser#disabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#disabled | ServiceUser#disabled}
 
 ---
 
@@ -4029,7 +4031,7 @@ DisplayName *string
 
 Name displayed for the user in the Snowflake web interface.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#display_name ServiceUser#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#display_name | ServiceUser#display_name}
 
 ---
 
@@ -4043,7 +4045,7 @@ Email *string
 
 Email address for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#email ServiceUser#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#email | ServiceUser#email}
 
 ---
 
@@ -4059,7 +4061,7 @@ Specifies whether the output returned by the GET_DDL function contains data type
 
 Data type synonyms are also called data type aliases. For more information, check [ENABLE_GET_DDL_USE_DATA_TYPE_ALIAS docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-get-ddl-use-data-type-alias).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_get_ddl_use_data_type_alias ServiceUser#enable_get_ddl_use_data_type_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_get_ddl_use_data_type_alias | ServiceUser#enable_get_ddl_use_data_type_alias}
 
 ---
 
@@ -4073,7 +4075,7 @@ EnableUnloadPhysicalTypeOptimization interface{}
 
 Specifies whether to set the schema for unloaded Parquet files based on the logical column data types (i.e. the types in the unload SQL query or source table) or on the unloaded column values (i.e. the smallest data types and precision that support the values in the output columns of the unload SQL statement or source table). For more information, check [ENABLE_UNLOAD_PHYSICAL_TYPE_OPTIMIZATION docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unload-physical-type-optimization).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_unload_physical_type_optimization ServiceUser#enable_unload_physical_type_optimization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_unload_physical_type_optimization | ServiceUser#enable_unload_physical_type_optimization}
 
 ---
 
@@ -4089,7 +4091,7 @@ Controls whether query text is redacted if a SQL query fails due to a syntax or 
 
 If FALSE, the content of a failed query is redacted in the views, pages, and functions that provide a query history. Only users with a role that is granted or inherits the AUDIT privilege can set the ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR parameter. When using the ALTER USER command to set the parameter to TRUE for a particular user, modify the user that you want to see the query text, not the user who executed the query (if those are different users). For more information, check [ENABLE_UNREDACTED_QUERY_SYNTAX_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#enable-unredacted-query-syntax-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_unredacted_query_syntax_error ServiceUser#enable_unredacted_query_syntax_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#enable_unredacted_query_syntax_error | ServiceUser#enable_unredacted_query_syntax_error}
 
 ---
 
@@ -4103,7 +4105,7 @@ ErrorOnNondeterministicMerge interface{}
 
 Specifies whether to return an error when the [MERGE](https://docs.snowflake.com/en/sql-reference/sql/merge) command is used to update or delete a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_MERGE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-merge).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#error_on_nondeterministic_merge ServiceUser#error_on_nondeterministic_merge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#error_on_nondeterministic_merge | ServiceUser#error_on_nondeterministic_merge}
 
 ---
 
@@ -4117,7 +4119,7 @@ ErrorOnNondeterministicUpdate interface{}
 
 Specifies whether to return an error when the [UPDATE](https://docs.snowflake.com/en/sql-reference/sql/update) command is used to update a target row that joins multiple source rows and the system cannot determine the action to perform on the target row. For more information, check [ERROR_ON_NONDETERMINISTIC_UPDATE docs](https://docs.snowflake.com/en/sql-reference/parameters#error-on-nondeterministic-update).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#error_on_nondeterministic_update ServiceUser#error_on_nondeterministic_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#error_on_nondeterministic_update | ServiceUser#error_on_nondeterministic_update}
 
 ---
 
@@ -4131,7 +4133,7 @@ GeographyOutputFormat *string
 
 Display format for [GEOGRAPHY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geography). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOGRAPHY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geography-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#geography_output_format ServiceUser#geography_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#geography_output_format | ServiceUser#geography_output_format}
 
 ---
 
@@ -4145,7 +4147,7 @@ GeometryOutputFormat *string
 
 Display format for [GEOMETRY values](https://docs.snowflake.com/en/sql-reference/data-types-geospatial.html#label-data-types-geometry). Valid values are (case-insensitive): `GeoJSON` | `WKT` | `WKB` | `EWKT` | `EWKB`. For more information, check [GEOMETRY_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#geometry-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#geometry_output_format ServiceUser#geometry_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#geometry_output_format | ServiceUser#geometry_output_format}
 
 ---
 
@@ -4161,7 +4163,7 @@ Number of seconds to wait while trying to acquire row-level locks on a hybrid ta
 
 For more information, check [HYBRID_TABLE_LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#hybrid-table-lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#hybrid_table_lock_timeout ServiceUser#hybrid_table_lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#hybrid_table_lock_timeout | ServiceUser#hybrid_table_lock_timeout}
 
 ---
 
@@ -4173,7 +4175,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#id ServiceUser#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#id | ServiceUser#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -4190,7 +4192,7 @@ JdbcTreatDecimalAsInt interface{}
 
 Specifies how JDBC processes columns that have a scale of zero (0). For more information, check [JDBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_treat_decimal_as_int ServiceUser#jdbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_treat_decimal_as_int | ServiceUser#jdbc_treat_decimal_as_int}
 
 ---
 
@@ -4204,7 +4206,7 @@ JdbcTreatTimestampNtzAsUtc interface{}
 
 Specifies how JDBC processes TIMESTAMP_NTZ values ([more details](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc)). For more information, check [JDBC_TREAT_TIMESTAMP_NTZ_AS_UTC docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-treat-timestamp-ntz-as-utc).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_treat_timestamp_ntz_as_utc ServiceUser#jdbc_treat_timestamp_ntz_as_utc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_treat_timestamp_ntz_as_utc | ServiceUser#jdbc_treat_timestamp_ntz_as_utc}
 
 ---
 
@@ -4218,7 +4220,7 @@ JdbcUseSessionTimezone interface{}
 
 Specifies whether the JDBC Driver uses the time zone of the JVM or the time zone of the session (specified by the [TIMEZONE](https://docs.snowflake.com/en/sql-reference/parameters#label-timezone) parameter) for the getDate(), getTime(), and getTimestamp() methods of the ResultSet class. For more information, check [JDBC_USE_SESSION_TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#jdbc-use-session-timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_use_session_timezone ServiceUser#jdbc_use_session_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#jdbc_use_session_timezone | ServiceUser#jdbc_use_session_timezone}
 
 ---
 
@@ -4234,7 +4236,7 @@ Specifies the number of blank spaces to indent each new element in JSON output i
 
 Also specifies whether to insert newline characters after each element. For more information, check [JSON_INDENT docs](https://docs.snowflake.com/en/sql-reference/parameters#json-indent).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#json_indent ServiceUser#json_indent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#json_indent | ServiceUser#json_indent}
 
 ---
 
@@ -4248,7 +4250,7 @@ JsTreatIntegerAsBigint interface{}
 
 Specifies how the Snowflake Node.js Driver processes numeric columns that have a scale of zero (0), for example INTEGER or NUMBER(p, 0). For more information, check [JS_TREAT_INTEGER_AS_BIGINT docs](https://docs.snowflake.com/en/sql-reference/parameters#js-treat-integer-as-bigint).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#js_treat_integer_as_bigint ServiceUser#js_treat_integer_as_bigint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#js_treat_integer_as_bigint | ServiceUser#js_treat_integer_as_bigint}
 
 ---
 
@@ -4264,7 +4266,7 @@ Number of seconds to wait while trying to lock a resource, before timing out and
 
 For more information, check [LOCK_TIMEOUT docs](https://docs.snowflake.com/en/sql-reference/parameters#lock-timeout).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#lock_timeout ServiceUser#lock_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#lock_timeout | ServiceUser#lock_timeout}
 
 ---
 
@@ -4280,7 +4282,7 @@ Specifies the severity level of log events (rows with record type EVENT) that sh
 
 Log events at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_EVENT_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-event-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#log_event_level ServiceUser#log_event_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#log_event_level | ServiceUser#log_event_level}
 
 ---
 
@@ -4296,7 +4298,7 @@ The name users use to log in.
 
 If not supplied, snowflake will use name instead. Login names are always case-insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#login_name ServiceUser#login_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#login_name | ServiceUser#login_name}
 
 ---
 
@@ -4312,7 +4314,7 @@ Specifies the severity level of messages that should be ingested and made availa
 
 Messages at the specified level (and at more severe levels) are ingested. Valid values are (case-insensitive): `TRACE` | `DEBUG` | `INFO` | `WARN` | `ERROR` | `FATAL` | `OFF`. For more information, check [LOG_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#log-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#log_level ServiceUser#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#log_level | ServiceUser#log_level}
 
 ---
 
@@ -4328,7 +4330,7 @@ MinsToUnlock *f64
 
 To protect against unauthorized user login, Snowflake places a temporary lock on a user after five consecutive unsuccessful login attempts. When creating a user, this property can be set to prevent them from logging in until the specified amount of time passes. To remove a lock immediately for a user, specify a value of 0 for this parameter. **Note** because this value changes continuously after setting it, the provider is currently NOT handling the external changes to it. External changes for this field won't be detected. In case you want to apply external changes, you can re-create the resource manually using "terraform taint".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#mins_to_unlock ServiceUser#mins_to_unlock}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#mins_to_unlock | ServiceUser#mins_to_unlock}
 
 ---
 
@@ -4342,7 +4344,7 @@ MultiStatementCount *f64
 
 Number of statements to execute when using the multi-statement capability. For more information, check [MULTI_STATEMENT_COUNT docs](https://docs.snowflake.com/en/sql-reference/parameters#multi-statement-count).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#multi_statement_count ServiceUser#multi_statement_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#multi_statement_count | ServiceUser#multi_statement_count}
 
 ---
 
@@ -4358,7 +4360,7 @@ Specifies the network policy to enforce for your account.
 
 Network policies enable restricting access to your account based on users’ IP address. For more details, see [Controlling network traffic with network policies](https://docs.snowflake.com/en/user-guide/network-policies). For more information, check [NETWORK_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#network-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#network_policy ServiceUser#network_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#network_policy | ServiceUser#network_policy}
 
 ---
 
@@ -4374,7 +4376,7 @@ Specifies whether the ORDER or NOORDER property is set by default when you creat
 
 The ORDER and NOORDER properties determine whether or not the values are generated for the sequence or auto-incremented column in [increasing or decreasing order](https://docs.snowflake.com/en/user-guide/querying-sequences.html#label-querying-sequences-increasing-values). For more information, check [NOORDER_SEQUENCE_AS_DEFAULT docs](https://docs.snowflake.com/en/sql-reference/parameters#noorder-sequence-as-default).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#noorder_sequence_as_default ServiceUser#noorder_sequence_as_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#noorder_sequence_as_default | ServiceUser#noorder_sequence_as_default}
 
 ---
 
@@ -4388,7 +4390,7 @@ OdbcTreatDecimalAsInt interface{}
 
 Specifies how ODBC processes columns that have a scale of zero (0). For more information, check [ODBC_TREAT_DECIMAL_AS_INT docs](https://docs.snowflake.com/en/sql-reference/parameters#odbc-treat-decimal-as-int).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#odbc_treat_decimal_as_int ServiceUser#odbc_treat_decimal_as_int}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#odbc_treat_decimal_as_int | ServiceUser#odbc_treat_decimal_as_int}
 
 ---
 
@@ -4402,7 +4404,7 @@ PreventUnloadToInternalStages interface{}
 
 Specifies whether to prevent data unload operations to internal (Snowflake) stages using [COPY INTO location](https://docs.snowflake.com/en/sql-reference/sql/copy-into-location) statements. For more information, check [PREVENT_UNLOAD_TO_INTERNAL_STAGES docs](https://docs.snowflake.com/en/sql-reference/parameters#prevent-unload-to-internal-stages).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#prevent_unload_to_internal_stages ServiceUser#prevent_unload_to_internal_stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#prevent_unload_to_internal_stages | ServiceUser#prevent_unload_to_internal_stages}
 
 ---
 
@@ -4416,7 +4418,7 @@ PythonProfilerModules *string
 
 Specifies the list of Python modules to include in a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_MODULES docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-modules).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#python_profiler_modules ServiceUser#python_profiler_modules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#python_profiler_modules | ServiceUser#python_profiler_modules}
 
 ---
 
@@ -4430,7 +4432,7 @@ PythonProfilerTargetStage *string
 
 Specifies the fully-qualified name of the stage in which to save a report when [profiling Python handler code](https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-profiler). For more information, check [PYTHON_PROFILER_TARGET_STAGE docs](https://docs.snowflake.com/en/sql-reference/parameters#python-profiler-target-stage).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#python_profiler_target_stage ServiceUser#python_profiler_target_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#python_profiler_target_stage | ServiceUser#python_profiler_target_stage}
 
 ---
 
@@ -4446,7 +4448,7 @@ Optional string that can be used to tag queries and other SQL statements execute
 
 The tags are displayed in the output of the [QUERY_HISTORY, QUERY_HISTORY_BY_*](https://docs.snowflake.com/en/sql-reference/functions/query_history) functions. For more information, check [QUERY_TAG docs](https://docs.snowflake.com/en/sql-reference/parameters#query-tag).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#query_tag ServiceUser#query_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#query_tag | ServiceUser#query_tag}
 
 ---
 
@@ -4460,7 +4462,7 @@ QuotedIdentifiersIgnoreCase interface{}
 
 If true, the case of quoted identifiers is ignored. For more information, check [QUOTED_IDENTIFIERS_IGNORE_CASE docs](https://docs.snowflake.com/en/sql-reference/parameters#quoted-identifiers-ignore-case).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#quoted_identifiers_ignore_case ServiceUser#quoted_identifiers_ignore_case}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#quoted_identifiers_ignore_case | ServiceUser#quoted_identifiers_ignore_case}
 
 ---
 
@@ -4476,7 +4478,7 @@ Specifies the maximum number of rows returned in a result set.
 
 A value of 0 specifies no maximum. For more information, check [ROWS_PER_RESULTSET docs](https://docs.snowflake.com/en/sql-reference/parameters#rows-per-resultset).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rows_per_resultset ServiceUser#rows_per_resultset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rows_per_resultset | ServiceUser#rows_per_resultset}
 
 ---
 
@@ -4490,7 +4492,7 @@ RsaPublicKey *string
 
 Specifies the user’s RSA public key; used for key-pair authentication. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key ServiceUser#rsa_public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key | ServiceUser#rsa_public_key}
 
 ---
 
@@ -4506,7 +4508,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2 ServiceUser#rsa_public_key_2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2 | ServiceUser#rsa_public_key_2}
 
 ---
 
@@ -4522,7 +4524,7 @@ Specifies the user’s second RSA public key;
 
 used to rotate the public and private keys for key-pair authentication based on an expiration schedule set by your organization. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_2_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_2_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2_wo ServiceUser#rsa_public_key_2_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2_wo | ServiceUser#rsa_public_key_2_wo}
 
 ---
 
@@ -4538,7 +4540,7 @@ Version counter for `rsa_public_key_2_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_2_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2_wo_version ServiceUser#rsa_public_key_2_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_2_wo_version | ServiceUser#rsa_public_key_2_wo_version}
 
 ---
 
@@ -4554,7 +4556,7 @@ Specifies the user’s RSA public key;
 
 used for key-pair authentication. Must be on 1 line without header and trailer. The value of this field is never saved in the Terraform plan or state, so it can be set from an ephemeral resource. Requires Terraform 1.11 or later. Because Terraform can not detect changes to a write-only value, changes to this field are applied only when `rsa_public_key_wo_version` changes. External changes for this field won't be detected; to push the value from your configuration to Snowflake again, increment `rsa_public_key_wo_version`. Conflicts with the non-write-only variant of this field. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_wo ServiceUser#rsa_public_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_wo | ServiceUser#rsa_public_key_wo}
 
 ---
 
@@ -4570,7 +4572,7 @@ Version counter for `rsa_public_key_wo`.
 
 Because Terraform can not detect changes to a write-only value, increment this field to push the current value of `rsa_public_key_wo` to Snowflake. Removing both fields unsets the value. This field can be only used when `WRITE_ONLY_ATTRIBUTES` option is specified in provider block in the [`experimental_features_enabled`](../#experimental_features_enabled-1) field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_wo_version ServiceUser#rsa_public_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#rsa_public_key_wo_version | ServiceUser#rsa_public_key_wo_version}
 
 ---
 
@@ -4586,7 +4588,7 @@ Specifies the DNS name of an Amazon S3 interface endpoint.
 
 Requests sent to the internal stage of an account via [AWS PrivateLink for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/privatelink-interface-endpoints.html) use this endpoint to connect. For more information, see [Accessing Internal stages with dedicated interface endpoints](https://docs.snowflake.com/en/user-guide/private-internal-stages-aws.html#label-aws-privatelink-internal-stage-network-isolation). For more information, check [S3_STAGE_VPCE_DNS_NAME docs](https://docs.snowflake.com/en/sql-reference/parameters#s3-stage-vpce-dns-name).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#s3_stage_vpce_dns_name ServiceUser#s3_stage_vpce_dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#s3_stage_vpce_dns_name | ServiceUser#s3_stage_vpce_dns_name}
 
 ---
 
@@ -4602,7 +4604,7 @@ Specifies the path to search to resolve unqualified object names in queries.
 
 For more information, see [Name resolution in queries](https://docs.snowflake.com/en/sql-reference/name-resolution.html#label-object-name-resolution-search-path). Comma-separated list of identifiers. An identifier can be a fully or partially qualified schema name. For more information, check [SEARCH_PATH docs](https://docs.snowflake.com/en/sql-reference/parameters#search-path).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#search_path ServiceUser#search_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#search_path | ServiceUser#search_path}
 
 ---
 
@@ -4618,7 +4620,7 @@ Specifies the name of a consumer account to simulate for testing/validating shar
 
 When this parameter is set in a session, shared views return rows as if executed in the specified consumer account rather than the provider account. For more information, check [SIMULATED_DATA_SHARING_CONSUMER docs](https://docs.snowflake.com/en/sql-reference/parameters#simulated-data-sharing-consumer).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#simulated_data_sharing_consumer ServiceUser#simulated_data_sharing_consumer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#simulated_data_sharing_consumer | ServiceUser#simulated_data_sharing_consumer}
 
 ---
 
@@ -4632,7 +4634,7 @@ StatementQueuedTimeoutInSeconds *f64
 
 Amount of time, in seconds, a SQL statement (query, DDL, DML, etc.) remains queued for a warehouse before it is canceled by the system. This parameter can be used in conjunction with the [MAX_CONCURRENCY_LEVEL](https://docs.snowflake.com/en/sql-reference/parameters#label-max-concurrency-level) parameter to ensure a warehouse is never backlogged. For more information, check [STATEMENT_QUEUED_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-queued-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#statement_queued_timeout_in_seconds ServiceUser#statement_queued_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#statement_queued_timeout_in_seconds | ServiceUser#statement_queued_timeout_in_seconds}
 
 ---
 
@@ -4646,7 +4648,7 @@ StatementTimeoutInSeconds *f64
 
 Amount of time, in seconds, after which a running SQL statement (query, DDL, DML, etc.) is canceled by the system. For more information, check [STATEMENT_TIMEOUT_IN_SECONDS docs](https://docs.snowflake.com/en/sql-reference/parameters#statement-timeout-in-seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#statement_timeout_in_seconds ServiceUser#statement_timeout_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#statement_timeout_in_seconds | ServiceUser#statement_timeout_in_seconds}
 
 ---
 
@@ -4660,7 +4662,7 @@ StrictJsonOutput interface{}
 
 This parameter specifies whether JSON output in a session is compatible with the general standard (as described by [http://json.org](http://json.org)). By design, Snowflake allows JSON input that contains non-standard values; however, these non-standard values might result in Snowflake outputting JSON that is incompatible with other platforms and languages. This parameter, when enabled, ensures that Snowflake outputs valid/compatible JSON. For more information, check [STRICT_JSON_OUTPUT docs](https://docs.snowflake.com/en/sql-reference/parameters#strict-json-output).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#strict_json_output ServiceUser#strict_json_output}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#strict_json_output | ServiceUser#strict_json_output}
 
 ---
 
@@ -4676,7 +4678,7 @@ Specifies the input format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported time format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of times stored in the system during the session). For more information, check [TIME_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#time_input_format ServiceUser#time_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#time_input_format | ServiceUser#time_input_format}
 
 ---
 
@@ -4692,7 +4694,7 @@ Specifies the display format for the TIME data type.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIME_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#time-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#time_output_format ServiceUser#time_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#time_output_format | ServiceUser#time_output_format}
 
 ---
 
@@ -4706,7 +4708,7 @@ TimestampDayIsAlways24H interface{}
 
 Specifies whether the [DATEADD](https://docs.snowflake.com/en/sql-reference/functions/dateadd) function (and its aliases) always consider a day to be exactly 24 hours for expressions that span multiple days. For more information, check [TIMESTAMP_DAY_IS_ALWAYS_24H docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-day-is-always-24h).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_day_is_always_24h ServiceUser#timestamp_day_is_always_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_day_is_always_24h | ServiceUser#timestamp_day_is_always_24h}
 
 ---
 
@@ -4722,7 +4724,7 @@ Specifies the input format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). Any valid, supported timestamp format or AUTO (AUTO specifies that Snowflake attempts to automatically detect the format of timestamps stored in the system during the session). For more information, check [TIMESTAMP_INPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-input-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_input_format ServiceUser#timestamp_input_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_input_format | ServiceUser#timestamp_input_format}
 
 ---
 
@@ -4738,7 +4740,7 @@ Specifies the display format for the TIMESTAMP_LTZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_LTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ltz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_ltz_output_format ServiceUser#timestamp_ltz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_ltz_output_format | ServiceUser#timestamp_ltz_output_format}
 
 ---
 
@@ -4752,7 +4754,7 @@ TimestampNtzOutputFormat *string
 
 Specifies the display format for the TIMESTAMP_NTZ data type. For more information, check [TIMESTAMP_NTZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-ntz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_ntz_output_format ServiceUser#timestamp_ntz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_ntz_output_format | ServiceUser#timestamp_ntz_output_format}
 
 ---
 
@@ -4768,7 +4770,7 @@ Specifies the display format for the TIMESTAMP data type alias.
 
 For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_output_format ServiceUser#timestamp_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_output_format | ServiceUser#timestamp_output_format}
 
 ---
 
@@ -4784,7 +4786,7 @@ Specifies the TIMESTAMP_* variation that the TIMESTAMP data type alias maps to.
 
 Valid values are (case-insensitive): `TIMESTAMP_LTZ` | `TIMESTAMP_NTZ` | `TIMESTAMP_TZ`. For more information, check [TIMESTAMP_TYPE_MAPPING docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-type-mapping).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_type_mapping ServiceUser#timestamp_type_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_type_mapping | ServiceUser#timestamp_type_mapping}
 
 ---
 
@@ -4800,7 +4802,7 @@ Specifies the display format for the TIMESTAMP_TZ data type.
 
 If no format is specified, defaults to [TIMESTAMP_OUTPUT_FORMAT](https://docs.snowflake.com/en/sql-reference/parameters#label-timestamp-output-format). For more information, see [Date and time input and output formats](https://docs.snowflake.com/en/sql-reference/date-time-input-output). For more information, check [TIMESTAMP_TZ_OUTPUT_FORMAT docs](https://docs.snowflake.com/en/sql-reference/parameters#timestamp-tz-output-format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_tz_output_format ServiceUser#timestamp_tz_output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timestamp_tz_output_format | ServiceUser#timestamp_tz_output_format}
 
 ---
 
@@ -4816,7 +4818,7 @@ Specifies the time zone for the session.
 
 You can specify a [time zone name](https://data.iana.org/time-zones/tzdb-2021a/zone1970.tab) or a [link name](https://data.iana.org/time-zones/tzdb-2021a/backward) from release 2021a of the [IANA Time Zone Database](https://www.iana.org/time-zones) (e.g. America/Los_Angeles, Europe/London, UTC, Etc/GMT, etc.). For more information, check [TIMEZONE docs](https://docs.snowflake.com/en/sql-reference/parameters#timezone).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timezone ServiceUser#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#timezone | ServiceUser#timezone}
 
 ---
 
@@ -4832,7 +4834,7 @@ Controls how trace events are ingested into the event table.
 
 Valid values are (case-insensitive): `ALWAYS` | `ON_EVENT` | `PROPAGATE` | `OFF`. For more information, check [TRACE_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#trace-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#trace_level ServiceUser#trace_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#trace_level | ServiceUser#trace_level}
 
 ---
 
@@ -4848,7 +4850,7 @@ Specifies the action to perform when a statement issued within a non-autocommit 
 
 For more information, check [TRANSACTION_ABORT_ON_ERROR docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-abort-on-error).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#transaction_abort_on_error ServiceUser#transaction_abort_on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#transaction_abort_on_error | ServiceUser#transaction_abort_on_error}
 
 ---
 
@@ -4864,7 +4866,7 @@ Specifies the isolation level for transactions in the user session.
 
 Valid values are (case-insensitive): `READ COMMITTED`. For more information, check [TRANSACTION_DEFAULT_ISOLATION_LEVEL docs](https://docs.snowflake.com/en/sql-reference/parameters#transaction-default-isolation-level).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#transaction_default_isolation_level ServiceUser#transaction_default_isolation_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#transaction_default_isolation_level | ServiceUser#transaction_default_isolation_level}
 
 ---
 
@@ -4878,7 +4880,7 @@ TwoDigitCenturyStart *f64
 
 Specifies the “century start” year for 2-digit years (i.e. the earliest year such dates can represent). This parameter prevents ambiguous dates when importing or converting data with the `YY` date format component (i.e. years represented as 2 digits). For more information, check [TWO_DIGIT_CENTURY_START docs](https://docs.snowflake.com/en/sql-reference/parameters#two-digit-century-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#two_digit_century_start ServiceUser#two_digit_century_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#two_digit_century_start | ServiceUser#two_digit_century_start}
 
 ---
 
@@ -4892,7 +4894,7 @@ UnsupportedDdlAction *string
 
 Determines if an unsupported (i.e. non-default) value specified for a constraint property returns an error. Valid values are (case-insensitive): `IGNORE` | `FAIL`. For more information, check [UNSUPPORTED_DDL_ACTION docs](https://docs.snowflake.com/en/sql-reference/parameters#unsupported-ddl-action).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#unsupported_ddl_action ServiceUser#unsupported_ddl_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#unsupported_ddl_action | ServiceUser#unsupported_ddl_action}
 
 ---
 
@@ -4908,7 +4910,7 @@ Specifies whether to reuse persisted query results, if available, when a matchin
 
 For more information, check [USE_CACHED_RESULT docs](https://docs.snowflake.com/en/sql-reference/parameters#use-cached-result).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#use_cached_result ServiceUser#use_cached_result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#use_cached_result | ServiceUser#use_cached_result}
 
 ---
 
@@ -4924,7 +4926,7 @@ Specifies how the weeks in a given year are computed.
 
 `0`: The semantics used are equivalent to the ISO semantics, in which a week belongs to a given year if at least 4 days of that week are in that year. `1`: January 1 is included in the first week of the year and December 31 is included in the last week of the year. For more information, check [WEEK_OF_YEAR_POLICY docs](https://docs.snowflake.com/en/sql-reference/parameters#week-of-year-policy).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#week_of_year_policy ServiceUser#week_of_year_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#week_of_year_policy | ServiceUser#week_of_year_policy}
 
 ---
 
@@ -4940,7 +4942,7 @@ Specifies the first day of the week (used by week-related date functions).
 
 `0`: Legacy Snowflake behavior is used (i.e. ISO-like semantics). `1` (Monday) to `7` (Sunday): All the week-related functions use weeks that start on the specified day of the week. For more information, check [WEEK_START docs](https://docs.snowflake.com/en/sql-reference/parameters#week-start).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#week_start ServiceUser#week_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#week_start | ServiceUser#week_start}
 
 ---
 
@@ -4980,7 +4982,7 @@ Aws ServiceUserDefaultWorkloadIdentityAws
 
 aws block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#aws ServiceUser#aws}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#aws | ServiceUser#aws}
 
 ---
 
@@ -4994,7 +4996,7 @@ Azure ServiceUserDefaultWorkloadIdentityAzure
 
 azure block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#azure ServiceUser#azure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#azure | ServiceUser#azure}
 
 ---
 
@@ -5008,7 +5010,7 @@ Gcp ServiceUserDefaultWorkloadIdentityGcp
 
 gcp block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#gcp ServiceUser#gcp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#gcp | ServiceUser#gcp}
 
 ---
 
@@ -5022,7 +5024,7 @@ Oidc ServiceUserDefaultWorkloadIdentityOidc
 
 oidc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#oidc ServiceUser#oidc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#oidc | ServiceUser#oidc}
 
 ---
 
@@ -5058,7 +5060,7 @@ Arn *string
 
 The ARN of the AWS IAM role to use for workload identity federation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#arn ServiceUser#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#arn | ServiceUser#arn}
 
 ---
 
@@ -5072,7 +5074,7 @@ Issuer *string
 
 The AWS issuer URL. Required for JWT-based (GetWebIdentityToken) workload identity federation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer ServiceUser#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer | ServiceUser#issuer}
 
 ---
 
@@ -5108,7 +5110,7 @@ Issuer *string
 
 The Azure issuer URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer ServiceUser#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer | ServiceUser#issuer}
 
 ---
 
@@ -5122,7 +5124,7 @@ Subject *string
 
 The Azure subject identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject ServiceUser#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject | ServiceUser#subject}
 
 ---
 
@@ -5156,7 +5158,7 @@ Subject *string
 
 The GCP service account subject identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject ServiceUser#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject | ServiceUser#subject}
 
 ---
 
@@ -5194,7 +5196,7 @@ Issuer *string
 
 The OIDC issuer URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer ServiceUser#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#issuer | ServiceUser#issuer}
 
 ---
 
@@ -5208,7 +5210,7 @@ Subject *string
 
 The OIDC subject identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject ServiceUser#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#subject | ServiceUser#subject}
 
 ---
 
@@ -5222,7 +5224,7 @@ OidcAudienceList *[]*string
 
 List of allowed OIDC audiences.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#oidc_audience_list ServiceUser#oidc_audience_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/service_user#oidc_audience_list | ServiceUser#oidc_audience_list}
 
 ---
 
@@ -6140,6 +6142,8 @@ import "github.com/cdktn-io/cdktn-provider-snowflake-go/snowflake/v19/serviceuse
 
 ### ServiceUserDefaultWorkloadIdentityAwsOutputReference <a name="ServiceUserDefaultWorkloadIdentityAwsOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityAwsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityAwsOutputReference.Initializer"></a>
 
 ```go
@@ -6440,6 +6444,8 @@ func InternalValue() ServiceUserDefaultWorkloadIdentityAws
 
 ### ServiceUserDefaultWorkloadIdentityAzureOutputReference <a name="ServiceUserDefaultWorkloadIdentityAzureOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityAzureOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityAzureOutputReference.Initializer"></a>
 
 ```go
@@ -6733,6 +6739,8 @@ func InternalValue() ServiceUserDefaultWorkloadIdentityAzure
 
 ### ServiceUserDefaultWorkloadIdentityGcpOutputReference <a name="ServiceUserDefaultWorkloadIdentityGcpOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityGcpOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityGcpOutputReference.Initializer"></a>
 
 ```go
@@ -7003,6 +7011,8 @@ func InternalValue() ServiceUserDefaultWorkloadIdentityGcp
 
 
 ### ServiceUserDefaultWorkloadIdentityOidcOutputReference <a name="ServiceUserDefaultWorkloadIdentityOidcOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityOidcOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityOidcOutputReference.Initializer"></a>
 
@@ -7325,6 +7335,8 @@ func InternalValue() ServiceUserDefaultWorkloadIdentityOidc
 
 
 ### ServiceUserDefaultWorkloadIdentityOutputReference <a name="ServiceUserDefaultWorkloadIdentityOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserDefaultWorkloadIdentityOutputReference.Initializer"></a>
 
@@ -7743,6 +7755,8 @@ func InternalValue() ServiceUserDefaultWorkloadIdentity
 
 ### ServiceUserParametersAbortDetachedQueryList <a name="ServiceUserParametersAbortDetachedQueryList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAbortDetachedQueryList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAbortDetachedQueryList.Initializer"></a>
 
 ```go
@@ -7891,6 +7905,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersAbortDetachedQueryOutputReference <a name="ServiceUserParametersAbortDetachedQueryOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAbortDetachedQueryOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAbortDetachedQueryOutputReference.Initializer"></a>
 
@@ -8214,6 +8230,8 @@ func InternalValue() ServiceUserParametersAbortDetachedQuery
 
 ### ServiceUserParametersActivePythonProfilerList <a name="ServiceUserParametersActivePythonProfilerList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersActivePythonProfilerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersActivePythonProfilerList.Initializer"></a>
 
 ```go
@@ -8362,6 +8380,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersActivePythonProfilerOutputReference <a name="ServiceUserParametersActivePythonProfilerOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersActivePythonProfilerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersActivePythonProfilerOutputReference.Initializer"></a>
 
@@ -8685,6 +8705,8 @@ func InternalValue() ServiceUserParametersActivePythonProfiler
 
 ### ServiceUserParametersAutocommitList <a name="ServiceUserParametersAutocommitList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAutocommitList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAutocommitList.Initializer"></a>
 
 ```go
@@ -8833,6 +8855,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersAutocommitOutputReference <a name="ServiceUserParametersAutocommitOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAutocommitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersAutocommitOutputReference.Initializer"></a>
 
@@ -9156,6 +9180,8 @@ func InternalValue() ServiceUserParametersAutocommit
 
 ### ServiceUserParametersBinaryInputFormatList <a name="ServiceUserParametersBinaryInputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryInputFormatList.Initializer"></a>
 
 ```go
@@ -9304,6 +9330,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersBinaryInputFormatOutputReference <a name="ServiceUserParametersBinaryInputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryInputFormatOutputReference.Initializer"></a>
 
@@ -9627,6 +9655,8 @@ func InternalValue() ServiceUserParametersBinaryInputFormat
 
 ### ServiceUserParametersBinaryOutputFormatList <a name="ServiceUserParametersBinaryOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryOutputFormatList.Initializer"></a>
 
 ```go
@@ -9775,6 +9805,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersBinaryOutputFormatOutputReference <a name="ServiceUserParametersBinaryOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersBinaryOutputFormatOutputReference.Initializer"></a>
 
@@ -10098,6 +10130,8 @@ func InternalValue() ServiceUserParametersBinaryOutputFormat
 
 ### ServiceUserParametersClientEnableLogInfoStatementParametersList <a name="ServiceUserParametersClientEnableLogInfoStatementParametersList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientEnableLogInfoStatementParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientEnableLogInfoStatementParametersList.Initializer"></a>
 
 ```go
@@ -10246,6 +10280,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientEnableLogInfoStatementParametersOutputReference <a name="ServiceUserParametersClientEnableLogInfoStatementParametersOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientEnableLogInfoStatementParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientEnableLogInfoStatementParametersOutputReference.Initializer"></a>
 
@@ -10569,6 +10605,8 @@ func InternalValue() ServiceUserParametersClientEnableLogInfoStatementParameters
 
 ### ServiceUserParametersClientMemoryLimitList <a name="ServiceUserParametersClientMemoryLimitList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMemoryLimitList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMemoryLimitList.Initializer"></a>
 
 ```go
@@ -10717,6 +10755,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientMemoryLimitOutputReference <a name="ServiceUserParametersClientMemoryLimitOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMemoryLimitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMemoryLimitOutputReference.Initializer"></a>
 
@@ -11040,6 +11080,8 @@ func InternalValue() ServiceUserParametersClientMemoryLimit
 
 ### ServiceUserParametersClientMetadataRequestUseConnectionCtxList <a name="ServiceUserParametersClientMetadataRequestUseConnectionCtxList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataRequestUseConnectionCtxList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataRequestUseConnectionCtxList.Initializer"></a>
 
 ```go
@@ -11188,6 +11230,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientMetadataRequestUseConnectionCtxOutputReference <a name="ServiceUserParametersClientMetadataRequestUseConnectionCtxOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataRequestUseConnectionCtxOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataRequestUseConnectionCtxOutputReference.Initializer"></a>
 
@@ -11511,6 +11555,8 @@ func InternalValue() ServiceUserParametersClientMetadataRequestUseConnectionCtx
 
 ### ServiceUserParametersClientMetadataUseSessionDatabaseList <a name="ServiceUserParametersClientMetadataUseSessionDatabaseList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataUseSessionDatabaseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataUseSessionDatabaseList.Initializer"></a>
 
 ```go
@@ -11659,6 +11705,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientMetadataUseSessionDatabaseOutputReference <a name="ServiceUserParametersClientMetadataUseSessionDatabaseOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataUseSessionDatabaseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientMetadataUseSessionDatabaseOutputReference.Initializer"></a>
 
@@ -11982,6 +12030,8 @@ func InternalValue() ServiceUserParametersClientMetadataUseSessionDatabase
 
 ### ServiceUserParametersClientPrefetchThreadsList <a name="ServiceUserParametersClientPrefetchThreadsList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientPrefetchThreadsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientPrefetchThreadsList.Initializer"></a>
 
 ```go
@@ -12130,6 +12180,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientPrefetchThreadsOutputReference <a name="ServiceUserParametersClientPrefetchThreadsOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientPrefetchThreadsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientPrefetchThreadsOutputReference.Initializer"></a>
 
@@ -12453,6 +12505,8 @@ func InternalValue() ServiceUserParametersClientPrefetchThreads
 
 ### ServiceUserParametersClientResultChunkSizeList <a name="ServiceUserParametersClientResultChunkSizeList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultChunkSizeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultChunkSizeList.Initializer"></a>
 
 ```go
@@ -12601,6 +12655,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientResultChunkSizeOutputReference <a name="ServiceUserParametersClientResultChunkSizeOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultChunkSizeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultChunkSizeOutputReference.Initializer"></a>
 
@@ -12924,6 +12980,8 @@ func InternalValue() ServiceUserParametersClientResultChunkSize
 
 ### ServiceUserParametersClientResultColumnCaseInsensitiveList <a name="ServiceUserParametersClientResultColumnCaseInsensitiveList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultColumnCaseInsensitiveList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultColumnCaseInsensitiveList.Initializer"></a>
 
 ```go
@@ -13072,6 +13130,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientResultColumnCaseInsensitiveOutputReference <a name="ServiceUserParametersClientResultColumnCaseInsensitiveOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultColumnCaseInsensitiveOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientResultColumnCaseInsensitiveOutputReference.Initializer"></a>
 
@@ -13395,6 +13455,8 @@ func InternalValue() ServiceUserParametersClientResultColumnCaseInsensitive
 
 ### ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyList <a name="ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyList.Initializer"></a>
 
 ```go
@@ -13543,6 +13605,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference <a name="ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveHeartbeatFrequencyOutputReference.Initializer"></a>
 
@@ -13866,6 +13930,8 @@ func InternalValue() ServiceUserParametersClientSessionKeepAliveHeartbeatFrequen
 
 ### ServiceUserParametersClientSessionKeepAliveList <a name="ServiceUserParametersClientSessionKeepAliveList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveList.Initializer"></a>
 
 ```go
@@ -14014,6 +14080,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientSessionKeepAliveOutputReference <a name="ServiceUserParametersClientSessionKeepAliveOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientSessionKeepAliveOutputReference.Initializer"></a>
 
@@ -14337,6 +14405,8 @@ func InternalValue() ServiceUserParametersClientSessionKeepAlive
 
 ### ServiceUserParametersClientTimestampTypeMappingList <a name="ServiceUserParametersClientTimestampTypeMappingList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientTimestampTypeMappingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientTimestampTypeMappingList.Initializer"></a>
 
 ```go
@@ -14485,6 +14555,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersClientTimestampTypeMappingOutputReference <a name="ServiceUserParametersClientTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersClientTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -14808,6 +14880,8 @@ func InternalValue() ServiceUserParametersClientTimestampTypeMapping
 
 ### ServiceUserParametersCsvTimestampFormatList <a name="ServiceUserParametersCsvTimestampFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersCsvTimestampFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersCsvTimestampFormatList.Initializer"></a>
 
 ```go
@@ -14956,6 +15030,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersCsvTimestampFormatOutputReference <a name="ServiceUserParametersCsvTimestampFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersCsvTimestampFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersCsvTimestampFormatOutputReference.Initializer"></a>
 
@@ -15279,6 +15355,8 @@ func InternalValue() ServiceUserParametersCsvTimestampFormat
 
 ### ServiceUserParametersDateInputFormatList <a name="ServiceUserParametersDateInputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateInputFormatList.Initializer"></a>
 
 ```go
@@ -15427,6 +15505,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersDateInputFormatOutputReference <a name="ServiceUserParametersDateInputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateInputFormatOutputReference.Initializer"></a>
 
@@ -15750,6 +15830,8 @@ func InternalValue() ServiceUserParametersDateInputFormat
 
 ### ServiceUserParametersDateOutputFormatList <a name="ServiceUserParametersDateOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateOutputFormatList.Initializer"></a>
 
 ```go
@@ -15898,6 +15980,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersDateOutputFormatOutputReference <a name="ServiceUserParametersDateOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersDateOutputFormatOutputReference.Initializer"></a>
 
@@ -16221,6 +16305,8 @@ func InternalValue() ServiceUserParametersDateOutputFormat
 
 ### ServiceUserParametersEnableGetDdlUseDataTypeAliasList <a name="ServiceUserParametersEnableGetDdlUseDataTypeAliasList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableGetDdlUseDataTypeAliasList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableGetDdlUseDataTypeAliasList.Initializer"></a>
 
 ```go
@@ -16369,6 +16455,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersEnableGetDdlUseDataTypeAliasOutputReference <a name="ServiceUserParametersEnableGetDdlUseDataTypeAliasOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableGetDdlUseDataTypeAliasOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableGetDdlUseDataTypeAliasOutputReference.Initializer"></a>
 
@@ -16692,6 +16780,8 @@ func InternalValue() ServiceUserParametersEnableGetDdlUseDataTypeAlias
 
 ### ServiceUserParametersEnableUnloadPhysicalTypeOptimizationList <a name="ServiceUserParametersEnableUnloadPhysicalTypeOptimizationList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnloadPhysicalTypeOptimizationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnloadPhysicalTypeOptimizationList.Initializer"></a>
 
 ```go
@@ -16840,6 +16930,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersEnableUnloadPhysicalTypeOptimizationOutputReference <a name="ServiceUserParametersEnableUnloadPhysicalTypeOptimizationOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnloadPhysicalTypeOptimizationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnloadPhysicalTypeOptimizationOutputReference.Initializer"></a>
 
@@ -17163,6 +17255,8 @@ func InternalValue() ServiceUserParametersEnableUnloadPhysicalTypeOptimization
 
 ### ServiceUserParametersEnableUnredactedQuerySyntaxErrorList <a name="ServiceUserParametersEnableUnredactedQuerySyntaxErrorList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnredactedQuerySyntaxErrorList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnredactedQuerySyntaxErrorList.Initializer"></a>
 
 ```go
@@ -17311,6 +17405,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersEnableUnredactedQuerySyntaxErrorOutputReference <a name="ServiceUserParametersEnableUnredactedQuerySyntaxErrorOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnredactedQuerySyntaxErrorOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersEnableUnredactedQuerySyntaxErrorOutputReference.Initializer"></a>
 
@@ -17634,6 +17730,8 @@ func InternalValue() ServiceUserParametersEnableUnredactedQuerySyntaxError
 
 ### ServiceUserParametersErrorOnNondeterministicMergeList <a name="ServiceUserParametersErrorOnNondeterministicMergeList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicMergeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicMergeList.Initializer"></a>
 
 ```go
@@ -17782,6 +17880,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersErrorOnNondeterministicMergeOutputReference <a name="ServiceUserParametersErrorOnNondeterministicMergeOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicMergeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicMergeOutputReference.Initializer"></a>
 
@@ -18105,6 +18205,8 @@ func InternalValue() ServiceUserParametersErrorOnNondeterministicMerge
 
 ### ServiceUserParametersErrorOnNondeterministicUpdateList <a name="ServiceUserParametersErrorOnNondeterministicUpdateList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicUpdateList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicUpdateList.Initializer"></a>
 
 ```go
@@ -18253,6 +18355,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersErrorOnNondeterministicUpdateOutputReference <a name="ServiceUserParametersErrorOnNondeterministicUpdateOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicUpdateOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersErrorOnNondeterministicUpdateOutputReference.Initializer"></a>
 
@@ -18576,6 +18680,8 @@ func InternalValue() ServiceUserParametersErrorOnNondeterministicUpdate
 
 ### ServiceUserParametersGeographyOutputFormatList <a name="ServiceUserParametersGeographyOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeographyOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeographyOutputFormatList.Initializer"></a>
 
 ```go
@@ -18724,6 +18830,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersGeographyOutputFormatOutputReference <a name="ServiceUserParametersGeographyOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeographyOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeographyOutputFormatOutputReference.Initializer"></a>
 
@@ -19047,6 +19155,8 @@ func InternalValue() ServiceUserParametersGeographyOutputFormat
 
 ### ServiceUserParametersGeometryOutputFormatList <a name="ServiceUserParametersGeometryOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeometryOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeometryOutputFormatList.Initializer"></a>
 
 ```go
@@ -19195,6 +19305,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersGeometryOutputFormatOutputReference <a name="ServiceUserParametersGeometryOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeometryOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersGeometryOutputFormatOutputReference.Initializer"></a>
 
@@ -19518,6 +19630,8 @@ func InternalValue() ServiceUserParametersGeometryOutputFormat
 
 ### ServiceUserParametersHybridTableLockTimeoutList <a name="ServiceUserParametersHybridTableLockTimeoutList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersHybridTableLockTimeoutList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersHybridTableLockTimeoutList.Initializer"></a>
 
 ```go
@@ -19666,6 +19780,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersHybridTableLockTimeoutOutputReference <a name="ServiceUserParametersHybridTableLockTimeoutOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersHybridTableLockTimeoutOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersHybridTableLockTimeoutOutputReference.Initializer"></a>
 
@@ -19989,6 +20105,8 @@ func InternalValue() ServiceUserParametersHybridTableLockTimeout
 
 ### ServiceUserParametersJdbcTreatDecimalAsIntList <a name="ServiceUserParametersJdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```go
@@ -20137,6 +20255,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersJdbcTreatDecimalAsIntOutputReference <a name="ServiceUserParametersJdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -20460,6 +20580,8 @@ func InternalValue() ServiceUserParametersJdbcTreatDecimalAsInt
 
 ### ServiceUserParametersJdbcTreatTimestampNtzAsUtcList <a name="ServiceUserParametersJdbcTreatTimestampNtzAsUtcList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatTimestampNtzAsUtcList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatTimestampNtzAsUtcList.Initializer"></a>
 
 ```go
@@ -20608,6 +20730,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersJdbcTreatTimestampNtzAsUtcOutputReference <a name="ServiceUserParametersJdbcTreatTimestampNtzAsUtcOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatTimestampNtzAsUtcOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcTreatTimestampNtzAsUtcOutputReference.Initializer"></a>
 
@@ -20931,6 +21055,8 @@ func InternalValue() ServiceUserParametersJdbcTreatTimestampNtzAsUtc
 
 ### ServiceUserParametersJdbcUseSessionTimezoneList <a name="ServiceUserParametersJdbcUseSessionTimezoneList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcUseSessionTimezoneList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcUseSessionTimezoneList.Initializer"></a>
 
 ```go
@@ -21079,6 +21205,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersJdbcUseSessionTimezoneOutputReference <a name="ServiceUserParametersJdbcUseSessionTimezoneOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcUseSessionTimezoneOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJdbcUseSessionTimezoneOutputReference.Initializer"></a>
 
@@ -21402,6 +21530,8 @@ func InternalValue() ServiceUserParametersJdbcUseSessionTimezone
 
 ### ServiceUserParametersJsonIndentList <a name="ServiceUserParametersJsonIndentList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsonIndentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsonIndentList.Initializer"></a>
 
 ```go
@@ -21550,6 +21680,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersJsonIndentOutputReference <a name="ServiceUserParametersJsonIndentOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsonIndentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsonIndentOutputReference.Initializer"></a>
 
@@ -21873,6 +22005,8 @@ func InternalValue() ServiceUserParametersJsonIndent
 
 ### ServiceUserParametersJsTreatIntegerAsBigintList <a name="ServiceUserParametersJsTreatIntegerAsBigintList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsTreatIntegerAsBigintList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsTreatIntegerAsBigintList.Initializer"></a>
 
 ```go
@@ -22021,6 +22155,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersJsTreatIntegerAsBigintOutputReference <a name="ServiceUserParametersJsTreatIntegerAsBigintOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsTreatIntegerAsBigintOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersJsTreatIntegerAsBigintOutputReference.Initializer"></a>
 
@@ -22344,6 +22480,8 @@ func InternalValue() ServiceUserParametersJsTreatIntegerAsBigint
 
 ### ServiceUserParametersList <a name="ServiceUserParametersList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersList.Initializer"></a>
 
 ```go
@@ -22493,6 +22631,8 @@ func Fqn() *string
 
 ### ServiceUserParametersLockTimeoutList <a name="ServiceUserParametersLockTimeoutList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLockTimeoutList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLockTimeoutList.Initializer"></a>
 
 ```go
@@ -22641,6 +22781,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersLockTimeoutOutputReference <a name="ServiceUserParametersLockTimeoutOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLockTimeoutOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLockTimeoutOutputReference.Initializer"></a>
 
@@ -22964,6 +23106,8 @@ func InternalValue() ServiceUserParametersLockTimeout
 
 ### ServiceUserParametersLogEventLevelList <a name="ServiceUserParametersLogEventLevelList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogEventLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogEventLevelList.Initializer"></a>
 
 ```go
@@ -23112,6 +23256,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersLogEventLevelOutputReference <a name="ServiceUserParametersLogEventLevelOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogEventLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogEventLevelOutputReference.Initializer"></a>
 
@@ -23435,6 +23581,8 @@ func InternalValue() ServiceUserParametersLogEventLevel
 
 ### ServiceUserParametersLogLevelList <a name="ServiceUserParametersLogLevelList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogLevelList.Initializer"></a>
 
 ```go
@@ -23583,6 +23731,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersLogLevelOutputReference <a name="ServiceUserParametersLogLevelOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersLogLevelOutputReference.Initializer"></a>
 
@@ -23906,6 +24056,8 @@ func InternalValue() ServiceUserParametersLogLevel
 
 ### ServiceUserParametersMultiStatementCountList <a name="ServiceUserParametersMultiStatementCountList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersMultiStatementCountList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersMultiStatementCountList.Initializer"></a>
 
 ```go
@@ -24054,6 +24206,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersMultiStatementCountOutputReference <a name="ServiceUserParametersMultiStatementCountOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersMultiStatementCountOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersMultiStatementCountOutputReference.Initializer"></a>
 
@@ -24377,6 +24531,8 @@ func InternalValue() ServiceUserParametersMultiStatementCount
 
 ### ServiceUserParametersNetworkPolicyList <a name="ServiceUserParametersNetworkPolicyList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNetworkPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNetworkPolicyList.Initializer"></a>
 
 ```go
@@ -24525,6 +24681,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersNetworkPolicyOutputReference <a name="ServiceUserParametersNetworkPolicyOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNetworkPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNetworkPolicyOutputReference.Initializer"></a>
 
@@ -24848,6 +25006,8 @@ func InternalValue() ServiceUserParametersNetworkPolicy
 
 ### ServiceUserParametersNoorderSequenceAsDefaultList <a name="ServiceUserParametersNoorderSequenceAsDefaultList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNoorderSequenceAsDefaultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNoorderSequenceAsDefaultList.Initializer"></a>
 
 ```go
@@ -24996,6 +25156,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersNoorderSequenceAsDefaultOutputReference <a name="ServiceUserParametersNoorderSequenceAsDefaultOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNoorderSequenceAsDefaultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersNoorderSequenceAsDefaultOutputReference.Initializer"></a>
 
@@ -25319,6 +25481,8 @@ func InternalValue() ServiceUserParametersNoorderSequenceAsDefault
 
 ### ServiceUserParametersOdbcTreatDecimalAsIntList <a name="ServiceUserParametersOdbcTreatDecimalAsIntList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOdbcTreatDecimalAsIntList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOdbcTreatDecimalAsIntList.Initializer"></a>
 
 ```go
@@ -25467,6 +25631,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersOdbcTreatDecimalAsIntOutputReference <a name="ServiceUserParametersOdbcTreatDecimalAsIntOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOdbcTreatDecimalAsIntOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOdbcTreatDecimalAsIntOutputReference.Initializer"></a>
 
@@ -25789,6 +25955,8 @@ func InternalValue() ServiceUserParametersOdbcTreatDecimalAsInt
 
 
 ### ServiceUserParametersOutputReference <a name="ServiceUserParametersOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersOutputReference.Initializer"></a>
 
@@ -26805,6 +26973,8 @@ func InternalValue() ServiceUserParameters
 
 ### ServiceUserParametersPreventUnloadToInternalStagesList <a name="ServiceUserParametersPreventUnloadToInternalStagesList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPreventUnloadToInternalStagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPreventUnloadToInternalStagesList.Initializer"></a>
 
 ```go
@@ -26953,6 +27123,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersPreventUnloadToInternalStagesOutputReference <a name="ServiceUserParametersPreventUnloadToInternalStagesOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPreventUnloadToInternalStagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPreventUnloadToInternalStagesOutputReference.Initializer"></a>
 
@@ -27276,6 +27448,8 @@ func InternalValue() ServiceUserParametersPreventUnloadToInternalStages
 
 ### ServiceUserParametersPythonProfilerModulesList <a name="ServiceUserParametersPythonProfilerModulesList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerModulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerModulesList.Initializer"></a>
 
 ```go
@@ -27424,6 +27598,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersPythonProfilerModulesOutputReference <a name="ServiceUserParametersPythonProfilerModulesOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerModulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerModulesOutputReference.Initializer"></a>
 
@@ -27747,6 +27923,8 @@ func InternalValue() ServiceUserParametersPythonProfilerModules
 
 ### ServiceUserParametersPythonProfilerTargetStageList <a name="ServiceUserParametersPythonProfilerTargetStageList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerTargetStageList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerTargetStageList.Initializer"></a>
 
 ```go
@@ -27895,6 +28073,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersPythonProfilerTargetStageOutputReference <a name="ServiceUserParametersPythonProfilerTargetStageOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerTargetStageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersPythonProfilerTargetStageOutputReference.Initializer"></a>
 
@@ -28218,6 +28398,8 @@ func InternalValue() ServiceUserParametersPythonProfilerTargetStage
 
 ### ServiceUserParametersQueryTagList <a name="ServiceUserParametersQueryTagList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQueryTagList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQueryTagList.Initializer"></a>
 
 ```go
@@ -28366,6 +28548,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersQueryTagOutputReference <a name="ServiceUserParametersQueryTagOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQueryTagOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQueryTagOutputReference.Initializer"></a>
 
@@ -28689,6 +28873,8 @@ func InternalValue() ServiceUserParametersQueryTag
 
 ### ServiceUserParametersQuotedIdentifiersIgnoreCaseList <a name="ServiceUserParametersQuotedIdentifiersIgnoreCaseList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQuotedIdentifiersIgnoreCaseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQuotedIdentifiersIgnoreCaseList.Initializer"></a>
 
 ```go
@@ -28837,6 +29023,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersQuotedIdentifiersIgnoreCaseOutputReference <a name="ServiceUserParametersQuotedIdentifiersIgnoreCaseOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQuotedIdentifiersIgnoreCaseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersQuotedIdentifiersIgnoreCaseOutputReference.Initializer"></a>
 
@@ -29160,6 +29348,8 @@ func InternalValue() ServiceUserParametersQuotedIdentifiersIgnoreCase
 
 ### ServiceUserParametersRowsPerResultsetList <a name="ServiceUserParametersRowsPerResultsetList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersRowsPerResultsetList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersRowsPerResultsetList.Initializer"></a>
 
 ```go
@@ -29308,6 +29498,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersRowsPerResultsetOutputReference <a name="ServiceUserParametersRowsPerResultsetOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersRowsPerResultsetOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersRowsPerResultsetOutputReference.Initializer"></a>
 
@@ -29631,6 +29823,8 @@ func InternalValue() ServiceUserParametersRowsPerResultset
 
 ### ServiceUserParametersS3StageVpceDnsNameList <a name="ServiceUserParametersS3StageVpceDnsNameList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersS3StageVpceDnsNameList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersS3StageVpceDnsNameList.Initializer"></a>
 
 ```go
@@ -29779,6 +29973,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersS3StageVpceDnsNameOutputReference <a name="ServiceUserParametersS3StageVpceDnsNameOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersS3StageVpceDnsNameOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersS3StageVpceDnsNameOutputReference.Initializer"></a>
 
@@ -30102,6 +30298,8 @@ func InternalValue() ServiceUserParametersS3StageVpceDnsName
 
 ### ServiceUserParametersSearchPathList <a name="ServiceUserParametersSearchPathList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSearchPathList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSearchPathList.Initializer"></a>
 
 ```go
@@ -30250,6 +30448,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersSearchPathOutputReference <a name="ServiceUserParametersSearchPathOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSearchPathOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSearchPathOutputReference.Initializer"></a>
 
@@ -30573,6 +30773,8 @@ func InternalValue() ServiceUserParametersSearchPath
 
 ### ServiceUserParametersSimulatedDataSharingConsumerList <a name="ServiceUserParametersSimulatedDataSharingConsumerList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSimulatedDataSharingConsumerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSimulatedDataSharingConsumerList.Initializer"></a>
 
 ```go
@@ -30721,6 +30923,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersSimulatedDataSharingConsumerOutputReference <a name="ServiceUserParametersSimulatedDataSharingConsumerOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSimulatedDataSharingConsumerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersSimulatedDataSharingConsumerOutputReference.Initializer"></a>
 
@@ -31044,6 +31248,8 @@ func InternalValue() ServiceUserParametersSimulatedDataSharingConsumer
 
 ### ServiceUserParametersStatementQueuedTimeoutInSecondsList <a name="ServiceUserParametersStatementQueuedTimeoutInSecondsList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementQueuedTimeoutInSecondsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementQueuedTimeoutInSecondsList.Initializer"></a>
 
 ```go
@@ -31192,6 +31398,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersStatementQueuedTimeoutInSecondsOutputReference <a name="ServiceUserParametersStatementQueuedTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementQueuedTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementQueuedTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -31515,6 +31723,8 @@ func InternalValue() ServiceUserParametersStatementQueuedTimeoutInSeconds
 
 ### ServiceUserParametersStatementTimeoutInSecondsList <a name="ServiceUserParametersStatementTimeoutInSecondsList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementTimeoutInSecondsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementTimeoutInSecondsList.Initializer"></a>
 
 ```go
@@ -31663,6 +31873,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersStatementTimeoutInSecondsOutputReference <a name="ServiceUserParametersStatementTimeoutInSecondsOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementTimeoutInSecondsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStatementTimeoutInSecondsOutputReference.Initializer"></a>
 
@@ -31986,6 +32198,8 @@ func InternalValue() ServiceUserParametersStatementTimeoutInSeconds
 
 ### ServiceUserParametersStrictJsonOutputList <a name="ServiceUserParametersStrictJsonOutputList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStrictJsonOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStrictJsonOutputList.Initializer"></a>
 
 ```go
@@ -32134,6 +32348,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersStrictJsonOutputOutputReference <a name="ServiceUserParametersStrictJsonOutputOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStrictJsonOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersStrictJsonOutputOutputReference.Initializer"></a>
 
@@ -32457,6 +32673,8 @@ func InternalValue() ServiceUserParametersStrictJsonOutput
 
 ### ServiceUserParametersTimeInputFormatList <a name="ServiceUserParametersTimeInputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeInputFormatList.Initializer"></a>
 
 ```go
@@ -32605,6 +32823,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimeInputFormatOutputReference <a name="ServiceUserParametersTimeInputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeInputFormatOutputReference.Initializer"></a>
 
@@ -32928,6 +33148,8 @@ func InternalValue() ServiceUserParametersTimeInputFormat
 
 ### ServiceUserParametersTimeOutputFormatList <a name="ServiceUserParametersTimeOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeOutputFormatList.Initializer"></a>
 
 ```go
@@ -33076,6 +33298,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimeOutputFormatOutputReference <a name="ServiceUserParametersTimeOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimeOutputFormatOutputReference.Initializer"></a>
 
@@ -33399,6 +33623,8 @@ func InternalValue() ServiceUserParametersTimeOutputFormat
 
 ### ServiceUserParametersTimestampDayIsAlways24HList <a name="ServiceUserParametersTimestampDayIsAlways24HList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampDayIsAlways24HList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampDayIsAlways24HList.Initializer"></a>
 
 ```go
@@ -33547,6 +33773,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampDayIsAlways24HOutputReference <a name="ServiceUserParametersTimestampDayIsAlways24HOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampDayIsAlways24HOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampDayIsAlways24HOutputReference.Initializer"></a>
 
@@ -33870,6 +34098,8 @@ func InternalValue() ServiceUserParametersTimestampDayIsAlways24H
 
 ### ServiceUserParametersTimestampInputFormatList <a name="ServiceUserParametersTimestampInputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampInputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampInputFormatList.Initializer"></a>
 
 ```go
@@ -34018,6 +34248,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampInputFormatOutputReference <a name="ServiceUserParametersTimestampInputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampInputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampInputFormatOutputReference.Initializer"></a>
 
@@ -34341,6 +34573,8 @@ func InternalValue() ServiceUserParametersTimestampInputFormat
 
 ### ServiceUserParametersTimestampLtzOutputFormatList <a name="ServiceUserParametersTimestampLtzOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampLtzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampLtzOutputFormatList.Initializer"></a>
 
 ```go
@@ -34489,6 +34723,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampLtzOutputFormatOutputReference <a name="ServiceUserParametersTimestampLtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampLtzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampLtzOutputFormatOutputReference.Initializer"></a>
 
@@ -34812,6 +35048,8 @@ func InternalValue() ServiceUserParametersTimestampLtzOutputFormat
 
 ### ServiceUserParametersTimestampNtzOutputFormatList <a name="ServiceUserParametersTimestampNtzOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampNtzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampNtzOutputFormatList.Initializer"></a>
 
 ```go
@@ -34960,6 +35198,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampNtzOutputFormatOutputReference <a name="ServiceUserParametersTimestampNtzOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampNtzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampNtzOutputFormatOutputReference.Initializer"></a>
 
@@ -35283,6 +35523,8 @@ func InternalValue() ServiceUserParametersTimestampNtzOutputFormat
 
 ### ServiceUserParametersTimestampOutputFormatList <a name="ServiceUserParametersTimestampOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampOutputFormatList.Initializer"></a>
 
 ```go
@@ -35431,6 +35673,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampOutputFormatOutputReference <a name="ServiceUserParametersTimestampOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampOutputFormatOutputReference.Initializer"></a>
 
@@ -35754,6 +35998,8 @@ func InternalValue() ServiceUserParametersTimestampOutputFormat
 
 ### ServiceUserParametersTimestampTypeMappingList <a name="ServiceUserParametersTimestampTypeMappingList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTypeMappingList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTypeMappingList.Initializer"></a>
 
 ```go
@@ -35902,6 +36148,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampTypeMappingOutputReference <a name="ServiceUserParametersTimestampTypeMappingOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTypeMappingOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTypeMappingOutputReference.Initializer"></a>
 
@@ -36225,6 +36473,8 @@ func InternalValue() ServiceUserParametersTimestampTypeMapping
 
 ### ServiceUserParametersTimestampTzOutputFormatList <a name="ServiceUserParametersTimestampTzOutputFormatList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTzOutputFormatList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTzOutputFormatList.Initializer"></a>
 
 ```go
@@ -36373,6 +36623,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimestampTzOutputFormatOutputReference <a name="ServiceUserParametersTimestampTzOutputFormatOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTzOutputFormatOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimestampTzOutputFormatOutputReference.Initializer"></a>
 
@@ -36696,6 +36948,8 @@ func InternalValue() ServiceUserParametersTimestampTzOutputFormat
 
 ### ServiceUserParametersTimezoneList <a name="ServiceUserParametersTimezoneList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimezoneList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimezoneList.Initializer"></a>
 
 ```go
@@ -36844,6 +37098,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTimezoneOutputReference <a name="ServiceUserParametersTimezoneOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimezoneOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTimezoneOutputReference.Initializer"></a>
 
@@ -37167,6 +37423,8 @@ func InternalValue() ServiceUserParametersTimezone
 
 ### ServiceUserParametersTraceLevelList <a name="ServiceUserParametersTraceLevelList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTraceLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTraceLevelList.Initializer"></a>
 
 ```go
@@ -37315,6 +37573,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTraceLevelOutputReference <a name="ServiceUserParametersTraceLevelOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTraceLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTraceLevelOutputReference.Initializer"></a>
 
@@ -37638,6 +37898,8 @@ func InternalValue() ServiceUserParametersTraceLevel
 
 ### ServiceUserParametersTransactionAbortOnErrorList <a name="ServiceUserParametersTransactionAbortOnErrorList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionAbortOnErrorList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionAbortOnErrorList.Initializer"></a>
 
 ```go
@@ -37786,6 +38048,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTransactionAbortOnErrorOutputReference <a name="ServiceUserParametersTransactionAbortOnErrorOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionAbortOnErrorOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionAbortOnErrorOutputReference.Initializer"></a>
 
@@ -38109,6 +38373,8 @@ func InternalValue() ServiceUserParametersTransactionAbortOnError
 
 ### ServiceUserParametersTransactionDefaultIsolationLevelList <a name="ServiceUserParametersTransactionDefaultIsolationLevelList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionDefaultIsolationLevelList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionDefaultIsolationLevelList.Initializer"></a>
 
 ```go
@@ -38257,6 +38523,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTransactionDefaultIsolationLevelOutputReference <a name="ServiceUserParametersTransactionDefaultIsolationLevelOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionDefaultIsolationLevelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTransactionDefaultIsolationLevelOutputReference.Initializer"></a>
 
@@ -38580,6 +38848,8 @@ func InternalValue() ServiceUserParametersTransactionDefaultIsolationLevel
 
 ### ServiceUserParametersTwoDigitCenturyStartList <a name="ServiceUserParametersTwoDigitCenturyStartList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTwoDigitCenturyStartList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTwoDigitCenturyStartList.Initializer"></a>
 
 ```go
@@ -38728,6 +38998,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersTwoDigitCenturyStartOutputReference <a name="ServiceUserParametersTwoDigitCenturyStartOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTwoDigitCenturyStartOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersTwoDigitCenturyStartOutputReference.Initializer"></a>
 
@@ -39051,6 +39323,8 @@ func InternalValue() ServiceUserParametersTwoDigitCenturyStart
 
 ### ServiceUserParametersUnsupportedDdlActionList <a name="ServiceUserParametersUnsupportedDdlActionList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUnsupportedDdlActionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUnsupportedDdlActionList.Initializer"></a>
 
 ```go
@@ -39199,6 +39473,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersUnsupportedDdlActionOutputReference <a name="ServiceUserParametersUnsupportedDdlActionOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUnsupportedDdlActionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUnsupportedDdlActionOutputReference.Initializer"></a>
 
@@ -39522,6 +39798,8 @@ func InternalValue() ServiceUserParametersUnsupportedDdlAction
 
 ### ServiceUserParametersUseCachedResultList <a name="ServiceUserParametersUseCachedResultList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUseCachedResultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUseCachedResultList.Initializer"></a>
 
 ```go
@@ -39670,6 +39948,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersUseCachedResultOutputReference <a name="ServiceUserParametersUseCachedResultOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUseCachedResultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersUseCachedResultOutputReference.Initializer"></a>
 
@@ -39993,6 +40273,8 @@ func InternalValue() ServiceUserParametersUseCachedResult
 
 ### ServiceUserParametersWeekOfYearPolicyList <a name="ServiceUserParametersWeekOfYearPolicyList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekOfYearPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekOfYearPolicyList.Initializer"></a>
 
 ```go
@@ -40141,6 +40423,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersWeekOfYearPolicyOutputReference <a name="ServiceUserParametersWeekOfYearPolicyOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekOfYearPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekOfYearPolicyOutputReference.Initializer"></a>
 
@@ -40464,6 +40748,8 @@ func InternalValue() ServiceUserParametersWeekOfYearPolicy
 
 ### ServiceUserParametersWeekStartList <a name="ServiceUserParametersWeekStartList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekStartList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekStartList.Initializer"></a>
 
 ```go
@@ -40612,6 +40898,8 @@ func Fqn() *string
 
 
 ### ServiceUserParametersWeekStartOutputReference <a name="ServiceUserParametersWeekStartOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekStartOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserParametersWeekStartOutputReference.Initializer"></a>
 
@@ -40935,6 +41223,8 @@ func InternalValue() ServiceUserParametersWeekStart
 
 ### ServiceUserShowOutputList <a name="ServiceUserShowOutputList" id="@cdktn/provider-snowflake.serviceUser.ServiceUserShowOutputList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserShowOutputList.Initializer"></a>
 
 ```go
@@ -41083,6 +41373,8 @@ func Fqn() *string
 
 
 ### ServiceUserShowOutputOutputReference <a name="ServiceUserShowOutputOutputReference" id="@cdktn/provider-snowflake.serviceUser.ServiceUserShowOutputOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.serviceUser.ServiceUserShowOutputOutputReference.Initializer"></a>
 

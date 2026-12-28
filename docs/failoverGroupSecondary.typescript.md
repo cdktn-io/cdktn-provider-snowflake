@@ -4,7 +4,9 @@
 
 ### FailoverGroupSecondary <a name="FailoverGroupSecondary" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondary"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary snowflake_failover_group_secondary}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary | snowflake_failover_group_secondary}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondary.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the FailoverGroupSecondary to 
 
 The id of the existing FailoverGroupSecondary that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ const failoverGroupSecondaryConfig: failoverGroupSecondary.FailoverGroupSecondar
 | <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.name">name</a></code> | <code>string</code> | Specifies the identifier for the failover group secondary; |
 | <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.primary">primary</a></code> | <code>string</code> | Primary failover group to replicate, in the form `<organization_name>.<account_name>.<failover_group_name>`. |
-| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#id FailoverGroupSecondary#id}. |
+| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#id \| FailoverGroupSecondary#id}. |
 | <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts">FailoverGroupSecondaryTimeouts</a></code> | timeouts block. |
 
 ---
@@ -977,7 +979,7 @@ Specifies the identifier for the failover group secondary;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#name FailoverGroupSecondary#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#name | FailoverGroupSecondary#name}
 
 ---
 
@@ -991,7 +993,7 @@ public readonly primary: string;
 
 Primary failover group to replicate, in the form `<organization_name>.<account_name>.<failover_group_name>`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#primary FailoverGroupSecondary#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#primary | FailoverGroupSecondary#primary}
 
 ---
 
@@ -1003,7 +1005,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#id FailoverGroupSecondary#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#id | FailoverGroupSecondary#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1020,7 +1022,7 @@ public readonly timeouts: FailoverGroupSecondaryTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#timeouts FailoverGroupSecondary#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#timeouts | FailoverGroupSecondary#timeouts}
 
 ---
 
@@ -1049,10 +1051,10 @@ const failoverGroupSecondaryTimeouts: failoverGroupSecondary.FailoverGroupSecond
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#create FailoverGroupSecondary#create}. |
-| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#delete FailoverGroupSecondary#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#read FailoverGroupSecondary#read}. |
-| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#update FailoverGroupSecondary#update}. |
+| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#create \| FailoverGroupSecondary#create}. |
+| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#delete \| FailoverGroupSecondary#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#read \| FailoverGroupSecondary#read}. |
+| <code><a href="#@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#update \| FailoverGroupSecondary#update}. |
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#create FailoverGroupSecondary#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#create | FailoverGroupSecondary#create}.
 
 ---
 
@@ -1076,7 +1078,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#delete FailoverGroupSecondary#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#delete | FailoverGroupSecondary#delete}.
 
 ---
 
@@ -1088,7 +1090,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#read FailoverGroupSecondary#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#read | FailoverGroupSecondary#read}.
 
 ---
 
@@ -1100,13 +1102,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#update FailoverGroupSecondary#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/failover_group_secondary#update | FailoverGroupSecondary#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FailoverGroupSecondaryShowOutputList <a name="FailoverGroupSecondaryShowOutputList" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryShowOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryShowOutputList.Initializer"></a>
 
@@ -1256,6 +1260,8 @@ public readonly fqn: string;
 
 
 ### FailoverGroupSecondaryShowOutputOutputReference <a name="FailoverGroupSecondaryShowOutputOutputReference" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryShowOutputOutputReference.Initializer"></a>
 
@@ -1776,6 +1782,8 @@ public readonly internalValue: FailoverGroupSecondaryShowOutput;
 
 
 ### FailoverGroupSecondaryTimeoutsOutputReference <a name="FailoverGroupSecondaryTimeoutsOutputReference" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.failoverGroupSecondary.FailoverGroupSecondaryTimeoutsOutputReference.Initializer"></a>
 

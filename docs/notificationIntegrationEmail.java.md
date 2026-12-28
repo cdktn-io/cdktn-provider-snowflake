@@ -4,7 +4,9 @@
 
 ### NotificationIntegrationEmail <a name="NotificationIntegrationEmail" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email snowflake_notification_integration_email}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email | snowflake_notification_integration_email}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer"></a>
 
@@ -47,7 +49,7 @@ NotificationIntegrationEmail.Builder.create(Construct scope, java.lang.String id
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.comment">comment</a></code> | <code>java.lang.String</code> | Specifies a comment for the notification integration. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.defaultRecipients">defaultRecipients</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the default recipients of the messages sent through this integration. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.defaultSubject">defaultSubject</a></code> | <code>java.lang.String</code> | Specifies the default subject line of the messages sent through this integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id NotificationIntegrationEmail#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id \| NotificationIntegrationEmail#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmail.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts">NotificationIntegrationEmailTimeouts</a></code> | timeouts block. |
 
 ---
@@ -120,7 +122,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#enabled NotificationIntegrationEmail#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#enabled | NotificationIntegrationEmail#enabled}
 
 ---
 
@@ -132,7 +134,7 @@ Specifies the identifier for the notification integration email;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#name NotificationIntegrationEmail#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#name | NotificationIntegrationEmail#name}
 
 ---
 
@@ -144,7 +146,7 @@ Specifies the email addresses that can receive emails from this integration.
 
 The addresses have to belong to verified users of the current account. At most 50 addresses. When it is not set, any verified email address in the account can receive notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#allowed_recipients NotificationIntegrationEmail#allowed_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#allowed_recipients | NotificationIntegrationEmail#allowed_recipients}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#comment NotificationIntegrationEmail#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#comment | NotificationIntegrationEmail#comment}
 
 ---
 
@@ -166,7 +168,7 @@ Specifies the default recipients of the messages sent through this integration.
 
 The addresses have to belong to verified users of the current account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_recipients NotificationIntegrationEmail#default_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_recipients | NotificationIntegrationEmail#default_recipients}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 Specifies the default subject line of the messages sent through this integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_subject NotificationIntegrationEmail#default_subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_subject | NotificationIntegrationEmail#default_subject}
 
 ---
 
@@ -184,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id NotificationIntegrationEmail#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id | NotificationIntegrationEmail#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -197,7 +199,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#timeouts NotificationIntegrationEmail#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#timeouts | NotificationIntegrationEmail#timeouts}
 
 ---
 
@@ -736,7 +738,7 @@ The construct id used in the generated config for the NotificationIntegrationEma
 
 The id of the existing NotificationIntegrationEmail that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1194,7 +1196,7 @@ NotificationIntegrationEmailConfig.builder()
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.comment">comment</a></code> | <code>java.lang.String</code> | Specifies a comment for the notification integration. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.defaultRecipients">defaultRecipients</a></code> | <code>java.util.List<java.lang.String></code> | Specifies the default recipients of the messages sent through this integration. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.defaultSubject">defaultSubject</a></code> | <code>java.lang.String</code> | Specifies the default subject line of the messages sent through this integration. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id NotificationIntegrationEmail#id}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id \| NotificationIntegrationEmail#id}. |
 | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts">NotificationIntegrationEmailTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1281,7 +1283,7 @@ Specifies whether the notification integration is enabled.
 
 `false` suspends it, and every integration between Snowflake and a third-party service that uses it fails until it is enabled again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#enabled NotificationIntegrationEmail#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#enabled | NotificationIntegrationEmail#enabled}
 
 ---
 
@@ -1297,7 +1299,7 @@ Specifies the identifier for the notification integration email;
 
 must be unique for the account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#name NotificationIntegrationEmail#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#name | NotificationIntegrationEmail#name}
 
 ---
 
@@ -1313,7 +1315,7 @@ Specifies the email addresses that can receive emails from this integration.
 
 The addresses have to belong to verified users of the current account. At most 50 addresses. When it is not set, any verified email address in the account can receive notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#allowed_recipients NotificationIntegrationEmail#allowed_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#allowed_recipients | NotificationIntegrationEmail#allowed_recipients}
 
 ---
 
@@ -1327,7 +1329,7 @@ public java.lang.String getComment();
 
 Specifies a comment for the notification integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#comment NotificationIntegrationEmail#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#comment | NotificationIntegrationEmail#comment}
 
 ---
 
@@ -1343,7 +1345,7 @@ Specifies the default recipients of the messages sent through this integration.
 
 The addresses have to belong to verified users of the current account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_recipients NotificationIntegrationEmail#default_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_recipients | NotificationIntegrationEmail#default_recipients}
 
 ---
 
@@ -1357,7 +1359,7 @@ public java.lang.String getDefaultSubject();
 
 Specifies the default subject line of the messages sent through this integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_subject NotificationIntegrationEmail#default_subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#default_subject | NotificationIntegrationEmail#default_subject}
 
 ---
 
@@ -1369,7 +1371,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id NotificationIntegrationEmail#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#id | NotificationIntegrationEmail#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1386,7 +1388,7 @@ public NotificationIntegrationEmailTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#timeouts NotificationIntegrationEmail#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#timeouts | NotificationIntegrationEmail#timeouts}
 
 ---
 
@@ -1433,10 +1435,10 @@ NotificationIntegrationEmailTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#create NotificationIntegrationEmail#create}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#delete NotificationIntegrationEmail#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#read NotificationIntegrationEmail#read}. |
-| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#update NotificationIntegrationEmail#update}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#create \| NotificationIntegrationEmail#create}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#delete \| NotificationIntegrationEmail#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.read">read</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#read \| NotificationIntegrationEmail#read}. |
+| <code><a href="#@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#update \| NotificationIntegrationEmail#update}. |
 
 ---
 
@@ -1448,7 +1450,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#create NotificationIntegrationEmail#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#create | NotificationIntegrationEmail#create}.
 
 ---
 
@@ -1460,7 +1462,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#delete NotificationIntegrationEmail#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#delete | NotificationIntegrationEmail#delete}.
 
 ---
 
@@ -1472,7 +1474,7 @@ public java.lang.String getRead();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#read NotificationIntegrationEmail#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#read | NotificationIntegrationEmail#read}.
 
 ---
 
@@ -1484,13 +1486,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#update NotificationIntegrationEmail#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/notification_integration_email#update | NotificationIntegrationEmail#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NotificationIntegrationEmailDescribeOutputList <a name="NotificationIntegrationEmailDescribeOutputList" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailDescribeOutputList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailDescribeOutputList.Initializer"></a>
 
@@ -1640,6 +1644,8 @@ public java.lang.String getFqn();
 
 
 ### NotificationIntegrationEmailDescribeOutputOutputReference <a name="NotificationIntegrationEmailDescribeOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailDescribeOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailDescribeOutputOutputReference.Initializer"></a>
 
@@ -1985,6 +1991,8 @@ public NotificationIntegrationEmailDescribeOutput getInternalValue();
 
 ### NotificationIntegrationEmailShowOutputList <a name="NotificationIntegrationEmailShowOutputList" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailShowOutputList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailShowOutputList.Initializer"></a>
 
 ```java
@@ -2133,6 +2141,8 @@ public java.lang.String getFqn();
 
 
 ### NotificationIntegrationEmailShowOutputOutputReference <a name="NotificationIntegrationEmailShowOutputOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailShowOutputOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailShowOutputOutputReference.Initializer"></a>
 
@@ -2477,6 +2487,8 @@ public NotificationIntegrationEmailShowOutput getInternalValue();
 
 
 ### NotificationIntegrationEmailTimeoutsOutputReference <a name="NotificationIntegrationEmailTimeoutsOutputReference" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.notificationIntegrationEmail.NotificationIntegrationEmailTimeoutsOutputReference.Initializer"></a>
 

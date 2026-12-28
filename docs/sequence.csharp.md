@@ -4,7 +4,9 @@
 
 ### Sequence <a name="Sequence" id="@cdktn/provider-snowflake.sequence.Sequence"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence snowflake_sequence}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence | snowflake_sequence}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.sequence.Sequence.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the Sequence to import.
 
 The id of the existing Sequence that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ new SequenceConfig {
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.name">Name</a></code> | <code>string</code> | Specifies the name for the sequence. |
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.schema">Schema</a></code> | <code>string</code> | The schema in which to create the sequence. Don't use the \| character. |
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.comment">Comment</a></code> | <code>string</code> | (Default: ``) Specifies a comment for the sequence. |
-| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#id Sequence#id}. |
+| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#id \| Sequence#id}. |
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.increment">Increment</a></code> | <code>double</code> | (Default: `1`) The amount the sequence will increase by each time it is used. |
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.ordering">Ordering</a></code> | <code>string</code> | (Default: `ORDER`) The ordering of the sequence. Either ORDER or NOORDER. Default is ORDER. |
 | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts">SequenceTimeouts</a></code> | timeouts block. |
@@ -1093,7 +1095,7 @@ public string Database { get; set; }
 
 The database in which to create the sequence. Don't use the | character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#database Sequence#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#database | Sequence#database}
 
 ---
 
@@ -1107,7 +1109,7 @@ public string Name { get; set; }
 
 Specifies the name for the sequence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#name Sequence#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#name | Sequence#name}
 
 ---
 
@@ -1121,7 +1123,7 @@ public string Schema { get; set; }
 
 The schema in which to create the sequence. Don't use the | character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#schema Sequence#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#schema | Sequence#schema}
 
 ---
 
@@ -1135,7 +1137,7 @@ public string Comment { get; set; }
 
 (Default: ``) Specifies a comment for the sequence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#comment Sequence#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#comment | Sequence#comment}
 
 ---
 
@@ -1147,7 +1149,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#id Sequence#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#id | Sequence#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1164,7 +1166,7 @@ public double Increment { get; set; }
 
 (Default: `1`) The amount the sequence will increase by each time it is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#increment Sequence#increment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#increment | Sequence#increment}
 
 ---
 
@@ -1178,7 +1180,7 @@ public string Ordering { get; set; }
 
 (Default: `ORDER`) The ordering of the sequence. Either ORDER or NOORDER. Default is ORDER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#ordering Sequence#ordering}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#ordering | Sequence#ordering}
 
 ---
 
@@ -1192,7 +1194,7 @@ public SequenceTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#timeouts Sequence#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#timeouts | Sequence#timeouts}
 
 ---
 
@@ -1215,10 +1217,10 @@ new SequenceTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#create Sequence#create}. |
-| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#delete Sequence#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#read Sequence#read}. |
-| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#update Sequence#update}. |
+| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#create \| Sequence#create}. |
+| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#delete \| Sequence#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.read">Read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#read \| Sequence#read}. |
+| <code><a href="#@cdktn/provider-snowflake.sequence.SequenceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#update \| Sequence#update}. |
 
 ---
 
@@ -1230,7 +1232,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#create Sequence#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#create | Sequence#create}.
 
 ---
 
@@ -1242,7 +1244,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#delete Sequence#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#delete | Sequence#delete}.
 
 ---
 
@@ -1254,7 +1256,7 @@ public string Read { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#read Sequence#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#read | Sequence#read}.
 
 ---
 
@@ -1266,13 +1268,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#update Sequence#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/sequence#update | Sequence#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SequenceTimeoutsOutputReference <a name="SequenceTimeoutsOutputReference" id="@cdktn/provider-snowflake.sequence.SequenceTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.sequence.SequenceTimeoutsOutputReference.Initializer"></a>
 

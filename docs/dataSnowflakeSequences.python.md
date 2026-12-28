@@ -4,7 +4,9 @@
 
 ### DataSnowflakeSequences <a name="DataSnowflakeSequences" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences snowflake_sequences}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences | snowflake_sequences}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer"></a>
 
@@ -40,7 +42,7 @@ dataSnowflakeSequences.DataSnowflakeSequences(
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer.parameter.database">database</a></code> | <code>str</code> | The database from which to return the schemas from. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer.parameter.schema">schema</a></code> | <code>str</code> | The schema from which to return the sequences from. |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id DataSnowflakeSequences#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequences.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id \| DataSnowflakeSequences#id}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The database from which to return the schemas from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#database DataSnowflakeSequences#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#database | DataSnowflakeSequences#database}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 The schema from which to return the sequences from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#schema DataSnowflakeSequences#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#schema | DataSnowflakeSequences#schema}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowf
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id DataSnowflakeSequences#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id | DataSnowflakeSequences#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -560,7 +562,7 @@ The construct id used in the generated config for the DataSnowflakeSequences to 
 
 The id of the existing DataSnowflakeSequences that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -844,7 +846,7 @@ dataSnowflakeSequences.DataSnowflakeSequencesConfig(
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesConfig.property.database">database</a></code> | <code>str</code> | The database from which to return the schemas from. |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesConfig.property.schema">schema</a></code> | <code>str</code> | The schema from which to return the sequences from. |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id DataSnowflakeSequences#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id \| DataSnowflakeSequences#id}. |
 
 ---
 
@@ -928,7 +930,7 @@ database: str
 
 The database from which to return the schemas from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#database DataSnowflakeSequences#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#database | DataSnowflakeSequences#database}
 
 ---
 
@@ -942,7 +944,7 @@ schema: str
 
 The schema from which to return the sequences from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#schema DataSnowflakeSequences#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#schema | DataSnowflakeSequences#schema}
 
 ---
 
@@ -954,7 +956,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id DataSnowflakeSequences#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/sequences#id | DataSnowflakeSequences#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -975,6 +977,8 @@ dataSnowflakeSequences.DataSnowflakeSequencesSequences()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataSnowflakeSequencesSequencesList <a name="DataSnowflakeSequencesSequencesList" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesSequencesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesSequencesList.Initializer"></a>
 
@@ -1134,6 +1138,8 @@ fqn: str
 
 
 ### DataSnowflakeSequencesSequencesOutputReference <a name="DataSnowflakeSequencesSequencesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesSequencesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSequences.DataSnowflakeSequencesSequencesOutputReference.Initializer"></a>
 

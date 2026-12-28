@@ -4,7 +4,9 @@
 
 ### DataSnowflakeSystemGetSnowflakeEgressIpRanges <a name="DataSnowflakeSystemGetSnowflakeEgressIpRanges" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRanges"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges snowflake_system_get_snowflake_egress_ip_ranges}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges | snowflake_system_get_snowflake_egress_ip_ranges}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRanges.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataSnowflakeSystemGetSnow
 
 The id of the existing DataSnowflakeSystemGetSnowflakeEgressIpRanges that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -656,7 +658,7 @@ const dataSnowflakeSystemGetSnowflakeEgressIpRangesConfig: dataSnowflakeSystemGe
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#id DataSnowflakeSystemGetSnowflakeEgressIpRanges#id}. |
+| <code><a href="#@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#id \| DataSnowflakeSystemGetSnowflakeEgressIpRanges#id}. |
 
 ---
 
@@ -738,7 +740,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#id DataSnowflakeSystemGetSnowflakeEgressIpRanges#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/data-sources/system_get_snowflake_egress_ip_ranges#id | DataSnowflakeSystemGetSnowflakeEgressIpRanges#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -759,6 +761,8 @@ const dataSnowflakeSystemGetSnowflakeEgressIpRangesIpRanges: dataSnowflakeSystem
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesList <a name="DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesList" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesList.Initializer"></a>
 
@@ -908,6 +912,8 @@ public readonly fqn: string;
 
 
 ### DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesOutputReference <a name="DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesOutputReference" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.dataSnowflakeSystemGetSnowflakeEgressIpRanges.DataSnowflakeSystemGetSnowflakeEgressIpRangesIpRangesOutputReference.Initializer"></a>
 

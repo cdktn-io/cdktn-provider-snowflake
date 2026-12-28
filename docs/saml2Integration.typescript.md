@@ -4,7 +4,9 @@
 
 ### Saml2Integration <a name="Saml2Integration" id="@cdktn/provider-snowflake.saml2Integration.Saml2Integration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration snowflake_saml2_integration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration | snowflake_saml2_integration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2Integration.Initializer"></a>
 
@@ -635,7 +637,7 @@ The construct id used in the generated config for the Saml2Integration to import
 
 The id of the existing Saml2Integration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1311,7 +1313,7 @@ const saml2IntegrationConfig: saml2Integration.Saml2IntegrationConfig = { ... }
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.allowedUserDomains">allowedUserDomains</a></code> | <code>string[]</code> | A list of email domains that can authenticate with a SAML2 security integration. |
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.comment">comment</a></code> | <code>string</code> | Specifies a comment for the integration. |
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.enabled">enabled</a></code> | <code>string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies whether this security integration is enabled or disabled. |
-| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#id Saml2Integration#id}. |
+| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#id \| Saml2Integration#id}. |
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.saml2EnableSpInitiated">saml2EnableSpInitiated</a></code> | <code>string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) The Boolean indicating if the Log In With button will be shown on the login page. |
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.saml2ForceAuthn">saml2ForceAuthn</a></code> | <code>string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) The Boolean indicating whether users, during the initial authentication flow, are forced to authenticate again to access Snowflake. |
 | <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationConfig.property.saml2PostLogoutRedirectUrl">saml2PostLogoutRedirectUrl</a></code> | <code>string</code> | The endpoint to which Snowflake redirects users after clicking the Log Out button in the classic Snowflake web interface. |
@@ -1406,7 +1408,7 @@ Specifies the name of the SAML2 integration.
 
 This name follows the rules for Object Identifiers. The name should be unique among security integrations in your account. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#name Saml2Integration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#name | Saml2Integration#name}
 
 ---
 
@@ -1420,7 +1422,7 @@ public readonly saml2Issuer: string;
 
 The string containing the IdP EntityID / Issuer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_issuer Saml2Integration#saml2_issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_issuer | Saml2Integration#saml2_issuer}
 
 ---
 
@@ -1434,7 +1436,7 @@ public readonly saml2Provider: string;
 
 The string describing the IdP. Valid options are: `OKTA` | `ADFS` | `CUSTOM`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_provider Saml2Integration#saml2_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_provider | Saml2Integration#saml2_provider}
 
 ---
 
@@ -1448,7 +1450,7 @@ public readonly saml2SsoUrl: string;
 
 The string containing the IdP SSO URL, where the user should be redirected by Snowflake (the Service Provider) with a SAML AuthnRequest message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sso_url Saml2Integration#saml2_sso_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sso_url | Saml2Integration#saml2_sso_url}
 
 ---
 
@@ -1462,7 +1464,7 @@ public readonly saml2X509Cert: string;
 
 The Base64 encoded IdP signing certificate on a single line without the leading -----BEGIN CERTIFICATE----- and ending -----END CERTIFICATE----- markers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_x509_cert Saml2Integration#saml2_x509_cert}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_x509_cert | Saml2Integration#saml2_x509_cert}
 
 ---
 
@@ -1478,7 +1480,7 @@ A list of regular expressions that email addresses are matched against to authen
 
 If this field changes value from non-empty to empty, the whole resource is recreated because of Snowflake limitations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#allowed_email_patterns Saml2Integration#allowed_email_patterns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#allowed_email_patterns | Saml2Integration#allowed_email_patterns}
 
 ---
 
@@ -1494,7 +1496,7 @@ A list of email domains that can authenticate with a SAML2 security integration.
 
 If this field changes value from non-empty to empty, the whole resource is recreated because of Snowflake limitations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#allowed_user_domains Saml2Integration#allowed_user_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#allowed_user_domains | Saml2Integration#allowed_user_domains}
 
 ---
 
@@ -1508,7 +1510,7 @@ public readonly comment: string;
 
 Specifies a comment for the integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#comment Saml2Integration#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#comment | Saml2Integration#comment}
 
 ---
 
@@ -1524,7 +1526,7 @@ public readonly enabled: string;
 
 Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#enabled Saml2Integration#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#enabled | Saml2Integration#enabled}
 
 ---
 
@@ -1536,7 +1538,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#id Saml2Integration#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#id | Saml2Integration#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1555,7 +1557,7 @@ public readonly saml2EnableSpInitiated: string;
 
 TRUE: displays the Log in With button on the login page. FALSE: does not display the Log in With button on the login page. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_enable_sp_initiated Saml2Integration#saml2_enable_sp_initiated}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_enable_sp_initiated | Saml2Integration#saml2_enable_sp_initiated}
 
 ---
 
@@ -1571,7 +1573,7 @@ public readonly saml2ForceAuthn: string;
 
 When set to TRUE, Snowflake sets the ForceAuthn SAML parameter to TRUE in the outgoing request from Snowflake to the identity provider. TRUE: forces users to authenticate again to access Snowflake, even if a valid session with the identity provider exists. FALSE: does not force users to authenticate again to access Snowflake. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_force_authn Saml2Integration#saml2_force_authn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_force_authn | Saml2Integration#saml2_force_authn}
 
 ---
 
@@ -1587,7 +1589,7 @@ The endpoint to which Snowflake redirects users after clicking the Log Out butto
 
 Snowflake terminates the Snowflake session upon redirecting to the specified endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_post_logout_redirect_url Saml2Integration#saml2_post_logout_redirect_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_post_logout_redirect_url | Saml2Integration#saml2_post_logout_redirect_url}
 
 ---
 
@@ -1601,7 +1603,7 @@ public readonly saml2RequestedNameidFormat: string;
 
 The SAML NameID format allows Snowflake to set an expectation of the identifying attribute of the user (i.e. SAML Subject) in the SAML assertion from the IdP to ensure a valid authentication to Snowflake. Valid options are: `urn:oasis:names:tc:SAML:1.1:nameid-format:unspecified` | `urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress` | `urn:oasis:names:tc:SAML:1.1:nameid-format:X509SubjectName` | `urn:oasis:names:tc:SAML:1.1:nameid-format:WindowsDomainQualifiedName` | `urn:oasis:names:tc:SAML:2.0:nameid-format:kerberos` | `urn:oasis:names:tc:SAML:2.0:nameid-format:persistent` | `urn:oasis:names:tc:SAML:2.0:nameid-format:transient`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_requested_nameid_format Saml2Integration#saml2_requested_nameid_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_requested_nameid_format | Saml2Integration#saml2_requested_nameid_format}
 
 ---
 
@@ -1617,7 +1619,7 @@ public readonly saml2SignRequest: string;
 
 TRUE: allows SAML requests to be signed. FALSE: does not allow SAML requests to be signed. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sign_request Saml2Integration#saml2_sign_request}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sign_request | Saml2Integration#saml2_sign_request}
 
 ---
 
@@ -1633,7 +1635,7 @@ The string containing the Snowflake Assertion Consumer Service URL to which the 
 
 This property will be set in the SAML authentication request generated by Snowflake when initiating a SAML SSO operation with the IdP. If an incorrect value is specified, Snowflake returns an error message indicating the acceptable values to use. Because Okta does not support underscores in URLs, the underscore in the account name must be converted to a hyphen. See [docs](https://docs.snowflake.com/en/user-guide/organizations-connect#okta-urls).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_snowflake_acs_url Saml2Integration#saml2_snowflake_acs_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_snowflake_acs_url | Saml2Integration#saml2_snowflake_acs_url}
 
 ---
 
@@ -1649,7 +1651,7 @@ The string containing the EntityID / Issuer for the Snowflake service provider.
 
 If an incorrect value is specified, Snowflake returns an error message indicating the acceptable values to use. Because Okta does not support underscores in URLs, the underscore in the account name must be converted to a hyphen. See [docs](https://docs.snowflake.com/en/user-guide/organizations-connect#okta-urls).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_snowflake_issuer_url Saml2Integration#saml2_snowflake_issuer_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_snowflake_issuer_url | Saml2Integration#saml2_snowflake_issuer_url}
 
 ---
 
@@ -1665,7 +1667,7 @@ The string containing the label to display after the Log In With button on the l
 
 If this field changes value from non-empty to empty, the whole resource is recreated because of Snowflake limitations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sp_initiated_login_page_label Saml2Integration#saml2_sp_initiated_login_page_label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#saml2_sp_initiated_login_page_label | Saml2Integration#saml2_sp_initiated_login_page_label}
 
 ---
 
@@ -1679,7 +1681,7 @@ public readonly timeouts: Saml2IntegrationTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#timeouts Saml2Integration#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#timeouts | Saml2Integration#timeouts}
 
 ---
 
@@ -1906,10 +1908,10 @@ const saml2IntegrationTimeouts: saml2Integration.Saml2IntegrationTimeouts = { ..
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#create Saml2Integration#create}. |
-| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#delete Saml2Integration#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#read Saml2Integration#read}. |
-| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#update Saml2Integration#update}. |
+| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#create \| Saml2Integration#create}. |
+| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#delete \| Saml2Integration#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#read \| Saml2Integration#read}. |
+| <code><a href="#@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#update \| Saml2Integration#update}. |
 
 ---
 
@@ -1921,7 +1923,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#create Saml2Integration#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#create | Saml2Integration#create}.
 
 ---
 
@@ -1933,7 +1935,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#delete Saml2Integration#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#delete | Saml2Integration#delete}.
 
 ---
 
@@ -1945,7 +1947,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#read Saml2Integration#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#read | Saml2Integration#read}.
 
 ---
 
@@ -1957,13 +1959,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#update Saml2Integration#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/saml2_integration#update | Saml2Integration#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Saml2IntegrationDescribeOutputAllowedEmailPatternsList <a name="Saml2IntegrationDescribeOutputAllowedEmailPatternsList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedEmailPatternsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedEmailPatternsList.Initializer"></a>
 
@@ -2113,6 +2117,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputAllowedEmailPatternsOutputReference <a name="Saml2IntegrationDescribeOutputAllowedEmailPatternsOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedEmailPatternsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedEmailPatternsOutputReference.Initializer"></a>
 
@@ -2425,6 +2431,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputAllowedEmailPattern
 
 ### Saml2IntegrationDescribeOutputAllowedUserDomainsList <a name="Saml2IntegrationDescribeOutputAllowedUserDomainsList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedUserDomainsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedUserDomainsList.Initializer"></a>
 
 ```typescript
@@ -2573,6 +2581,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputAllowedUserDomainsOutputReference <a name="Saml2IntegrationDescribeOutputAllowedUserDomainsOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedUserDomainsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputAllowedUserDomainsOutputReference.Initializer"></a>
 
@@ -2885,6 +2895,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputAllowedUserDomains;
 
 ### Saml2IntegrationDescribeOutputCommentList <a name="Saml2IntegrationDescribeOutputCommentList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputCommentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputCommentList.Initializer"></a>
 
 ```typescript
@@ -3033,6 +3045,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputCommentOutputReference <a name="Saml2IntegrationDescribeOutputCommentOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputCommentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputCommentOutputReference.Initializer"></a>
 
@@ -3345,6 +3359,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputComment;
 
 ### Saml2IntegrationDescribeOutputList <a name="Saml2IntegrationDescribeOutputList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputList.Initializer"></a>
 
 ```typescript
@@ -3493,6 +3509,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputOutputReference <a name="Saml2IntegrationDescribeOutputOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputOutputReference.Initializer"></a>
 
@@ -3948,6 +3966,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutput;
 
 ### Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedList <a name="Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedList.Initializer"></a>
 
 ```typescript
@@ -4096,6 +4116,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedOutputReference <a name="Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2DigestMethodsUsedOutputReference.Initializer"></a>
 
@@ -4408,6 +4430,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2DigestMethodsU
 
 ### Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedList <a name="Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedList.Initializer"></a>
 
 ```typescript
@@ -4556,6 +4580,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedOutputReference <a name="Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2EnableSpInitiatedOutputReference.Initializer"></a>
 
@@ -4868,6 +4894,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2EnableSpInitia
 
 ### Saml2IntegrationDescribeOutputSaml2ForceAuthnList <a name="Saml2IntegrationDescribeOutputSaml2ForceAuthnList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ForceAuthnList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ForceAuthnList.Initializer"></a>
 
 ```typescript
@@ -5016,6 +5044,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2ForceAuthnOutputReference <a name="Saml2IntegrationDescribeOutputSaml2ForceAuthnOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ForceAuthnOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ForceAuthnOutputReference.Initializer"></a>
 
@@ -5328,6 +5358,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2ForceAuthn;
 
 ### Saml2IntegrationDescribeOutputSaml2IssuerList <a name="Saml2IntegrationDescribeOutputSaml2IssuerList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2IssuerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2IssuerList.Initializer"></a>
 
 ```typescript
@@ -5476,6 +5508,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2IssuerOutputReference <a name="Saml2IntegrationDescribeOutputSaml2IssuerOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2IssuerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2IssuerOutputReference.Initializer"></a>
 
@@ -5788,6 +5822,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2Issuer;
 
 ### Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlList <a name="Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlList.Initializer"></a>
 
 ```typescript
@@ -5936,6 +5972,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlOutputReference <a name="Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2PostLogoutRedirectUrlOutputReference.Initializer"></a>
 
@@ -6248,6 +6286,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2PostLogoutRedi
 
 ### Saml2IntegrationDescribeOutputSaml2ProviderList <a name="Saml2IntegrationDescribeOutputSaml2ProviderList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ProviderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ProviderList.Initializer"></a>
 
 ```typescript
@@ -6396,6 +6436,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2ProviderOutputReference <a name="Saml2IntegrationDescribeOutputSaml2ProviderOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ProviderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2ProviderOutputReference.Initializer"></a>
 
@@ -6708,6 +6750,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2Provider;
 
 ### Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatList <a name="Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatList.Initializer"></a>
 
 ```typescript
@@ -6856,6 +6900,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatOutputReference <a name="Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2RequestedNameidFormatOutputReference.Initializer"></a>
 
@@ -7168,6 +7214,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2RequestedNamei
 
 ### Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedList <a name="Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedList.Initializer"></a>
 
 ```typescript
@@ -7316,6 +7364,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignatureMethodsUsedOutputReference.Initializer"></a>
 
@@ -7628,6 +7678,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SignatureMetho
 
 ### Saml2IntegrationDescribeOutputSaml2SignRequestList <a name="Saml2IntegrationDescribeOutputSaml2SignRequestList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignRequestList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignRequestList.Initializer"></a>
 
 ```typescript
@@ -7776,6 +7828,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SignRequestOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SignRequestOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignRequestOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SignRequestOutputReference.Initializer"></a>
 
@@ -8088,6 +8142,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SignRequest;
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlList <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlList.Initializer"></a>
 
 ```typescript
@@ -8236,6 +8292,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUrlOutputReference.Initializer"></a>
 
@@ -8548,6 +8606,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SnowflakeAcsUr
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlList <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlList.Initializer"></a>
 
 ```typescript
@@ -8696,6 +8756,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeIssuerUrlOutputReference.Initializer"></a>
 
@@ -9008,6 +9070,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SnowflakeIssue
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataList <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataList.Initializer"></a>
 
 ```typescript
@@ -9156,6 +9220,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SnowflakeMetadataOutputReference.Initializer"></a>
 
@@ -9468,6 +9534,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SnowflakeMetad
 
 ### Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelList <a name="Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelList.Initializer"></a>
 
 ```typescript
@@ -9616,6 +9684,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SpInitiatedLoginPageLabelOutputReference.Initializer"></a>
 
@@ -9928,6 +9998,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SpInitiatedLog
 
 ### Saml2IntegrationDescribeOutputSaml2SsoUrlList <a name="Saml2IntegrationDescribeOutputSaml2SsoUrlList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SsoUrlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SsoUrlList.Initializer"></a>
 
 ```typescript
@@ -10076,6 +10148,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationDescribeOutputSaml2SsoUrlOutputReference <a name="Saml2IntegrationDescribeOutputSaml2SsoUrlOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SsoUrlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationDescribeOutputSaml2SsoUrlOutputReference.Initializer"></a>
 
@@ -10388,6 +10462,8 @@ public readonly internalValue: Saml2IntegrationDescribeOutputSaml2SsoUrl;
 
 ### Saml2IntegrationShowOutputList <a name="Saml2IntegrationShowOutputList" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationShowOutputList.Initializer"></a>
 
 ```typescript
@@ -10536,6 +10612,8 @@ public readonly fqn: string;
 
 
 ### Saml2IntegrationShowOutputOutputReference <a name="Saml2IntegrationShowOutputOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationShowOutputOutputReference.Initializer"></a>
 
@@ -10869,6 +10947,8 @@ public readonly internalValue: Saml2IntegrationShowOutput;
 
 
 ### Saml2IntegrationTimeoutsOutputReference <a name="Saml2IntegrationTimeoutsOutputReference" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.saml2Integration.Saml2IntegrationTimeoutsOutputReference.Initializer"></a>
 

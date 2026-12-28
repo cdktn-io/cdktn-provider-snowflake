@@ -4,7 +4,9 @@
 
 ### BackupPolicy <a name="BackupPolicy" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy snowflake_backup_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy | snowflake_backup_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicy.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the BackupPolicy to import.
 
 The id of the existing BackupPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1044,7 +1046,7 @@ const backupPolicyConfig: backupPolicy.BackupPolicyConfig = { ... }
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.schema">schema</a></code> | <code>string</code> | The schema in which to create the backup policy. |
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.comment">comment</a></code> | <code>string</code> | Specifies a comment for the backup policy. |
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.expireAfterDays">expireAfterDays</a></code> | <code>number</code> | Specifies the number of days until a backup expires. |
-| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#id BackupPolicy#id}. |
+| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#id \| BackupPolicy#id}. |
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.schedule">schedule</a></code> | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicySchedule">BackupPolicySchedule</a></code> | schedule block. |
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts">BackupPolicyTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyConfig.property.withRetentionLock">withRetentionLock</a></code> | <code>string</code> | (Default: fallback to Snowflake default - uses special value that cannot be set in the configuration manually (`default`)) Specifies a retention lock. |
@@ -1133,7 +1135,7 @@ The database in which to create the backup policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#database BackupPolicy#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#database | BackupPolicy#database}
 
 ---
 
@@ -1149,7 +1151,7 @@ Specifies the identifier for the backup policy;
 
 must be unique for the schema in which the backup policy is created. Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#name BackupPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#name | BackupPolicy#name}
 
 ---
 
@@ -1165,7 +1167,7 @@ The schema in which to create the backup policy.
 
 Due to technical limitations (read more [here](../guides/identifiers_rework_design_decisions#known-limitations-and-identifier-recommendations)), avoid using the following characters: `|`, `.`, `"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#schema BackupPolicy#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#schema | BackupPolicy#schema}
 
 ---
 
@@ -1179,7 +1181,7 @@ public readonly comment: string;
 
 Specifies a comment for the backup policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#comment BackupPolicy#comment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#comment | BackupPolicy#comment}
 
 ---
 
@@ -1195,7 +1197,7 @@ Specifies the number of days until a backup expires.
 
 The minimum is 1. The maximum is 3653 when SCHEDULE is omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#expire_after_days BackupPolicy#expire_after_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#expire_after_days | BackupPolicy#expire_after_days}
 
 ---
 
@@ -1207,7 +1209,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#id BackupPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#id | BackupPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1224,7 +1226,7 @@ public readonly schedule: BackupPolicySchedule;
 
 schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#schedule BackupPolicy#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#schedule | BackupPolicy#schedule}
 
 ---
 
@@ -1238,7 +1240,7 @@ public readonly timeouts: BackupPolicyTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#timeouts BackupPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#timeouts | BackupPolicy#timeouts}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly withRetentionLock: string;
 
 Backups created under the policy cannot be deleted before they expire, including by a privileged user. The lock cannot be changed on an existing backup policy. Available options are: "true" or "false". When the value is not set in the configuration the provider will put "default" there which means to use the Snowflake default for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#with_retention_lock BackupPolicy#with_retention_lock}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#with_retention_lock | BackupPolicy#with_retention_lock}
 
 ---
 
@@ -1299,7 +1301,7 @@ public readonly hours: number;
 
 Specifies an interval (in hours) of wait time inserted between backups. Accepts positive integers. (conflicts with `minutes` and `using_cron`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#hours BackupPolicy#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#hours | BackupPolicy#hours}
 
 ---
 
@@ -1315,7 +1317,7 @@ Specifies an interval (in minutes) of wait time inserted between backups.
 
 Accepts integers of at least 60. (conflicts with `hours` and `using_cron`)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#minutes BackupPolicy#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#minutes | BackupPolicy#minutes}
 
 ---
 
@@ -1331,7 +1333,7 @@ Specifies a cron expression and time zone for creating backups.
 
 Supports a subset of standard cron utility syntax. (conflicts with `hours` and `minutes`)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#using_cron BackupPolicy#using_cron}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#using_cron | BackupPolicy#using_cron}
 
 ---
 
@@ -1360,10 +1362,10 @@ const backupPolicyTimeouts: backupPolicy.BackupPolicyTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#create BackupPolicy#create}. |
-| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#delete BackupPolicy#delete}. |
-| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#read BackupPolicy#read}. |
-| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#update BackupPolicy#update}. |
+| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#create \| BackupPolicy#create}. |
+| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#delete \| BackupPolicy#delete}. |
+| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#read \| BackupPolicy#read}. |
+| <code><a href="#@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#update \| BackupPolicy#update}. |
 
 ---
 
@@ -1375,7 +1377,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#create BackupPolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#create | BackupPolicy#create}.
 
 ---
 
@@ -1387,7 +1389,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#delete BackupPolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#delete | BackupPolicy#delete}.
 
 ---
 
@@ -1399,7 +1401,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#read BackupPolicy#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#read | BackupPolicy#read}.
 
 ---
 
@@ -1411,13 +1413,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#update BackupPolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/snowflakedb/snowflake/2.25.0/docs/resources/backup_policy#update | BackupPolicy#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BackupPolicyDescribeOutputList <a name="BackupPolicyDescribeOutputList" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyDescribeOutputList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyDescribeOutputList.Initializer"></a>
 
@@ -1567,6 +1571,8 @@ public readonly fqn: string;
 
 
 ### BackupPolicyDescribeOutputOutputReference <a name="BackupPolicyDescribeOutputOutputReference" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyDescribeOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyDescribeOutputOutputReference.Initializer"></a>
 
@@ -1945,6 +1951,8 @@ public readonly internalValue: BackupPolicyDescribeOutput;
 
 ### BackupPolicyScheduleOutputReference <a name="BackupPolicyScheduleOutputReference" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyScheduleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyScheduleOutputReference.Initializer"></a>
 
 ```typescript
@@ -2281,6 +2289,8 @@ public readonly internalValue: BackupPolicySchedule;
 
 ### BackupPolicyShowOutputList <a name="BackupPolicyShowOutputList" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyShowOutputList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyShowOutputList.Initializer"></a>
 
 ```typescript
@@ -2429,6 +2439,8 @@ public readonly fqn: string;
 
 
 ### BackupPolicyShowOutputOutputReference <a name="BackupPolicyShowOutputOutputReference" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyShowOutputOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyShowOutputOutputReference.Initializer"></a>
 
@@ -2806,6 +2818,8 @@ public readonly internalValue: BackupPolicyShowOutput;
 
 
 ### BackupPolicyTimeoutsOutputReference <a name="BackupPolicyTimeoutsOutputReference" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-snowflake.backupPolicy.BackupPolicyTimeoutsOutputReference.Initializer"></a>
 
